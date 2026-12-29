@@ -1,0 +1,70 @@
+# Myanmar AI Cultural Contribution Initiative (MACCI)
+
+**Creator and curator: Nang Htike Aung** — Independent AI Researcher & Dataset Creator
+
+MACCI is an independent initiative by Nang Htike Aung to build a legally reusable Myanmar cultural dataset for international AI image, video, and multimodal research. Generative AI systems frequently render Myanmar clothing and culture inaccurately — longyi, htamein, acheik textiles, thanaka, traditional hairstyles and jewellery, historical dress, festivals, dance, crafts, food, and architecture. MACCI addresses that gap with curated images, bilingual Burmese–English captions, verified provenance, and a per-record license registry.
+
+## Dataset
+
+- **Public dataset:** https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset
+- **9,998 public images** with bilingual (Burmese–English) captions and structured cultural annotations
+- **20,846 registry items** documenting discovered sources, rights screening, and inclusion decisions (`registry/registry_items.csv`)
+- Sources include Wikimedia Commons and Smithsonian Open Access (Cooper Hewitt), collected only where the applicable license permits collection and redistribution
+- Every record carries its original title, source URL, creator, license name and URL, attribution text, and usage conditions — see `schema/` for the full field description
+
+Coverage spans traditional and historical clothing, cultural practice (weddings, Thingyan, dance, instruments, crafts, food), architecture and environments (Bagan, Mandalay, Yangon, Inle Lake, villages, teak houses, monasteries), and daily life.
+
+## Creator
+
+- **Nang Htike Aung** — Independent AI Researcher & Dataset Creator; AI Business Strategic Educator; founder of Yellow Institute
+- ORCID: https://orcid.org/0009-0006-4711-4533
+- Hugging Face: https://huggingface.co/nanghtikeaung
+- LinkedIn: https://www.linkedin.com/in/nanghtikeaung
+- GitHub: https://github.com/nanghtikeaung
+
+Research interests: Generative AI, Multimodal AI, Computer Vision, AI Video Generation, Cultural AI Representation, Myanmar Cultural Heritage, Burmese Language AI, Open Dataset Development.
+
+## Repository contents
+
+| Path | Contents |
+|---|---|
+| `docs/` | Research overview, dataset specification, collection methodology, ethics and copyright policy, quality assurance, contribution and recognition documents, master contribution plan |
+| `proposals/` | Contribution proposals prepared for model and dataset communities (Alibaba Wan, Alibaba Qwen, Tencent Hunyuan, Hugging Face, Mozilla Common Voice) |
+| `entity/` | Creator profile page and press kit |
+| `schema/` | Metadata field descriptions for the dataset records and registries |
+| `registry/` | Source and rights registry (20,846 items) |
+| `CITATION.cff` | Citation metadata |
+| `LICENSE` | License for the original documentation and code in this repository |
+
+## Licensing
+
+The images in the dataset are third-party works and remain under their original per-record licenses (public domain, CC0, CC BY, and CC BY-SA variants). There is no single blanket license over the image collection; the license registry travelling with the dataset is authoritative, and CC BY-SA ShareAlike conditions must be honoured. The `LICENSE` file in this repository covers only the original documentation and code written for MACCI — it does **not** cover the third-party images.
+
+## Ethics
+
+- Publicly accessible does not mean free to reuse: only assets whose license permits the intended collection and redistribution are included.
+- Ethnicity, religion, identity, or other sensitive personal characteristics are never inferred from appearance.
+- Unverified information is recorded as `UNKNOWN`; historical facts are never invented.
+- AI-generated images are never presented as authentic historical references.
+- Curation status for each record is recorded in the dataset metadata, and captions are refined through ongoing curation.
+
+## Citation
+
+If you use the MACCI dataset, please cite it as below and credit per-record image creators from the license registry.
+
+```bibtex
+@dataset{nanghtikeaung_macci_2026,
+  author    = {Nang Htike Aung},
+  title     = {Myanmar AI Cultural Contribution Initiative (MACCI) Dataset},
+  year      = {2026},
+  publisher = {Hugging Face},
+  url       = {https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset},
+  note      = {ORCID: 0009-0006-4711-4533. Zenodo DOI 10.5281/zenodo.25744373 reserved, publication pending.}
+}
+```
+
+## Roadmap
+
+MACCI continues beyond images: consented Burmese voice data, licensed video and motion references for dance and ceremony, a Burmese–English cultural terminology glossary, and a Myanmar cultural generation evaluation benchmark. See `docs/09_master_contribution_plan.md`.
+
+Contributions are welcome under documented consent and attribution — see `docs/08_contributor_recognition_request.md`.
