@@ -1,0 +1,39 @@
+MACCI Documentation and Code License
+====================================
+
+Copyright (c) 2026 Nang Htike Aung
+
+Scope
+-----
+This license covers ONLY the original documentation, annotation text,
+schema descriptions, and code written by Nang Htike Aung for the Myanmar
+AI Cultural Contribution Initiative (MACCI) and included in this
+repository.
+
+It does NOT cover the images in the MACCI dataset. Those images are
+third-party works and remain under their original per-record licenses
+(public domain, CC0, CC BY, and CC BY-SA variants). The per-record
+license registry distributed with the dataset
+(https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset)
+is authoritative for every image, including attribution requirements and
+CC BY-SA ShareAlike conditions. No blanket license is granted over the
+image collection, and no exclusive ownership of third-party images or of
+Myanmar cultural heritage is claimed.
+
+Terms for the covered documentation and code
+---------------------------------------------
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of the covered documentation and code, to use, copy, modify, merge,
+publish, and distribute it, subject to the following conditions:
+
+1. The above copyright notice and this license notice shall be included
+   in all copies or substantial portions of the covered material.
+2. Attribution to Nang Htike Aung and the Myanmar AI Cultural
+   Contribution Initiative (MACCI) shall be retained, with a link to
+   https://orcid.org/0009-0006-4711-4533 where practical.
+
+THE COVERED MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM THE USE OF THE COVERED MATERIAL.
