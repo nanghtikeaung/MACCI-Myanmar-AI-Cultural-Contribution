@@ -30,14 +30,14 @@ Statuses verified against the Hugging Face API on 2026-12-30. **Pending subsets 
 | Thanaka | [nanghtikeaung/myanmar-thanaka](https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka) | 25 | **Published** |
 | Acheik | [nanghtikeaung/myanmar-acheik](https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik) | 10 | **Published** |
 | Thingyan | [nanghtikeaung/myanmar-thingyan-water-festival](https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival) | 67 | **Published** |
-| Lacquerware | `nanghtikeaung/myanmar-lacquerware` (repo created, empty) | 0 | Pending — dataset not yet published |
-| Performing Arts | `nanghtikeaung/myanmar-performing-arts` (repo created, empty) | 0 | Pending — dataset not yet published |
-| Food | `nanghtikeaung/myanmar-food` (planned) | — | Pending — not live |
-| Crafts | `nanghtikeaung/myanmar-crafts` (planned) | — | Pending — not live |
+| Lacquerware | [nanghtikeaung/myanmar-lacquerware](https://huggingface.co/datasets/nanghtikeaung/myanmar-lacquerware) | 17 | **Published** |
+| Performing Arts | [nanghtikeaung/myanmar-performing-arts](https://huggingface.co/datasets/nanghtikeaung/myanmar-performing-arts) | 163 | **Published** |
+| Food | `nanghtikeaung/myanmar-food` (repo created, empty) | 0 | Pending — repo created, dataset not yet published |
+| Crafts | `nanghtikeaung/myanmar-crafts` (repo created, empty) | 0 | Pending — repo created, dataset not yet published |
 | Ethnic Cultures | `nanghtikeaung/myanmar-ethnic-cultures` (planned) | — | Pending — not live |
 | Festivals | `nanghtikeaung/myanmar-festivals` (planned) | — | Pending — not live |
-| Traditional Knowledge | [nanghtikeaung/myanmar-traditional-knowledge](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-knowledge) | 670 terms (text) | **Published** |
-| Architecture | `nanghtikeaung/myanmar-architecture` (planned) | — | Pending — not live |
+| Traditional Knowledge | [nanghtikeaung/myanmar-traditional-knowledge](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-knowledge) | 670 | **Published** |
+| Architecture | `nanghtikeaung/myanmar-architecture` (repo created, empty) | 0 | Pending — repo created, dataset not yet published |
 | Oral Traditions | [nanghtikeaung/myanmar-oral-traditions](https://huggingface.co/datasets/nanghtikeaung/myanmar-oral-traditions) | 534 sentences (text only, no audio yet) | **Published** |
 
 ## Filtering acheik (အချိတ် / luntaya)

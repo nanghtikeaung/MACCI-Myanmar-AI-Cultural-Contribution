@@ -5,8 +5,8 @@ Creator (ORCID: https://orcid.org/0009-0006-4711-4533)
 
 This document defines the common infrastructure shared by the MACCI main
 dataset and every thematic subset listed in [`REGISTRY.md`](REGISTRY.md):
-Clothing, Thanaka, Acheik, Thingyan, Traditional Knowledge and Oral
-Traditions (text), and the pending Lacquerware, Performing Arts, Food,
+Clothing, Thanaka, Acheik, Thingyan, Lacquerware, Performing Arts,
+Traditional Knowledge and Oral Traditions (text), and the pending Food,
 Crafts, Ethnic Cultures, Festivals and Architecture subsets. A subset is not ready to publish
 until it satisfies everything below. Pending subsets are planned names only —
 they are not live and must not be cited as published.

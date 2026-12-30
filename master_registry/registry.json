@@ -19,7 +19,7 @@
       "source": "Wikimedia Commons, Smithsonian Open Access (Cooper Hewitt) and other allowlist sources; per-record source_url in metadata",
       "relation_to_main": "Master collection; subsets overlap it — counts are not additive",
       "verified_on": "2026-12-30",
-      "verification": "HF API GET /api/datasets/nanghtikeaung/<repo> returned 200 public; count = image files in siblings"
+      "verification": "HF API 200 public; image count from siblings = 10455"
     },
     {
       "subset": "Clothing",
@@ -33,7 +33,7 @@
       "source": "Derived from MACCI main (clothing-category + source-title-evidenced traditional clothing records)",
       "relation_to_main": "Subset of main; records also remain in main",
       "verified_on": "2026-12-30",
-      "verification": "HF API GET /api/datasets/nanghtikeaung/<repo> returned 200 public; count = image files in siblings"
+      "verification": "HF API 200 public; image count from siblings = 508"
     },
     {
       "subset": "Thanaka",
@@ -47,7 +47,7 @@
       "source": "MACCI main + allowlist sources; per-record source_url in metadata",
       "relation_to_main": "Stays in main + separate dedicated dataset",
       "verified_on": "2026-12-30",
-      "verification": "HF API GET /api/datasets/nanghtikeaung/<repo> returned 200 public; count = image files in siblings"
+      "verification": "HF API 200 public; image count from siblings = 25"
     },
     {
       "subset": "Acheik",
@@ -61,7 +61,7 @@
       "source": "MACCI main + allowlist sources; 2 source-evidenced + 8 related_unconfirmed context records",
       "relation_to_main": "Stays in main (and clothing) + separate dedicated dataset; filter is_acheik in main",
       "verified_on": "2026-12-30",
-      "verification": "HF API GET /api/datasets/nanghtikeaung/<repo> returned 200 public; count = image files in siblings"
+      "verification": "HF API 200 public; image count from siblings = 10"
     },
     {
       "subset": "Thingyan",
@@ -75,63 +75,63 @@
       "source": "47 records from MACCI main + 20 further Wikimedia Commons records",
       "relation_to_main": "Stays in main + separate dedicated dataset",
       "verified_on": "2026-12-30",
-      "verification": "HF API GET /api/datasets/nanghtikeaung/<repo> returned 200 public; count = image files in siblings"
+      "verification": "HF API 200 public; image count from siblings = 67"
     },
     {
       "subset": "Lacquerware",
       "hf_repo": "nanghtikeaung/myanmar-lacquerware",
-      "hf_url": "",
-      "planned_hf_url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-lacquerware",
-      "count": 0,
+      "hf_url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-lacquerware",
+      "planned_hf_url": "",
+      "count": 17,
       "count_unit": "images",
-      "status": "pending",
+      "status": "published",
       "license_policy": "license: other (mixed per-record: public domain / CC0 / CC BY / CC BY-SA allowlist only; no blanket license; ShareAlike honoured)",
-      "source": "Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required",
+      "source": "MACCI main + allowlist sources; per-record source_url in metadata",
       "relation_to_main": "Planned subset of / alongside main",
       "verified_on": "2026-12-30",
-      "verification": "HF API returned 200 public on 2026-12-30 but repo contains only .gitattributes (0 images, no dataset card) — repo created, dataset not yet published; marked pending"
+      "verification": "HF API 200 public; image count from siblings = 17"
     },
     {
       "subset": "Performing Arts",
       "hf_repo": "nanghtikeaung/myanmar-performing-arts",
-      "hf_url": "",
-      "planned_hf_url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-performing-arts",
-      "count": 0,
+      "hf_url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-performing-arts",
+      "planned_hf_url": "",
+      "count": 163,
       "count_unit": "images",
-      "status": "pending",
+      "status": "published",
       "license_policy": "license: other (mixed per-record: public domain / CC0 / CC BY / CC BY-SA allowlist only; no blanket license; ShareAlike honoured)",
-      "source": "Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required",
+      "source": "MACCI main + allowlist sources; per-record source_url in metadata",
       "relation_to_main": "Planned subset of / alongside main",
       "verified_on": "2026-12-30",
-      "verification": "HF API returned 200 public on 2026-12-30 but repo contains only .gitattributes (0 images, no dataset card) — repo created, dataset not yet published; marked pending"
+      "verification": "HF API 200 public; image count from siblings = 163"
     },
     {
       "subset": "Food",
       "hf_repo": "nanghtikeaung/myanmar-food",
       "hf_url": "",
       "planned_hf_url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-food",
-      "count": null,
-      "count_unit": "",
+      "count": 0,
+      "count_unit": "images",
       "status": "pending",
       "license_policy": "license: other (mixed per-record: public domain / CC0 / CC BY / CC BY-SA allowlist only; no blanket license; ShareAlike honoured)",
-      "source": "Planned — allowlist sources only, per-record source_url required",
+      "source": "Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required",
       "relation_to_main": "Planned subset of / alongside main",
-      "verified_on": "",
-      "verification": "HF API returned 401 (not public / not found) on 2026-12-30 — not live, do not cite as published"
+      "verified_on": "2026-12-30",
+      "verification": "HF API returned 200 public on 2026-12-30 but repo contains only .gitattributes (0 images, no dataset card) — repo created, dataset not yet published; marked pending"
     },
     {
       "subset": "Crafts",
       "hf_repo": "nanghtikeaung/myanmar-crafts",
       "hf_url": "",
       "planned_hf_url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-crafts",
-      "count": null,
-      "count_unit": "",
+      "count": 0,
+      "count_unit": "images",
       "status": "pending",
       "license_policy": "license: other (mixed per-record: public domain / CC0 / CC BY / CC BY-SA allowlist only; no blanket license; ShareAlike honoured)",
-      "source": "Planned — allowlist sources only, per-record source_url required",
+      "source": "Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required",
       "relation_to_main": "Planned subset of / alongside main",
-      "verified_on": "",
-      "verification": "HF API returned 401 (not public / not found) on 2026-12-30 — not live, do not cite as published"
+      "verified_on": "2026-12-30",
+      "verification": "HF API returned 200 public on 2026-12-30 but repo contains only .gitattributes (0 images, no dataset card) — repo created, dataset not yet published; marked pending"
     },
     {
       "subset": "Ethnic Cultures",
@@ -180,14 +180,14 @@
       "hf_repo": "nanghtikeaung/myanmar-architecture",
       "hf_url": "",
       "planned_hf_url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-architecture",
-      "count": null,
-      "count_unit": "",
+      "count": 0,
+      "count_unit": "images",
       "status": "pending",
       "license_policy": "license: other (mixed per-record: public domain / CC0 / CC BY / CC BY-SA allowlist only; no blanket license; ShareAlike honoured)",
-      "source": "Planned — allowlist sources only, per-record source_url required",
+      "source": "Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required",
       "relation_to_main": "Planned subset of / alongside main",
-      "verified_on": "",
-      "verification": "HF API returned 401 (not public / not found) on 2026-12-30 — not live, do not cite as published"
+      "verified_on": "2026-12-30",
+      "verification": "HF API returned 200 public on 2026-12-30 but repo contains only .gitattributes (0 images, no dataset card) — repo created, dataset not yet published; marked pending"
     },
     {
       "subset": "Oral Traditions",

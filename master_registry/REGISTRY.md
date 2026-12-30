@@ -13,14 +13,14 @@ MACCI Master Registry
     ├── Thanaka
     ├── Acheik
     ├── Thingyan
-    ├── Lacquerware          (pending — repo created, empty)
-    ├── Performing Arts      (pending — repo created, empty)
-    ├── Food                 (pending)
-    ├── Crafts               (pending)
+    ├── Lacquerware
+    ├── Performing Arts
+    ├── Food                 (pending — repo created, empty)
+    ├── Crafts               (pending — repo created, empty)
     ├── Ethnic Cultures      (pending)
     ├── Festivals            (pending)
     ├── Traditional Knowledge (published, text glossary)
-    ├── Architecture         (pending)
+    ├── Architecture         (pending — repo created, empty)
     └── Oral Traditions      (published, text only — no audio yet)
 ```
 
@@ -37,14 +37,14 @@ Machine-readable versions: [`registry.csv`](registry.csv) ·
 | Thanaka | [nanghtikeaung/myanmar-thanaka](https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka) | 25 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | MACCI main + allowlist sources; per-record source_url in metadata |
 | Acheik | [nanghtikeaung/myanmar-acheik](https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik) | 10 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | MACCI main + allowlist sources; 2 source-evidenced + 8 related_unconfirmed context records |
 | Thingyan | [nanghtikeaung/myanmar-thingyan-water-festival](https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival) | 67 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | 47 records from MACCI main + 20 further Wikimedia Commons records |
-| Lacquerware | `nanghtikeaung/myanmar-lacquerware` (repo created, empty) | 0 | Pending — repo created, dataset not yet published | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required |
-| Performing Arts | `nanghtikeaung/myanmar-performing-arts` (repo created, empty) | 0 | Pending — repo created, dataset not yet published | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required |
-| Food | `nanghtikeaung/myanmar-food` (planned) | — | Pending — not live | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Planned — allowlist sources only, per-record source_url required |
-| Crafts | `nanghtikeaung/myanmar-crafts` (planned) | — | Pending — not live | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Planned — allowlist sources only, per-record source_url required |
+| Lacquerware | [nanghtikeaung/myanmar-lacquerware](https://huggingface.co/datasets/nanghtikeaung/myanmar-lacquerware) | 17 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | MACCI main + allowlist sources; per-record source_url in metadata |
+| Performing Arts | [nanghtikeaung/myanmar-performing-arts](https://huggingface.co/datasets/nanghtikeaung/myanmar-performing-arts) | 163 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | MACCI main + allowlist sources; per-record source_url in metadata |
+| Food | `nanghtikeaung/myanmar-food` (repo created, empty) | 0 | Pending — repo created, dataset not yet published | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required |
+| Crafts | `nanghtikeaung/myanmar-crafts` (repo created, empty) | 0 | Pending — repo created, dataset not yet published | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required |
 | Ethnic Cultures | `nanghtikeaung/myanmar-ethnic-cultures` (planned) | — | Pending — not live | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Planned — allowlist sources only, per-record source_url required; ethnicity never inferred from appearance |
 | Festivals | `nanghtikeaung/myanmar-festivals` (planned) | — | Pending — not live | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Planned — allowlist sources only, per-record source_url required |
 | Traditional Knowledge | [nanghtikeaung/myanmar-traditional-knowledge](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-knowledge) | 670 | **Published** | `cc-by-4.0` (original text) | Original Burmese-English glossary authored for MACCI (data/glossary.csv, 670 rows verified) |
-| Architecture | `nanghtikeaung/myanmar-architecture` (planned) | — | Pending — not live | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Planned — allowlist sources only, per-record source_url required |
+| Architecture | `nanghtikeaung/myanmar-architecture` (repo created, empty) | 0 | Pending — repo created, dataset not yet published | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required |
 | Oral Traditions | [nanghtikeaung/myanmar-oral-traditions](https://huggingface.co/datasets/nanghtikeaung/myanmar-oral-traditions) | 534 sentences (text only, no audio yet) | **Published** | `cc0-1.0` (original text, no audio yet) | Original Burmese voice sentence bank authored for MACCI (data/sentences.csv, 534 rows verified); consent/recording plan included, no recordings released |
 
 ## How statuses were verified
@@ -54,18 +54,18 @@ Each planned/published name was checked against the Hugging Face public API
 2026-12-30:
 
 - **Published (images)** = HTTP 200, `private: false`; count = image files
-  (`.jpg/.jpeg/.png/.webp`) in `siblings`: main 10,455 · clothing 508 ·
-  thanaka 25 · acheik 10 · thingyan 67.
+  (`.jpg/.jpeg/.png/.webp`) in `siblings`: macci master (main dataset) 10,455, clothing 508, thanaka 25, acheik 10, thingyan 67, lacquerware 17, performing arts 163.
 - **Published (text)** = HTTP 200, public, with row count verified from the
   data CSV: Traditional Knowledge 670 glossary terms (`cc-by-4.0`, original
   text) · Oral Traditions 534 sentences (`cc0-1.0`, original text,
   **text only — no audio released yet**, do not cite as a speech dataset).
-- **Pending — not live** = HTTP 401 (not public / does not exist): Food,
-  Crafts, Ethnic Cultures, Festivals, Architecture. **Pending — repo
-  created, dataset not yet published** = HTTP 200 but only `.gitattributes`
-  (0 images, no dataset card): Lacquerware, Performing Arts. Pending subsets
-  must not be linked, cited, or described as published until this registry is
-  updated with a verified public repo and count.
+- **Pending — repo created, dataset not yet published** = HTTP 200 but only
+  `.gitattributes` (0 images, no dataset card): Food, Crafts, Architecture.
+- **Pending — not live** = HTTP 401 (not public / does not exist): Ethnic Cultures, Festivals.
+  Pending subsets must not be linked, cited, or described as published until
+  this registry is updated with a verified public repo and count. Parallel
+  subset builds were still landing during verification on 2026-12-30, so
+  re-check the HF API before relying on a pending status.
 
 ## How subsets relate to the main dataset
 
