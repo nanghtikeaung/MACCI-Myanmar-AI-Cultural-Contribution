@@ -8,12 +8,12 @@ MACCI is an independent initiative by Nang Htike Aung to build a legally reusabl
 
 - **Public dataset:** https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset
 - **Myanmar Traditional Clothing subset (515 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing — structured by ethnic group, textile type and historical era; docs/metadata in `myanmar-traditional-clothing/`
-- **Myanmar Thanaka subset (30 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka — dedicated thanaka dataset (face paint, bark logs, grinding stone/kyauk-pyin, market, paste) with bilingual captions and per-record licences
+- **Myanmar Thanaka subset (32 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka — dedicated thanaka dataset (face paint, bark logs, grinding stone/kyauk-pyin, market, paste) with bilingual captions and per-record licences
 - **Myanmar Acheik subset (10 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik
-- **Myanmar Thingyan subset (67 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival
+- **Myanmar Thingyan subset (68 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival
 - **Zenodo archive / DOI (current, v1.1):** [10.5281/zenodo.25788222](https://doi.org/10.5281/zenodo.25788222) (https://zenodo.org/records/25788222)
 - Historical v1.0 DOI: [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373) (https://zenodo.org/records/25744373) — superseded by v1.1, retained for citation history
-- **10,615 public images** with bilingual (Burmese–English) captions and structured cultural annotations
+- **10,617 public images** with bilingual (Burmese–English) captions and structured cultural annotations
 - **21,303 registry items** documenting discovered sources, rights screening, and inclusion decisions (`registry/registry_items.csv`)
 - Sources include Wikimedia Commons and Smithsonian Open Access (Cooper Hewitt), collected only where the applicable license permits collection and redistribution
 - Every record carries its original title, source URL, creator, license name and URL, attribution text, and usage conditions — see `schema/` for the full field description
@@ -28,11 +28,11 @@ Statuses verified against the Hugging Face API on 2026-12-30. **Pending subsets 
 
 | Subset | Hugging Face dataset | Count | Status |
 |---|---|---:|---|
-| MACCI Master (main dataset) | [nanghtikeaung/myanmar-ai-cultural-dataset](https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset) | 10,615 | **Published** |
-| Clothing | [nanghtikeaung/myanmar-traditional-clothing](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing) | 508 | **Published** |
-| Thanaka | [nanghtikeaung/myanmar-thanaka](https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka) | 25 | **Published** |
+| MACCI Master (main dataset) | [nanghtikeaung/myanmar-ai-cultural-dataset](https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset) | 10,617 | **Published** |
+| Clothing | [nanghtikeaung/myanmar-traditional-clothing](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing) | 515 | **Published** |
+| Thanaka | [nanghtikeaung/myanmar-thanaka](https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka) | 32 | **Published** |
 | Acheik | [nanghtikeaung/myanmar-acheik](https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik) | 10 | **Published** |
-| Thingyan | [nanghtikeaung/myanmar-thingyan-water-festival](https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival) | 67 | **Published** |
+| Thingyan | [nanghtikeaung/myanmar-thingyan-water-festival](https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival) | 68 | **Published** |
 | Lacquerware | [nanghtikeaung/myanmar-lacquerware](https://huggingface.co/datasets/nanghtikeaung/myanmar-lacquerware) | 17 | **Published** |
 | Performing Arts | [nanghtikeaung/myanmar-performing-arts](https://huggingface.co/datasets/nanghtikeaung/myanmar-performing-arts) | 163 | **Published** |
 | Food | `nanghtikeaung/myanmar-food` (repo created, empty) | 0 | Pending — repo created, dataset not yet published |
@@ -53,14 +53,13 @@ when true) and `acheik_evidence`. Tagging is evidence-only: the source
 title / original title / source description / caption must explicitly state
 *acheik* or *luntaya* (အချိတ် / လွန်းတရာ) as a standalone term; appearance
 alone never tags a record, and *ngacheik / nga cheik* (glutinous rice) is
-explicitly excluded. Counts: **2 of 10,615** in MACCI main and **2 of 513**
-in Myanmar Traditional Clothing — the same records, `MACCI-000001` and
-`MACCI-010042`.
+explicitly excluded. Counts: **3 of 10,617** in MACCI main and **2 of 515**
+in Myanmar Traditional Clothing (`MACCI-000001` and `MACCI-010042`; the third main record is `MACCI-010508`).
 
 ```python
 from datasets import load_dataset
 ds = load_dataset("nanghtikeaung/myanmar-ai-cultural-dataset", split="train")
-acheik = ds.filter(lambda x: x["is_acheik"])          # 2 records
+acheik = ds.filter(lambda x: x["is_acheik"])          # 3 records
 
 import pandas as pd
 df = pd.read_json(
