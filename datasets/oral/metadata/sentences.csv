@@ -1,0 +1,535 @@
+id,sentence_my,transliteration,english,category,source_term
+MACCI-V-0001,ဒီနေ့ ကျွန်တော် လုံချည် နဲ့ အပြင်သွားမယ်။,Di nay kya naw longyi nae a pyin thwar mal.,Today I will go out with the longyi.,clothing,လုံချည်
+MACCI-V-0002,အမေက ထဘီ ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka htamein ko thay char khauk thein htar par tal.,Mother has folded and stored the htamein carefully.,clothing,ထဘီ
+MACCI-V-0003,ဒီ ပုဆိုး ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di paso yea a yaung ka a yan hla par tal.,The colour of this paso is very beautiful.,clothing,ပုဆိုး
+MACCI-V-0004,ပွဲတက်ဖို့ အင်္ကျီ တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho eingyi ta khu yway htar par tal.,I have chosen a shirt / blouse to attend the event.,clothing,အင်္ကျီ
+MACCI-V-0005,တိုက်ပုံအင်္ကျီ ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,taikpon eingyi ko zay htal hmar wal lo ya par tal.,You can buy taikpon jacket at the market.,clothing,တိုက်ပုံအင်္ကျီ
+MACCI-V-0006,သူမ ရင်ဖုံးအင်္ကျီ နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma yinphone eingyi nae kyi kaung par tal.,She looks good with the front-fastening blouse.,clothing,ရင်ဖုံးအင်္ကျီ
+MACCI-V-0007,ဒီနေ့ ကျွန်တော် ရင်စေ့အင်္ကျီ နဲ့ အပြင်သွားမယ်။,Di nay kya naw yinse eingyi nae a pyin thwar mal.,Today I will go out with the side-fastening blouse.,clothing,ရင်စေ့အင်္ကျီ
+MACCI-V-0008,အမေက ခေါင်းပေါင်း ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka gaung baung ko thay char khauk thein htar par tal.,Mother has folded and stored the gaung baung headwrap carefully.,clothing,ခေါင်းပေါင်း
+MACCI-V-0009,ဒီ ပုဝါ ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di pawa yea a yaung ka a yan hla par tal.,The colour of this shawl / scarf is very beautiful.,clothing,ပုဝါ
+MACCI-V-0010,ပွဲတက်ဖို့ အချိတ် တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho acheik ta khu yway htar par tal.,I have chosen a acheik textile pattern to attend the event.,clothing,အချိတ်
+MACCI-V-0011,လွန်းချိတ် ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,lun acheik ko zay htal hmar wal lo ya par tal.,You can buy lun acheik textile at the market.,clothing,လွန်းချိတ်
+MACCI-V-0012,သူမ ချိတ်ထဘီ နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma acheik htamein nae kyi kaung par tal.,She looks good with the acheik htamein.,clothing,ချိတ်ထဘီ
+MACCI-V-0013,ဒီနေ့ ကျွန်တော် ပိုးထည် နဲ့ အပြင်သွားမယ်။,Di nay kya naw po htay nae a pyin thwar mal.,Today I will go out with the silk fabric.,clothing,ပိုးထည်
+MACCI-V-0014,အမေက ချည်ထည် ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka chi htay ko thay char khauk thein htar par tal.,Mother has folded and stored the cotton fabric carefully.,clothing,ချည်ထည်
+MACCI-V-0015,ဒီ ကတ္တီပါ ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di kattipa yea a yaung ka a yan hla par tal.,The colour of this velvet is very beautiful.,clothing,ကတ္တီပါ
+MACCI-V-0016,ပွဲတက်ဖို့ ဇာထည် တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho za htay ta khu yway htar par tal.,I have chosen a lace fabric to attend the event.,clothing,ဇာထည်
+MACCI-V-0017,ဖဲကြိုး ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,phe kyo ko zay htal hmar wal lo ya par tal.,You can buy ribbon at the market.,clothing,ဖဲကြိုး
+MACCI-V-0018,သူမ ဖိနပ် နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma phinat nae kyi kaung par tal.,She looks good with the shoes / footwear.,clothing,ဖိနပ်
+MACCI-V-0019,ဒီနေ့ ကျွန်တော် ညှပ်ဖိနပ် နဲ့ အပြင်သွားမယ်။,Di nay kya naw hnyat phinat nae a pyin thwar mal.,Today I will go out with the flip-flops.,clothing,ညှပ်ဖိနပ်
+MACCI-V-0020,အမေက ကတ္တီပါဖိနပ် ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka kattipa phinat ko thay char khauk thein htar par tal.,Mother has folded and stored the velvet slippers carefully.,clothing,ကတ္တီပါဖိနပ်
+MACCI-V-0021,ဒီ ခြေအိတ် ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di chay ate yea a yaung ka a yan hla par tal.,The colour of this socks is very beautiful.,clothing,ခြေအိတ်
+MACCI-V-0022,ပွဲတက်ဖို့ ဦးထုပ် တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho oo htote ta khu yway htar par tal.,I have chosen a hat / cap to attend the event.,clothing,ဦးထုပ်
+MACCI-V-0023,ခမောက် ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,khamauk ko zay htal hmar wal lo ya par tal.,You can buy khamauk bamboo hat at the market.,clothing,ခမောက်
+MACCI-V-0024,သူမ ထီး နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma hti nae kyi kaung par tal.,She looks good with the umbrella.,clothing,ထီး
+MACCI-V-0025,ဒီနေ့ ကျွန်တော် လက်အိတ် နဲ့ အပြင်သွားမယ်။,Di nay kya naw let ate nae a pyin thwar mal.,Today I will go out with the gloves.,clothing,လက်အိတ်
+MACCI-V-0026,အမေက ခါးပတ် ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka kha pat ko thay char khauk thein htar par tal.,Mother has folded and stored the belt carefully.,clothing,ခါးပတ်
+MACCI-V-0027,ဒီ ကြယ်သီး ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di kyay thee yea a yaung ka a yan hla par tal.,The colour of this button is very beautiful.,clothing,ကြယ်သီး
+MACCI-V-0028,ပွဲတက်ဖို့ အိတ်ကပ် တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho ate kat ta khu yway htar par tal.,I have chosen a pocket to attend the event.,clothing,အိတ်ကပ်
+MACCI-V-0029,ကော်လာ ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,kaw la ko zay htal hmar wal lo ya par tal.,You can buy collar at the market.,clothing,ကော်လာ
+MACCI-V-0030,သူမ လက်ရှည် နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma let shay nae kyi kaung par tal.,She looks good with the long sleeves.,clothing,လက်ရှည်
+MACCI-V-0031,ဒီနေ့ ကျွန်တော် လက်တို နဲ့ အပြင်သွားမယ်။,Di nay kya naw let to nae a pyin thwar mal.,Today I will go out with the short sleeves.,clothing,လက်တို
+MACCI-V-0032,အမေက ဘောင်းဘီ ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka baung bi ko thay char khauk thein htar par tal.,Mother has folded and stored the trousers carefully.,clothing,ဘောင်းဘီ
+MACCI-V-0033,ဒီ ဘောင်းဘီတို ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di baung bi to yea a yaung ka a yan hla par tal.,The colour of this shorts is very beautiful.,clothing,ဘောင်းဘီတို
+MACCI-V-0034,ပွဲတက်ဖို့ စကပ် တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho sa kat ta khu yway htar par tal.,I have chosen a skirt to attend the event.,clothing,စကပ်
+MACCI-V-0035,ဂါဝန် ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,ga wun ko zay htal hmar wal lo ya par tal.,You can buy dress / gown at the market.,clothing,ဂါဝန်
+MACCI-V-0036,သူမ အပေါ်ဝတ်အင်္ကျီ နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma a paw wut eingyi nae kyi kaung par tal.,She looks good with the jacket / coat.,clothing,အပေါ်ဝတ်အင်္ကျီ
+MACCI-V-0037,ဒီနေ့ ကျွန်တော် မိုးကာအင်္ကျီ နဲ့ အပြင်သွားမယ်။,Di nay kya naw mo ka eingyi nae a pyin thwar mal.,Today I will go out with the raincoat.,clothing,မိုးကာအင်္ကျီ
+MACCI-V-0038,အမေက ဆွယ်တာ ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka sway ta ko thay char khauk thein htar par tal.,Mother has folded and stored the sweater carefully.,clothing,ဆွယ်တာ
+MACCI-V-0039,ဒီ တီရှပ် ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di ti shat yea a yaung ka a yan hla par tal.,The colour of this T-shirt is very beautiful.,clothing,တီရှပ်
+MACCI-V-0040,ပွဲတက်ဖို့ ဂျင်းဘောင်းဘီ တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho jin baung bi ta khu yway htar par tal.,I have chosen a jeans to attend the event.,clothing,ဂျင်းဘောင်းဘီ
+MACCI-V-0041,အားကစားဝတ်စုံ ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,a ka sar wut sone ko zay htal hmar wal lo ya par tal.,You can buy sportswear at the market.,clothing,အားကစားဝတ်စုံ
+MACCI-V-0042,သူမ အိပ်ဝတ်စုံ နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma ate wut sone nae kyi kaung par tal.,She looks good with the pyjamas.,clothing,အိပ်ဝတ်စုံ
+MACCI-V-0043,ဒီနေ့ ကျွန်တော် ရေကူးဝတ်စုံ နဲ့ အပြင်သွားမယ်။,Di nay kya naw yay ku wut sone nae a pyin thwar mal.,Today I will go out with the swimsuit.,clothing,ရေကူးဝတ်စုံ
+MACCI-V-0044,အမေက လက်ဝတ်ရတနာ ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka let wut ya da na ko thay char khauk thein htar par tal.,Mother has folded and stored the jewellery carefully.,clothing,လက်ဝတ်ရတနာ
+MACCI-V-0045,ဒီ နားကပ် ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di na kat yea a yaung ka a yan hla par tal.,The colour of this earrings is very beautiful.,clothing,နားကပ်
+MACCI-V-0046,ပွဲတက်ဖို့ ဆွဲကြိုး တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho swel kyo ta khu yway htar par tal.,I have chosen a necklace to attend the event.,clothing,ဆွဲကြိုး
+MACCI-V-0047,လက်ကောက် ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,let kauk ko zay htal hmar wal lo ya par tal.,You can buy bracelet / bangle at the market.,clothing,လက်ကောက်
+MACCI-V-0048,သူမ လက်စွပ် နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma let swut nae kyi kaung par tal.,She looks good with the ring.,clothing,လက်စွပ်
+MACCI-V-0049,ဒီနေ့ ကျွန်တော် ခြေကျင်း နဲ့ အပြင်သွားမယ်။,Di nay kya naw chay kyi nae a pyin thwar mal.,Today I will go out with the anklet.,clothing,ခြေကျင်း
+MACCI-V-0050,အမေက ဆံထိုး ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka san hto ko thay char khauk thein htar par tal.,Mother has folded and stored the hairpin carefully.,clothing,ဆံထိုး
+MACCI-V-0051,ဒီ ဆံပင်ဘီး ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di san pin bee yea a yaung ka a yan hla par tal.,The colour of this hair comb is very beautiful.,clothing,ဆံပင်ဘီး
+MACCI-V-0052,ပွဲတက်ဖို့ ခေါင်းစည်းကြိုး တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho gaung see kyo ta khu yway htar par tal.,I have chosen a hair tie to attend the event.,clothing,ခေါင်းစည်းကြိုး
+MACCI-V-0053,မျက်မှန် ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,myet hman ko zay htal hmar wal lo ya par tal.,You can buy glasses at the market.,clothing,မျက်မှန်
+MACCI-V-0054,သူမ နေကာမျက်မှန် နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma nay ka myet hman nae kyi kaung par tal.,She looks good with the sunglasses.,clothing,နေကာမျက်မှန်
+MACCI-V-0055,ဒီနေ့ ကျွန်တော် နာရီ နဲ့ အပြင်သွားမယ်။,Di nay kya naw na yi nae a pyin thwar mal.,Today I will go out with the watch / clock.,clothing,နာရီ
+MACCI-V-0056,အမေက လွယ်အိတ် ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka lwal ate ko thay char khauk thein htar par tal.,Mother has folded and stored the shoulder bag carefully.,clothing,လွယ်အိတ်
+MACCI-V-0057,ဒီ လက်ဆွဲအိတ် ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di let swal ate yea a yaung ka a yan hla par tal.,The colour of this handbag is very beautiful.,clothing,လက်ဆွဲအိတ်
+MACCI-V-0058,ပွဲတက်ဖို့ ကျောပိုးအိတ် တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho kyaw po ate ta khu yway htar par tal.,I have chosen a backpack to attend the event.,clothing,ကျောပိုးအိတ်
+MACCI-V-0059,ပိုက်ဆံအိတ် ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,pite san ate ko zay htal hmar wal lo ya par tal.,You can buy wallet / purse at the market.,clothing,ပိုက်ဆံအိတ်
+MACCI-V-0060,သူမ ရွှေချည် နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma shwe chi nae kyi kaung par tal.,She looks good with the gold thread.,clothing,ရွှေချည်
+MACCI-V-0061,ဒီနေ့ ကျွန်တော် ငွေချည် နဲ့ အပြင်သွားမယ်။,Di nay kya naw ngwe chi nae a pyin thwar mal.,Today I will go out with the silver thread.,clothing,ငွေချည်
+MACCI-V-0062,အမေက ပန်းထိုး ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka pan hto ko thay char khauk thein htar par tal.,Mother has folded and stored the embroidery carefully.,clothing,ပန်းထိုး
+MACCI-V-0063,ဒီ ယက်ကန်း ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di yet kan yea a yaung ka a yan hla par tal.,The colour of this weaving is very beautiful.,clothing,ယက်ကန်း
+MACCI-V-0064,ပွဲတက်ဖို့ ရက်ကန်းစင် တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho yet kan sin ta khu yway htar par tal.,I have chosen a loom to attend the event.,clothing,ရက်ကန်းစင်
+MACCI-V-0065,ချည်မျှင် ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,chi hmyin ko zay htal hmar wal lo ya par tal.,You can buy yarn / thread at the market.,clothing,ချည်မျှင်
+MACCI-V-0066,သူမ အပ် နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma at nae kyi kaung par tal.,She looks good with the needle.,clothing,အပ်
+MACCI-V-0067,ဒီနေ့ ကျွန်တော် အပ်ချည် နဲ့ အပြင်သွားမယ်။,Di nay kya naw at chi nae a pyin thwar mal.,Today I will go out with the sewing thread.,clothing,အပ်ချည်
+MACCI-V-0068,အမေက ချုပ်ရိုး ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka chote yo ko thay char khauk thein htar par tal.,Mother has folded and stored the seam / stitching carefully.,clothing,ချုပ်ရိုး
+MACCI-V-0069,ဒီ အနားသတ် ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di a nar that yea a yaung ka a yan hla par tal.,The colour of this hem is very beautiful.,clothing,အနားသတ်
+MACCI-V-0070,ပွဲတက်ဖို့ ပိတ်စ တစ်ခု ရွေးထားပါတယ်။,Pwe tat pho pate sa ta khu yway htar par tal.,I have chosen a cloth / fabric to attend the event.,clothing,ပိတ်စ
+MACCI-V-0071,ရိုးရာဝတ်စုံ ကို ဈေးထဲမှာ ဝယ်လို့ရပါတယ်။,yo yar wut sone ko zay htal hmar wal lo ya par tal.,You can buy traditional outfit at the market.,clothing,ရိုးရာဝတ်စုံ
+MACCI-V-0072,သူမ မင်္ဂလာဝတ်စုံ နဲ့ ကြည့်ကောင်းပါတယ်။,Thu ma mingala wut sone nae kyi kaung par tal.,She looks good with the wedding outfit.,clothing,မင်္ဂလာဝတ်စုံ
+MACCI-V-0073,ဒီနေ့ ကျွန်တော် ကျောင်းဝတ်စုံ နဲ့ အပြင်သွားမယ်။,Di nay kya naw kyaung wut sone nae a pyin thwar mal.,Today I will go out with the school uniform.,clothing,ကျောင်းဝတ်စုံ
+MACCI-V-0074,အမေက ခေါင်းစည်း ကို သေချာ ခေါက်သိမ်းထားပါတယ်။,A may ka gaung see ko thay char khauk thein htar par tal.,Mother has folded and stored the headband carefully.,clothing,ခေါင်းစည်း
+MACCI-V-0075,ဒီ မာဖလာ ရဲ့ အရောင်က အရမ်းလှပါတယ်။,Di ma pha lar yea a yaung ka a yan hla par tal.,The colour of this scarf / muffler is very beautiful.,clothing,မာဖလာ
+MACCI-V-0076,ထမင်း ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,hta min ko ein hmar a myal saung htar par tal.,We always keep cooked rice at home.,food,ထမင်း
+MACCI-V-0077,အမေက ဆန် ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka san ko ein hmar pyin sin pay par tal.,Mother prepares uncooked rice at home.,food,ဆန်
+MACCI-V-0078,ကောက်ညှင်း က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,kauk hnyin ka Myanmar mi pho chaung hmar a thone myar par tal.,glutinous rice is widely used in Myanmar kitchens.,food,ကောက်ညှင်း
+MACCI-V-0079,ဈေးမှာ ထမင်းကြော် လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar hta min kyaw lat lat sat sat ya naing par tal.,Fresh fried rice is available at the market.,food,ထမင်းကြော်
+MACCI-V-0080,ကျေးဇူးပြုပြီး ထမင်းသုပ် နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi hta min thote nae nae htat pay par.,Please give me a little more rice salad.,food,ထမင်းသုပ်
+MACCI-V-0081,ဒီ မုန့်ဟင်းခါး ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di mont hin khar yea a ya thar ka a yan kaung par tal.,This mohinga tastes very good.,food,မုန့်ဟင်းခါး
+MACCI-V-0082,အုန်းနို့ခေါက်ဆွဲ ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,ohn no khauk swe ko ein hmar a myal saung htar par tal.,We always keep coconut noodle soup at home.,food,အုန်းနို့ခေါက်ဆွဲ
+MACCI-V-0083,အမေက ရှမ်းခေါက်ဆွဲ ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka shan khauk swe ko ein hmar pyin sin pay par tal.,Mother prepares Shan noodles at home.,food,ရှမ်းခေါက်ဆွဲ
+MACCI-V-0084,ခေါက်ဆွဲ က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,khauk swe ka Myanmar mi pho chaung hmar a thone myar par tal.,noodles is widely used in Myanmar kitchens.,food,ခေါက်ဆွဲ
+MACCI-V-0085,ဈေးမှာ ခေါက်ဆွဲသုပ် လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar khauk swe thote lat lat sat sat ya naing par tal.,Fresh noodle salad is available at the market.,food,ခေါက်ဆွဲသုပ်
+MACCI-V-0086,ကျေးဇူးပြုပြီး နန်းကြီးသုပ် နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi nan gyi thote nae nae htat pay par.,Please give me a little more nan gyi thoke.,food,နန်းကြီးသုပ်
+MACCI-V-0087,ဒီ နန်းပြားသုပ် ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di nan bya thote yea a ya thar ka a yan kaung par tal.,This nan bya thoke tastes very good.,food,နန်းပြားသုပ်
+MACCI-V-0088,ကြာဆံချက် ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,kya zan chet ko ein hmar a myal saung htar par tal.,We always keep glass noodle soup at home.,food,ကြာဆံချက်
+MACCI-V-0089,အမေက ဆီချက် ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka si chet ko ein hmar pyin sin pay par tal.,Mother prepares si chet noodles at home.,food,ဆီချက်
+MACCI-V-0090,ဖက်ထုပ် က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,phet htoke ka Myanmar mi pho chaung hmar a thone myar par tal.,dumpling / wonton is widely used in Myanmar kitchens.,food,ဖက်ထုပ်
+MACCI-V-0091,ဈေးမှာ ပေါက်စီ လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar pauk si lat lat sat sat ya naing par tal.,Fresh steamed bun is available at the market.,food,ပေါက်စီ
+MACCI-V-0092,ကျေးဇူးပြုပြီး အီကြာကွေး နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi ee kya kway nae nae htat pay par.,Please give me a little more fried dough stick.,food,အီကြာကွေး
+MACCI-V-0093,ဒီ ပလာတာ ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di pa la tar yea a ya thar ka a yan kaung par tal.,This paratha tastes very good.,food,ပလာတာ
+MACCI-V-0094,နံပြား ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,nan bya ko ein hmar a myal saung htar par tal.,We always keep flatbread at home.,food,နံပြား
+MACCI-V-0095,အမေက ထပ်တရာ ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka htat ta yar ko ein hmar pyin sin pay par tal.,Mother prepares htattaya layered flatbread at home.,food,ထပ်တရာ
+MACCI-V-0096,မုန့်လင်မယား က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,mont lin ma yar ka Myanmar mi pho chaung hmar a thone myar par tal.,mont lin maya is widely used in Myanmar kitchens.,food,မုန့်လင်မယား
+MACCI-V-0097,ဈေးမှာ မုန့်ဖက်ထုပ် လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar mont phet htoke lat lat sat sat ya naing par tal.,Fresh mont phet htoke is available at the market.,food,မုန့်ဖက်ထုပ်
+MACCI-V-0098,ကျေးဇူးပြုပြီး မုန့်လုံးရေပေါ် နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi mont lone yay paw nae nae htat pay par.,Please give me a little more mont lone yay paw.,food,မုန့်လုံးရေပေါ်
+MACCI-V-0099,ဒီ ရွှေရင်အေး ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di shwe yin aye yea a ya thar ka a yan kaung par tal.,This shwe yin aye tastes very good.,food,ရွှေရင်အေး
+MACCI-V-0100,ဖာလူဒါ ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,pha lu dar ko ein hmar a myal saung htar par tal.,We always keep falooda at home.,food,ဖာလူဒါ
+MACCI-V-0101,အမေက ကျောက်ကျော ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka kyauk kyaw ko ein hmar pyin sin pay par tal.,Mother prepares agar jelly at home.,food,ကျောက်ကျော
+MACCI-V-0102,သာကူ က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,thar ku ka Myanmar mi pho chaung hmar a thone myar par tal.,sago is widely used in Myanmar kitchens.,food,သာကူ
+MACCI-V-0103,ဈေးမှာ ထန်းလျက် လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar htan lyet lat lat sat sat ya naing par tal.,Fresh palm sugar is available at the market.,food,ထန်းလျက်
+MACCI-V-0104,ကျေးဇူးပြုပြီး သကြား နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi tha kyar nae nae htat pay par.,Please give me a little more sugar.,food,သကြား
+MACCI-V-0105,ဒီ ဆား ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di sar yea a ya thar ka a yan kaung par tal.,This salt tastes very good.,food,ဆား
+MACCI-V-0106,ငရုတ်သီး ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,nga yoke thee ko ein hmar a myal saung htar par tal.,We always keep chilli at home.,food,ငရုတ်သီး
+MACCI-V-0107,အမေက ငရုတ်ကောင်း ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka nga yoke kaung ko ein hmar pyin sin pay par tal.,Mother prepares black pepper at home.,food,ငရုတ်ကောင်း
+MACCI-V-0108,နနွင်း က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,na nwin ka Myanmar mi pho chaung hmar a thone myar par tal.,turmeric is widely used in Myanmar kitchens.,food,နနွင်း
+MACCI-V-0109,ဈေးမှာ ဂျင်း လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar gyin lat lat sat sat ya naing par tal.,Fresh ginger is available at the market.,food,ဂျင်း
+MACCI-V-0110,ကျေးဇူးပြုပြီး ကြက်သွန်ဖြူ နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi kyet thun phyu nae nae htat pay par.,Please give me a little more garlic.,food,ကြက်သွန်ဖြူ
+MACCI-V-0111,ဒီ ကြက်သွန်နီ ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di kyet thun ni yea a ya thar ka a yan kaung par tal.,This onion / shallot tastes very good.,food,ကြက်သွန်နီ
+MACCI-V-0112,စပါးလင် ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,sa par lin ko ein hmar a myal saung htar par tal.,We always keep lemongrass at home.,food,စပါးလင်
+MACCI-V-0113,အမေက ပူစီနံ ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka pu si nan ko ein hmar pyin sin pay par tal.,Mother prepares mint at home.,food,ပူစီနံ
+MACCI-V-0114,နံနံပင် က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,nan nan pin ka Myanmar mi pho chaung hmar a thone myar par tal.,coriander leaves is widely used in Myanmar kitchens.,food,နံနံပင်
+MACCI-V-0115,ဈေးမှာ ပင်စိမ်း လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar pin sein lat lat sat sat ya naing par tal.,Fresh basil is available at the market.,food,ပင်စိမ်း
+MACCI-V-0116,ကျေးဇူးပြုပြီး မန်ကျည်းသီး နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi man kyi thee nae nae htat pay par.,Please give me a little more tamarind.,food,မန်ကျည်းသီး
+MACCI-V-0117,ဒီ သံပရာသီး ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di than pa yar thee yea a ya thar ka a yan kaung par tal.,This lime tastes very good.,food,သံပရာသီး
+MACCI-V-0118,အုန်းသီး ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,ohn thee ko ein hmar a myal saung htar par tal.,We always keep coconut at home.,food,အုန်းသီး
+MACCI-V-0119,အမေက အုန်းနို့ ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka ohn no ko ein hmar pyin sin pay par tal.,Mother prepares coconut milk at home.,food,အုန်းနို့
+MACCI-V-0120,မြေပဲ က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,myay pe ka Myanmar mi pho chaung hmar a thone myar par tal.,peanut is widely used in Myanmar kitchens.,food,မြေပဲ
+MACCI-V-0121,ဈေးမှာ နှမ်း လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar hnan lat lat sat sat ya naing par tal.,Fresh sesame is available at the market.,food,နှမ်း
+MACCI-V-0122,ကျေးဇူးပြုပြီး ငါးပိ နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi nga pi nae nae htat pay par.,Please give me a little more ngapi fermented paste.,food,ငါးပိ
+MACCI-V-0123,ဒီ ငါးငံပြာရည် ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di nga ngan bya yay yea a ya thar ka a yan kaung par tal.,This fish sauce tastes very good.,food,ငါးငံပြာရည်
+MACCI-V-0124,ပဲငံပြာရည် ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,pe ngan bya yay ko ein hmar a myal saung htar par tal.,We always keep soy sauce at home.,food,ပဲငံပြာရည်
+MACCI-V-0125,အမေက ဆီ ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka si ko ein hmar pyin sin pay par tal.,Mother prepares oil at home.,food,ဆီ
+MACCI-V-0126,ပဲဆီ က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,pe si ka Myanmar mi pho chaung hmar a thone myar par tal.,peanut oil is widely used in Myanmar kitchens.,food,ပဲဆီ
+MACCI-V-0127,ဈေးမှာ နှမ်းဆီ လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar hnan si lat lat sat sat ya naing par tal.,Fresh sesame oil is available at the market.,food,နှမ်းဆီ
+MACCI-V-0128,ကျေးဇူးပြုပြီး ဟင်း နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi hin nae nae htat pay par.,Please give me a little more curry / dish.,food,ဟင်း
+MACCI-V-0129,ဒီ ကြက်သားဟင်း ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di kyet thar hin yea a ya thar ka a yan kaung par tal.,This chicken curry tastes very good.,food,ကြက်သားဟင်း
+MACCI-V-0130,ဝက်သားဟင်း ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,wet thar hin ko ein hmar a myal saung htar par tal.,We always keep pork curry at home.,food,ဝက်သားဟင်း
+MACCI-V-0131,အမေက အမဲသားဟင်း ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka a me thar hin ko ein hmar pyin sin pay par tal.,Mother prepares beef curry at home.,food,အမဲသားဟင်း
+MACCI-V-0132,ငါးဟင်း က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,nga hin ka Myanmar mi pho chaung hmar a thone myar par tal.,fish curry is widely used in Myanmar kitchens.,food,ငါးဟင်း
+MACCI-V-0133,ဈေးမှာ ပုစွန်ဟင်း လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar pa zun hin lat lat sat sat ya naing par tal.,Fresh prawn curry is available at the market.,food,ပုစွန်ဟင်း
+MACCI-V-0134,ကျေးဇူးပြုပြီး ဟင်းချို နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi hin cho nae nae htat pay par.,Please give me a little more soup.,food,ဟင်းချို
+MACCI-V-0135,ဒီ ချဉ်ရည်ဟင်း ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di chin yay hin yea a ya thar ka a yan kaung par tal.,This sour soup tastes very good.,food,ချဉ်ရည်ဟင်း
+MACCI-V-0136,ပဲဟင်း ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,pe hin ko ein hmar a myal saung htar par tal.,We always keep lentil / bean soup at home.,food,ပဲဟင်း
+MACCI-V-0137,အမေက အသုပ် ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka a thote ko ein hmar pyin sin pay par tal.,Mother prepares thoke salad at home.,food,အသုပ်
+MACCI-V-0138,လက်ဖက်သုပ် က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,let phet thote ka Myanmar mi pho chaung hmar a thone myar par tal.,tea leaf salad is widely used in Myanmar kitchens.,food,လက်ဖက်သုပ်
+MACCI-V-0139,ဈေးမှာ ဂျင်းသုပ် လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar gyin thote lat lat sat sat ya naing par tal.,Fresh ginger salad is available at the market.,food,ဂျင်းသုပ်
+MACCI-V-0140,ကျေးဇူးပြုပြီး ခရမ်းချဉ်သီးသုပ် နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi kha yan chin thee thote nae nae htat pay par.,Please give me a little more tomato salad.,food,ခရမ်းချဉ်သီးသုပ်
+MACCI-V-0141,ဒီ သရက်သီးသုပ် ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di tha yet thee thote yea a ya thar ka a yan kaung par tal.,This mango salad tastes very good.,food,သရက်သီးသုပ်
+MACCI-V-0142,ထမင်းဝိုင်း ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,hta min wai ko ein hmar a myal saung htar par tal.,We always keep meal spread at home.,food,ထမင်းဝိုင်း
+MACCI-V-0143,အမေက လက်ဖက်ရည် ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka let phet yay ko ein hmar pyin sin pay par tal.,Mother prepares milk tea at home.,food,လက်ဖက်ရည်
+MACCI-V-0144,ရေနွေးကြမ်း က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,yay nway kyan ka Myanmar mi pho chaung hmar a thone myar par tal.,plain hot tea is widely used in Myanmar kitchens.,food,ရေနွေးကြမ်း
+MACCI-V-0145,ဈေးမှာ ကော်ဖီ လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar kaw phi lat lat sat sat ya naing par tal.,Fresh coffee is available at the market.,food,ကော်ဖီ
+MACCI-V-0146,ကျေးဇူးပြုပြီး သစ်သီး နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi thit thee nae nae htat pay par.,Please give me a little more fruit.,food,သစ်သီး
+MACCI-V-0147,ဒီ သရက်သီး ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di tha yet thee yea a ya thar ka a yan kaung par tal.,This mango tastes very good.,food,သရက်သီး
+MACCI-V-0148,ငှက်ပျောသီး ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,nghet pyaw thee ko ein hmar a myal saung htar par tal.,We always keep banana at home.,food,ငှက်ပျောသီး
+MACCI-V-0149,အမေက နာနတ်သီး ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka nar nat thee ko ein hmar pyin sin pay par tal.,Mother prepares pineapple at home.,food,နာနတ်သီး
+MACCI-V-0150,သင်္ဘောသီး က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,thin baw thee ka Myanmar mi pho chaung hmar a thone myar par tal.,papaya is widely used in Myanmar kitchens.,food,သင်္ဘောသီး
+MACCI-V-0151,ဈေးမှာ ဖရဲသီး လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar pha ye thee lat lat sat sat ya naing par tal.,Fresh watermelon is available at the market.,food,ဖရဲသီး
+MACCI-V-0152,ကျေးဇူးပြုပြီး ဒူးရင်းသီး နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi du yin thee nae nae htat pay par.,Please give me a little more durian.,food,ဒူးရင်းသီး
+MACCI-V-0153,ဒီ မင်းကွတ်သီး ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di min kwut thee yea a ya thar ka a yan kaung par tal.,This mangosteen tastes very good.,food,မင်းကွတ်သီး
+MACCI-V-0154,ကြက်မောက်သီး ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,kyet mauk thee ko ein hmar a myal saung htar par tal.,We always keep rambutan at home.,food,ကြက်မောက်သီး
+MACCI-V-0155,အမေက လိမ္မော်သီး ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka lain maw thee ko ein hmar pyin sin pay par tal.,Mother prepares orange at home.,food,လိမ္မော်သီး
+MACCI-V-0156,စပျစ်သီး က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,sa pyit thee ka Myanmar mi pho chaung hmar a thone myar par tal.,grape is widely used in Myanmar kitchens.,food,စပျစ်သီး
+MACCI-V-0157,ဈေးမှာ ပန်းသီး လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar pan thee lat lat sat sat ya naing par tal.,Fresh apple is available at the market.,food,ပန်းသီး
+MACCI-V-0158,ကျေးဇူးပြုပြီး အုန်းရည် နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi ohn yay nae nae htat pay par.,Please give me a little more coconut water.,food,အုန်းရည်
+MACCI-V-0159,ဒီ မုန့် ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di mont yea a ya thar ka a yan kaung par tal.,This snack / cake tastes very good.,food,မုန့်
+MACCI-V-0160,ကောက်ညှင်းထုပ် ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,kauk hnyin htoke ko ein hmar a myal saung htar par tal.,We always keep sticky rice parcel at home.,food,ကောက်ညှင်းထုပ်
+MACCI-V-0161,အမေက ဆီထမင်း ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka si hta min ko ein hmar pyin sin pay par tal.,Mother prepares oily rice at home.,food,ဆီထမင်း
+MACCI-V-0162,အုန်းထမင်း က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,ohn hta min ka Myanmar mi pho chaung hmar a thone myar par tal.,coconut rice is widely used in Myanmar kitchens.,food,အုန်းထမင်း
+MACCI-V-0163,ဈေးမှာ ထောပတ်ထမင်း လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar htaw pat hta min lat lat sat sat ya naing par tal.,Fresh butter rice is available at the market.,food,ထောပတ်ထမင်း
+MACCI-V-0164,ကျေးဇူးပြုပြီး ဒံပေါက် နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi dan bauk nae nae htat pay par.,Please give me a little more danbauk biryani.,food,ဒံပေါက်
+MACCI-V-0165,ဒီ အကြော် ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di a kyaw yea a ya thar ka a yan kaung par tal.,This fritters tastes very good.,food,အကြော်
+MACCI-V-0166,ဘူးသီးကြော် ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,bu thee kyaw ko ein hmar a myal saung htar par tal.,We always keep bottle gourd fritter at home.,food,ဘူးသီးကြော်
+MACCI-V-0167,အမေက ကြက်သွန်ကြော် ကို အိမ်မှာ ပြင်ဆင်ပေးပါတယ်။,A may ka kyet thun kyaw ko ein hmar pyin sin pay par tal.,Mother prepares onion fritter at home.,food,ကြက်သွန်ကြော်
+MACCI-V-0168,ပဲကြော် က မြန်မာ့မီးဖိုချောင်မှာ အသုံးများပါတယ်။,pe kyaw ka Myanmar mi pho chaung hmar a thone myar par tal.,bean fritter is widely used in Myanmar kitchens.,food,ပဲကြော်
+MACCI-V-0169,ဈေးမှာ တို့ဟူး လတ်လတ်ဆတ်ဆတ် ရနိုင်ပါတယ်။,Zay hmar to hu lat lat sat sat ya naing par tal.,Fresh tofu / chickpea tofu is available at the market.,food,တို့ဟူး
+MACCI-V-0170,ကျေးဇူးပြုပြီး တို့ဟူးနွေး နည်းနည်း ထပ်ပေးပါ။,Kyay zu pyu pyi to hu nway nae nae htat pay par.,Please give me a little more warm tofu dish.,food,တို့ဟူးနွေး
+MACCI-V-0171,ဒီ အချဉ် ရဲ့ အရသာက အရမ်းကောင်းပါတယ်။,Di a chin yea a ya thar ka a yan kaung par tal.,This pickle tastes very good.,food,အချဉ်
+MACCI-V-0172,သရက်ချဉ် ကို အိမ်မှာ အမြဲဆောင်ထားပါတယ်။,tha yet chin ko ein hmar a myal saung htar par tal.,We always keep pickled mango at home.,food,သရက်ချဉ်
+MACCI-V-0173,သင်္ကြန် ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,thingyan yauk yin mi thar su tway su way kya par tal.,"When Thingyan arrives, families gather together.",festival,သင်္ကြန်
+MACCI-V-0174,ကျွန်တော်တို့ နှစ်သစ်ကူး အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do hnit thit ku a twet kyo tin pyin sin nay par tal.,We are preparing in advance for New Year.,festival,နှစ်သစ်ကူး
+MACCI-V-0175,တန်ခူး က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,tagu ka lu a myar pyaw shwin tae a chain phyit par tal.,Tagu month is a time when many people are happy.,festival,တန်ခူး
+MACCI-V-0176,ဒီနှစ် ကဆုန် ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit kason ko thu ngal chin tway nae phyat than mal.,This year I will spend Kason month with friends.,festival,ကဆုန်
+MACCI-V-0177,နယုန် အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,nayon a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about Nayon month.,festival,နယုန်
+MACCI-V-0178,ဝါဆို အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,waso a chain hmar lan tway hmar lu si kar nay par tal.,"During Waso month, the streets are lively with people.",festival,ဝါဆို
+MACCI-V-0179,ဝါခေါင် ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,wagaung yauk yin mi thar su tway su way kya par tal.,"When Wagaung month arrives, families gather together.",festival,ဝါခေါင်
+MACCI-V-0180,ကျွန်တော်တို့ တော်သလင်း အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do tawthalin a twet kyo tin pyin sin nay par tal.,We are preparing in advance for Tawthalin month.,festival,တော်သလင်း
+MACCI-V-0181,သီတင်းကျွတ် က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,thadingyut ka lu a myar pyaw shwin tae a chain phyit par tal.,Thadingyut month is a time when many people are happy.,festival,သီတင်းကျွတ်
+MACCI-V-0182,ဒီနှစ် တန်ဆောင်မုန်း ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit tazaungmon ko thu ngal chin tway nae phyat than mal.,This year I will spend Tazaungmon month with friends.,festival,တန်ဆောင်မုန်း
+MACCI-V-0183,နတ်တော် အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,natdaw a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about Natdaw month.,festival,နတ်တော်
+MACCI-V-0184,ပြာသို အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,pyatho a chain hmar lan tway hmar lu si kar nay par tal.,"During Pyatho month, the streets are lively with people.",festival,ပြာသို
+MACCI-V-0185,တပို့တွဲ ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,tabodwe yauk yin mi thar su tway su way kya par tal.,"When Tabodwe month arrives, families gather together.",festival,တပို့တွဲ
+MACCI-V-0186,ကျွန်တော်တို့ တပေါင်း အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do tabaung a twet kyo tin pyin sin nay par tal.,We are preparing in advance for Tabaung month.,festival,တပေါင်း
+MACCI-V-0187,လပြည့်နေ့ က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,la pyae nay ka lu a myar pyaw shwin tae a chain phyit par tal.,full moon day is a time when many people are happy.,festival,လပြည့်နေ့
+MACCI-V-0188,ဒီနှစ် လဆန်း ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit la san ko thu ngal chin tway nae phyat than mal.,This year I will spend waxing moon with friends.,festival,လဆန်း
+MACCI-V-0189,လဆုတ် အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,la sote a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about waning moon.,festival,လဆုတ်
+MACCI-V-0190,လကွယ် အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,la kwal a chain hmar lan tway hmar lu si kar nay par tal.,"During new moon, the streets are lively with people.",festival,လကွယ်
+MACCI-V-0191,ပွဲတော် ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,pwe taw yauk yin mi thar su tway su way kya par tal.,"When festival arrives, families gather together.",festival,ပွဲတော်
+MACCI-V-0192,ကျွန်တော်တို့ ရိုးရာပွဲတော် အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do yo yar pwe taw a twet kyo tin pyin sin nay par tal.,We are preparing in advance for traditional festival.,festival,ရိုးရာပွဲတော်
+MACCI-V-0193,ရေကစားပွဲ က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,yay ka sar pwe ka lu a myar pyaw shwin tae a chain phyit par tal.,water festival activities is a time when many people are happy.,festival,ရေကစားပွဲ
+MACCI-V-0194,ဒီနှစ် ရေပက်ခြင်း ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit yay pat chin ko thu ngal chin tway nae phyat than mal.,This year I will spend water splashing with friends.,festival,ရေပက်ခြင်း
+MACCI-V-0195,မဏ္ဍပ် အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,man dat a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about festival pavilion.,festival,မဏ္ဍပ်
+MACCI-V-0196,အတာအိုး အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,a tar oh a chain hmar lan tway hmar lu si kar nay par tal.,"During ata pot, the streets are lively with people.",festival,အတာအိုး
+MACCI-V-0197,ပိတောက်ပန်း ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,pi tauk pan yauk yin mi thar su tway su way kya par tal.,"When padauk flower arrives, families gather together.",festival,ပိတောက်ပန်း
+MACCI-V-0198,ကျွန်တော်တို့ မီးထွန်းပွဲ အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do mee htun pwe a twet kyo tin pyin sin nay par tal.,We are preparing in advance for festival of lights.,festival,မီးထွန်းပွဲ
+MACCI-V-0199,မီးပုံးပျံ က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,mee pone pyan ka lu a myar pyaw shwin tae a chain phyit par tal.,hot-air balloon is a time when many people are happy.,festival,မီးပုံးပျံ
+MACCI-V-0200,ဒီနှစ် တန်ဆောင်တိုင်ပွဲ ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit tazaungdaing pwe ko thu ngal chin tway nae phyat than mal.,This year I will spend Tazaungdaing festival with friends.,festival,တန်ဆောင်တိုင်ပွဲ
+MACCI-V-0201,မီးပုံး အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,mee pone a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about lantern.,festival,မီးပုံး
+MACCI-V-0202,ဆီမီးခွက် အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,si mee khwet a chain hmar lan tway hmar lu si kar nay par tal.,"During oil lamp cup, the streets are lively with people.",festival,ဆီမီးခွက်
+MACCI-V-0203,ဖယောင်းတိုင် ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,pha yaung tai yauk yin mi thar su tway su way kya par tal.,"When candle arrives, families gather together.",festival,ဖယောင်းတိုင်
+MACCI-V-0204,ကျွန်တော်တို့ မီးရှူးမီးပန်း အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do mee shoo mee pan a twet kyo tin pyin sin nay par tal.,We are preparing in advance for fireworks.,festival,မီးရှူးမီးပန်း
+MACCI-V-0205,လှေပြိုင်ပွဲ က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,hlay pyai pwe ka lu a myar pyaw shwin tae a chain phyit par tal.,boat race is a time when many people are happy.,festival,လှေပြိုင်ပွဲ
+MACCI-V-0206,ဒီနှစ် လှေလှော်ပြိုင်ပွဲ ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit hlay hlaw pyai pwe ko thu ngal chin tway nae phyat than mal.,This year I will spend rowing race with friends.,festival,လှေလှော်ပြိုင်ပွဲ
+MACCI-V-0207,ကောက်သစ်စားပွဲ အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,kauk thit sar pwe a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about new rice eating festival.,festival,ကောက်သစ်စားပွဲ
+MACCI-V-0208,ကောက်ရိတ်ပွဲ အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,kauk yate pwe a chain hmar lan tway hmar lu si kar nay par tal.,"During harvest festival, the streets are lively with people.",festival,ကောက်ရိတ်ပွဲ
+MACCI-V-0209,ထမနဲပွဲ ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,hta ma ne pwe yauk yin mi thar su tway su way kya par tal.,"When htamane festival arrives, families gather together.",festival,ထမနဲပွဲ
+MACCI-V-0210,ကျွန်တော်တို့ ထမနဲ အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do hta ma ne a twet kyo tin pyin sin nay par tal.,We are preparing in advance for htamane.,festival,ထမနဲ
+MACCI-V-0211,မင်္ဂလာပွဲ က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,mingala pwe ka lu a myar pyaw shwin tae a chain phyit par tal.,wedding celebration is a time when many people are happy.,festival,မင်္ဂလာပွဲ
+MACCI-V-0212,ဒီနှစ် မွေးနေ့ပွဲ ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit mway nay pwe ko thu ngal chin tway nae phyat than mal.,This year I will spend birthday party with friends.,festival,မွေးနေ့ပွဲ
+MACCI-V-0213,အိမ်တက်ပွဲ အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,ain tet pwe a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about housewarming.,festival,အိမ်တက်ပွဲ
+MACCI-V-0214,ဆိုင်ဖွင့်ပွဲ အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,sai phwint pwe a chain hmar lan tway hmar lu si kar nay par tal.,"During shop opening, the streets are lively with people.",festival,ဆိုင်ဖွင့်ပွဲ
+MACCI-V-0215,ကျောင်းပွဲတော် ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,kyaung pwe taw yauk yin mi thar su tway su way kya par tal.,"When school festival arrives, families gather together.",festival,ကျောင်းပွဲတော်
+MACCI-V-0216,ကျွန်တော်တို့ အားကစားပွဲတော် အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do a ka sar pwe taw a twet kyo tin pyin sin nay par tal.,We are preparing in advance for sports festival.,festival,အားကစားပွဲတော်
+MACCI-V-0217,ရုပ်ရှင်ပွဲတော် က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,yoke shin pwe taw ka lu a myar pyaw shwin tae a chain phyit par tal.,film festival is a time when many people are happy.,festival,ရုပ်ရှင်ပွဲတော်
+MACCI-V-0218,ဒီနှစ် စာပေပွဲတော် ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit sar pay pwe taw ko thu ngal chin tway nae phyat than mal.,This year I will spend literary festival with friends.,festival,စာပေပွဲတော်
+MACCI-V-0219,ပန်းပွဲတော် အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,pan pwe taw a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about flower festival.,festival,ပန်းပွဲတော်
+MACCI-V-0220,သစ်သီးပွဲတော် အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,thit thee pwe taw a chain hmar lan tway hmar lu si kar nay par tal.,"During fruit festival, the streets are lively with people.",festival,သစ်သီးပွဲတော်
+MACCI-V-0221,ဈေးပွဲတော် ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,zay pwe taw yauk yin mi thar su tway su way kya par tal.,"When market fair arrives, families gather together.",festival,ဈေးပွဲတော်
+MACCI-V-0222,ကျွန်တော်တို့ ပွဲဈေး အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do pwe zay a twet kyo tin pyin sin nay par tal.,We are preparing in advance for festival market.,festival,ပွဲဈေး
+MACCI-V-0223,ဇာတ်ပွဲ က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,zat pwe ka lu a myar pyaw shwin tae a chain phyit par tal.,zat theatre performance is a time when many people are happy.,festival,ဇာတ်ပွဲ
+MACCI-V-0224,ဒီနှစ် ရုပ်သေးပွဲ ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit yoke thay pwe ko thu ngal chin tway nae phyat than mal.,This year I will spend puppet show with friends.,festival,ရုပ်သေးပွဲ
+MACCI-V-0225,အငြိမ့်ပွဲ အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,a nyeint pwe a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about anyeint performance.,festival,အငြိမ့်ပွဲ
+MACCI-V-0226,ဆင်အကပွဲ အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,sin a ka pwe a chain hmar lan tway hmar lu si kar nay par tal.,"During elephant dance festival, the streets are lively with people.",festival,ဆင်အကပွဲ
+MACCI-V-0227,ပွဲတော်ရက် ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,pwe taw yet yauk yin mi thar su tway su way kya par tal.,"When festival day arrives, families gather together.",festival,ပွဲတော်ရက်
+MACCI-V-0228,ကျွန်တော်တို့ အလုပ်ပိတ်ရက် အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do a lote pate yet a twet kyo tin pyin sin nay par tal.,We are preparing in advance for holiday.,festival,အလုပ်ပိတ်ရက်
+MACCI-V-0229,အများပြည်သူအလုပ်ပိတ်ရက် က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,a myar pyi thu a lote pate yet ka lu a myar pyaw shwin tae a chain phyit par tal.,public holiday is a time when many people are happy.,festival,အများပြည်သူအလုပ်ပိတ်ရက်
+MACCI-V-0230,ဒီနှစ် ကျောင်းပိတ်ရက် ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit kyaung pate yet ko thu ngal chin tway nae phyat than mal.,This year I will spend school holiday with friends.,festival,ကျောင်းပိတ်ရက်
+MACCI-V-0231,နှစ်ပတ်လည်ပွဲ အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,hnit pat lai pwe a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about anniversary celebration.,festival,နှစ်ပတ်လည်ပွဲ
+MACCI-V-0232,ဘွဲ့နှင်းသဘင် အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,bwai hnin tha bin a chain hmar lan tway hmar lu si kar nay par tal.,"During graduation ceremony, the streets are lively with people.",festival,ဘွဲ့နှင်းသဘင်
+MACCI-V-0233,ဆုပေးပွဲ ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,su pay pwe yauk yin mi thar su tway su way kya par tal.,"When award ceremony arrives, families gather together.",festival,ဆုပေးပွဲ
+MACCI-V-0234,ကျွန်တော်တို့ ဖွင့်ပွဲ အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do phwint pwe a twet kyo tin pyin sin nay par tal.,We are preparing in advance for opening ceremony.,festival,ဖွင့်ပွဲ
+MACCI-V-0235,ပိတ်ပွဲ က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,pate pwe ka lu a myar pyaw shwin tae a chain phyit par tal.,closing ceremony is a time when many people are happy.,festival,ပိတ်ပွဲ
+MACCI-V-0236,ဒီနှစ် အခမ်းအနား ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit a khan a nar ko thu ngal chin tway nae phyat than mal.,This year I will spend ceremony with friends.,festival,အခမ်းအနား
+MACCI-V-0237,ဧည့်ခံပွဲ အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,ae khan pwe a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about reception.,festival,ဧည့်ခံပွဲ
+MACCI-V-0238,ညစာစားပွဲ အချိန်မှာ လမ်းတွေမှာ လူစည်ကားနေပါတယ်။,nya sar sar pwe a chain hmar lan tway hmar lu si kar nay par tal.,"During dinner party, the streets are lively with people.",festival,ညစာစားပွဲ
+MACCI-V-0239,ပျော်ပွဲရွှင်ပွဲ ရောက်ရင် မိသားစုတွေ စုဝေးကြပါတယ်။,pyaw pwe shwin pwe yauk yin mi thar su tway su way kya par tal.,"When celebration / festivities arrives, families gather together.",festival,ပျော်ပွဲရွှင်ပွဲ
+MACCI-V-0240,ကျွန်တော်တို့ ကပွဲ အတွက် ကြိုတင်ပြင်ဆင်နေပါတယ်။,Kya naw do ka pwe a twet kyo tin pyin sin nay par tal.,We are preparing in advance for dance show.,festival,ကပွဲ
+MACCI-V-0241,သီချင်းဆိုပွဲ က လူအများ ပျော်ရွှင်တဲ့ အချိန်ဖြစ်ပါတယ်။,thi chin so pwe ka lu a myar pyaw shwin tae a chain phyit par tal.,singing show is a time when many people are happy.,festival,သီချင်းဆိုပွဲ
+MACCI-V-0242,ဒီနှစ် ဘောလုံးပွဲ ကို သူငယ်ချင်းတွေနဲ့ ဖြတ်သန်းမယ်။,Di hnit baw lone pwe ko thu ngal chin tway nae phyat than mal.,This year I will spend football match with friends.,festival,ဘောလုံးပွဲ
+MACCI-V-0243,လက်ဝှေ့ပွဲ အကြောင်းကို ကလေးတွေကို ပြောပြပေးပါ။,let hway pwe a kyaung ko kha lay tway ko pyaw pya pay par.,Please tell the children about lethwei match.,festival,လက်ဝှေ့ပွဲ
+MACCI-V-0244,ယဉ်ကျေးမှု ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,yin kyay hmu ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve culture.,cultural,ယဉ်ကျေးမှု
+MACCI-V-0245,ကျွန်တော် ရိုးရာ အကြောင်း လေ့လာနေပါတယ်။,Kya naw yo yar a kyaung lay lar nay par tal.,I am studying about tradition.,cultural,ရိုးရာ
+MACCI-V-0246,ဓလေ့ ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,da lay so tar kya naw do a twet a yay kyi par tal.,custom is important to us.,cultural,ဓလေ့
+MACCI-V-0247,ဆရာက အစဉ်အလာ အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka a sin a lar a kyaung shin pya pay par tal.,The teacher explains about heritage / long tradition.,cultural,အစဉ်အလာ
+MACCI-V-0248,အမွေအနှစ် နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,a mway a hnit nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to heritage.,cultural,အမွေအနှစ်
+MACCI-V-0249,နောင်လာနောက်သားတွေ ယဉ်ကျေးမှုအမွေအနှစ် ကို သိသင့်ပါတယ်။,Naung lar naut thar tway yin kyay hmu a mway a hnit ko thi thin par tal.,Future generations should know about cultural heritage.,cultural,ယဉ်ကျေးမှုအမွေအနှစ်
+MACCI-V-0250,ဘာသာစကား ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,bar thar sa kar ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve language.,cultural,ဘာသာစကား
+MACCI-V-0251,ကျွန်တော် မြန်မာဘာသာ အကြောင်း လေ့လာနေပါတယ်။,Kya naw myanmar bar thar a kyaung lay lar nay par tal.,I am studying about Burmese language.,cultural,မြန်မာဘာသာ
+MACCI-V-0252,မြန်မာစာ ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,myanmar sar so tar kya naw do a twet a yay kyi par tal.,Burmese script / literature is important to us.,cultural,မြန်မာစာ
+MACCI-V-0253,ဆရာက အက္ခရာ အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka et kha yar a kyaung shin pya pay par tal.,The teacher explains about letter / character.,cultural,အက္ခရာ
+MACCI-V-0254,စကားပုံ နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,sa kar pone nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to proverb.,cultural,စကားပုံ
+MACCI-V-0255,နောင်လာနောက်သားတွေ စကားထာ ကို သိသင့်ပါတယ်။,Naung lar naut thar tway sa kar htar ko thi thin par tal.,Future generations should know about riddle.,cultural,စကားထာ
+MACCI-V-0256,ပုံပြင် ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,pone pyin ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve story / tale.,cultural,ပုံပြင်
+MACCI-V-0257,ကျွန်တော် ဒဏ္ဍာရီ အကြောင်း လေ့လာနေပါတယ်။,Kya naw dan dar yi a kyaung lay lar nay par tal.,I am studying about legend.,cultural,ဒဏ္ဍာရီ
+MACCI-V-0258,ရှေးဟောင်းပုံပြင် ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,shay haung pone pyin so tar kya naw do a twet a yay kyi par tal.,folktale is important to us.,cultural,ရှေးဟောင်းပုံပြင်
+MACCI-V-0259,ဆရာက ကဗျာ အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka ka byar a kyaung shin pya pay par tal.,The teacher explains about poem.,cultural,ကဗျာ
+MACCI-V-0260,ဝတ္ထု နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,wut htu nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to novel / story.,cultural,ဝတ္ထု
+MACCI-V-0261,နောင်လာနောက်သားတွေ ဆောင်းပါး ကို သိသင့်ပါတယ်။,Naung lar naut thar tway saung par ko thi thin par tal.,Future generations should know about article / essay.,cultural,ဆောင်းပါး
+MACCI-V-0262,သတင်းစာ ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,tha tin sar ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve newspaper.,cultural,သတင်းစာ
+MACCI-V-0263,ကျွန်တော် မဂ္ဂဇင်း အကြောင်း လေ့လာနေပါတယ်။,Kya naw mag ga zin a kyaung lay lar nay par tal.,I am studying about magazine.,cultural,မဂ္ဂဇင်း
+MACCI-V-0264,ရုပ်ရှင် ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,yoke shin so tar kya naw do a twet a yay kyi par tal.,film / movie is important to us.,cultural,ရုပ်ရှင်
+MACCI-V-0265,ဆရာက ဗီဒီယို အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka bi di yo a kyaung shin pya pay par tal.,The teacher explains about video.,cultural,ဗီဒီယို
+MACCI-V-0266,ဓာတ်ပုံ နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,dat pone nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to photograph.,cultural,ဓာတ်ပုံ
+MACCI-V-0267,နောင်လာနောက်သားတွေ ပန်းချီ ကို သိသင့်ပါတယ်။,Naung lar naut thar tway pan chi ko thi thin par tal.,Future generations should know about painting.,cultural,ပန်းချီ
+MACCI-V-0268,ပန်းချီဆရာ ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,pan chi sa yar ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve painter.,cultural,ပန်းချီဆရာ
+MACCI-V-0269,ကျွန်တော် လက်မှု အကြောင်း လေ့လာနေပါတယ်။,Kya naw let hmu a kyaung lay lar nay par tal.,I am studying about handicraft.,cultural,လက်မှု
+MACCI-V-0270,လက်မှုပညာ ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,let hmu pyin nyar so tar kya naw do a twet a yay kyi par tal.,craft skill is important to us.,cultural,လက်မှုပညာ
+MACCI-V-0271,ဆရာက ရက်ကန်းပညာ အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka yet kan pyin nyar a kyaung shin pya pay par tal.,The teacher explains about weaving craft.,cultural,ရက်ကန်းပညာ
+MACCI-V-0272,ပန်းထိုးပညာ နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,pan hto pyin nyar nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to embroidery craft.,cultural,ပန်းထိုးပညာ
+MACCI-V-0273,နောင်လာနောက်သားတွေ ရွှေပန်းထိမ် ကို သိသင့်ပါတယ်။,Naung lar naut thar tway shwe pan htein ko thi thin par tal.,Future generations should know about goldsmithing.,cultural,ရွှေပန်းထိမ်
+MACCI-V-0274,ငွေပန်းထိမ် ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,ngwe pan htein ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve silversmithing.,cultural,ငွေပန်းထိမ်
+MACCI-V-0275,ကျွန်တော် သံပန်းထိမ် အကြောင်း လေ့လာနေပါတယ်။,Kya naw than pan htein a kyaung lay lar nay par tal.,I am studying about blacksmithing.,cultural,သံပန်းထိမ်
+MACCI-V-0276,အိုးလုပ်ငန်း ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,oh lote ngan so tar kya naw do a twet a yay kyi par tal.,pottery is important to us.,cultural,အိုးလုပ်ငန်း
+MACCI-V-0277,ဆရာက မြေအိုး အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka myay oh a kyaung shin pya pay par tal.,The teacher explains about earthen pot.,cultural,မြေအိုး
+MACCI-V-0278,ယွန်းထည် နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,yun htay nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to lacquerware.,cultural,ယွန်းထည်
+MACCI-V-0279,နောင်လာနောက်သားတွေ ယွန်းအုပ် ကို သိသင့်ပါတယ်။,Naung lar naut thar tway yun ote ko thi thin par tal.,Future generations should know about lacquer covered bowl.,cultural,ယွန်းအုပ်
+MACCI-V-0280,ကွမ်းအစ် ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,kun it ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve betel box.,cultural,ကွမ်းအစ်
+MACCI-V-0281,ကျွန်တော် ကွမ်းယာ အကြောင်း လေ့လာနေပါတယ်။,Kya naw kun yar a kyaung lay lar nay par tal.,I am studying about betel quid.,cultural,ကွမ်းယာ
+MACCI-V-0282,ကွမ်းရွက် ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,kun ywet so tar kya naw do a twet a yay kyi par tal.,betel leaf is important to us.,cultural,ကွမ်းရွက်
+MACCI-V-0283,ဆရာက ကွမ်းသီး အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka kun thee a kyaung shin pya pay par tal.,The teacher explains about areca nut.,cultural,ကွမ်းသီး
+MACCI-V-0284,ဧည့်ဝတ်ကျေပွန်မှု နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,ae wut kyay pun hmu nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to hospitality.,cultural,ဧည့်ဝတ်ကျေပွန်မှု
+MACCI-V-0285,နောင်လာနောက်သားတွေ ဧည့်သည် ကို သိသင့်ပါတယ်။,Naung lar naut thar tway ae the ko thi thin par tal.,Future generations should know about guest.,cultural,ဧည့်သည်
+MACCI-V-0286,အိမ်ရှင် ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,ain shin ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve host.,cultural,အိမ်ရှင်
+MACCI-V-0287,ကျွန်တော် လက်ဆောင် အကြောင်း လေ့လာနေပါတယ်။,Kya naw let saung a kyaung lay lar nay par tal.,I am studying about gift.,cultural,လက်ဆောင်
+MACCI-V-0288,လက်ဆောင်ပေးခြင်း ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,let saung pay chin so tar kya naw do a twet a yay kyi par tal.,gift giving is important to us.,cultural,လက်ဆောင်ပေးခြင်း
+MACCI-V-0289,ဆရာက နှုတ်ဆက်ခြင်း အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka hnote set chin a kyaung shin pya pay par tal.,The teacher explains about greeting.,cultural,နှုတ်ဆက်ခြင်း
+MACCI-V-0290,မင်္ဂလာပါ နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,mingalar par nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to mingalaba.,cultural,မင်္ဂလာပါ
+MACCI-V-0291,နောင်လာနောက်သားတွေ ကျေးဇူးတင်ပါတယ် ကို သိသင့်ပါတယ်။,Naung lar naut thar tway kyay zu tin par te ko thi thin par tal.,Future generations should know about thank you.,cultural,ကျေးဇူးတင်ပါတယ်
+MACCI-V-0292,တောင်းပန်ပါတယ် ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,taung pan par te ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve sorry / excuse me.,cultural,တောင်းပန်ပါတယ်
+MACCI-V-0293,ကျွန်တော် ဟုတ်ကဲ့ အကြောင်း လေ့လာနေပါတယ်။,Kya naw hote ke a kyaung lay lar nay par tal.,I am studying about yes.,cultural,ဟုတ်ကဲ့
+MACCI-V-0294,နေကောင်းလား ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,nay kaung lar so tar kya naw do a twet a yay kyi par tal.,how are you is important to us.,cultural,နေကောင်းလား
+MACCI-V-0295,ဆရာက မိတ်ဆက်ခြင်း အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka mait set chin a kyaung shin pya pay par tal.,The teacher explains about introduction.,cultural,မိတ်ဆက်ခြင်း
+MACCI-V-0296,လက်ဆွဲနှုတ်ဆက်ခြင်း နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,let swal hnote set chin nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to handshake.,cultural,လက်ဆွဲနှုတ်ဆက်ခြင်း
+MACCI-V-0297,နောင်လာနောက်သားတွေ လူကြီးသူမ ကို သိသင့်ပါတယ်။,Naung lar naut thar tway lu gyi thu ma ko thi thin par tal.,Future generations should know about elders.,cultural,လူကြီးသူမ
+MACCI-V-0298,ရပ်ရွာ ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,yat ywar ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve community.,cultural,ရပ်ရွာ
+MACCI-V-0299,ကျွန်တော် ရွာ အကြောင်း လေ့လာနေပါတယ်။,Kya naw ywar a kyaung lay lar nay par tal.,I am studying about village.,cultural,ရွာ
+MACCI-V-0300,မြို့ ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,myo so tar kya naw do a twet a yay kyi par tal.,town / city is important to us.,cultural,မြို့
+MACCI-V-0301,ဆရာက မြို့တော် အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka myo taw a kyaung shin pya pay par tal.,The teacher explains about capital city.,cultural,မြို့တော်
+MACCI-V-0302,ခရိုင် နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,kha yai nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to district.,cultural,ခရိုင်
+MACCI-V-0303,နောင်လာနောက်သားတွေ တိုင်းဒေသကြီး ကို သိသင့်ပါတယ်။,Naung lar naut thar tway tai day tha gyi ko thi thin par tal.,Future generations should know about region.,cultural,တိုင်းဒေသကြီး
+MACCI-V-0304,ပြည်နယ် ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,pyi ne ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve state.,cultural,ပြည်နယ်
+MACCI-V-0305,ကျွန်တော် နိုင်ငံ အကြောင်း လေ့လာနေပါတယ်။,Kya naw nai ngan a kyaung lay lar nay par tal.,I am studying about country.,cultural,နိုင်ငံ
+MACCI-V-0306,မြန်မာနိုင်ငံ ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,myanmar nai ngan so tar kya naw do a twet a yay kyi par tal.,Myanmar is important to us.,cultural,မြန်မာနိုင်ငံ
+MACCI-V-0307,ဆရာက သမိုင်း အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka tha mai a kyaung shin pya pay par tal.,The teacher explains about history.,cultural,သမိုင်း
+MACCI-V-0308,ပြတိုက် နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,pya tite nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to museum.,cultural,ပြတိုက်
+MACCI-V-0309,နောင်လာနောက်သားတွေ စာကြည့်တိုက် ကို သိသင့်ပါတယ်။,Naung lar naut thar tway sar kyi tite ko thi thin par tal.,Future generations should know about library.,cultural,စာကြည့်တိုက်
+MACCI-V-0310,တက္ကသိုလ် ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,tet ka tho ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve university.,cultural,တက္ကသိုလ်
+MACCI-V-0311,ကျွန်တော် ကျောင်း အကြောင်း လေ့လာနေပါတယ်။,Kya naw kyaung a kyaung lay lar nay par tal.,I am studying about school.,cultural,ကျောင်း
+MACCI-V-0312,ပညာရေး ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,pyin nyar yay so tar kya naw do a twet a yay kyi par tal.,education is important to us.,cultural,ပညာရေး
+MACCI-V-0313,ဆရာက ကျန်းမာရေး အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka kyan mar yay a kyaung shin pya pay par tal.,The teacher explains about health.,cultural,ကျန်းမာရေး
+MACCI-V-0314,စိုက်ပျိုးရေး နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,sike pyo yay nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to agriculture.,cultural,စိုက်ပျိုးရေး
+MACCI-V-0315,နောင်လာနောက်သားတွေ မွေးမြူရေး ကို သိသင့်ပါတယ်။,Naung lar naut thar tway mway myu yay ko thi thin par tal.,Future generations should know about livestock raising.,cultural,မွေးမြူရေး
+MACCI-V-0316,တံငါလုပ်ငန်း ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,ta ngar lote ngan ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve fishing.,cultural,တံငါလုပ်ငန်း
+MACCI-V-0317,ကျွန်တော် ကုန်သွယ်ရေး အကြောင်း လေ့လာနေပါတယ်။,Kya naw kone thwe yay a kyaung lay lar nay par tal.,I am studying about trade / commerce.,cultural,ကုန်သွယ်ရေး
+MACCI-V-0318,ခရီးသွားလုပ်ငန်း ဆိုတာ ကျွန်တော်တို့အတွက် အရေးကြီးပါတယ်။,kha yi thwar lote ngan so tar kya naw do a twet a yay kyi par tal.,tourism is important to us.,cultural,ခရီးသွားလုပ်ငန်း
+MACCI-V-0319,ဆရာက သဘာဝပတ်ဝန်းကျင် အကြောင်း ရှင်းပြပေးပါတယ်။,Sa yar ka tha bar wa pat wun kyin a kyaung shin pya pay par tal.,The teacher explains about environment.,cultural,သဘာဝပတ်ဝန်းကျင်
+MACCI-V-0320,ရာသီဥတု နဲ့ ပတ်သက်တဲ့ စာအုပ်တစ်အုပ် ဖတ်ခဲ့တယ်။,yar thi u tu nae pat thet tae sar oke ta oke phat khae tal.,I read a book related to weather / climate.,cultural,ရာသီဥတု
+MACCI-V-0321,နောင်လာနောက်သားတွေ မိုးရာသီ ကို သိသင့်ပါတယ်။,Naung lar naut thar tway mo yar thi ko thi thin par tal.,Future generations should know about rainy season.,cultural,မိုးရာသီ
+MACCI-V-0322,ဆောင်းရာသီ ကို ထိန်းသိမ်းဖို့ ကျွန်တော်တို့ ကြိုးစားရမယ်။,saung yar thi ko htein thein pho kya naw do kyo sar ya mal.,We must try to preserve cool season.,cultural,ဆောင်းရာသီ
+MACCI-V-0323,ကျွန်တော် နွေရာသီ အကြောင်း လေ့လာနေပါတယ်။,Kya naw nway yar thi a kyaung lay lar nay par tal.,I am studying about hot season.,cultural,နွေရာသီ
+MACCI-V-0324,ကျွန်တော်တို့ စေတီ ကို သွားရောက်ကြည့်ရှုခဲ့ပါတယ်။,Kya naw do say ti ko thwar yauk kyi shu khae par tal.,We went to visit the stupa / pagoda.,architecture,စေတီ
+MACCI-V-0325,ဒီ ပုထိုး က ရှေးဟောင်းလက်ရာဖြစ်ပါတယ်။,Di pa hto ka shay haung let yar phyit par tal.,This temple is an ancient work of craftsmanship.,architecture,ပုထိုး
+MACCI-V-0326,ဂူဘုရား ရဲ့ ပုံစံက အရမ်းထူးခြားပါတယ်။,gu pha yar yea pone san ka a yan htoo char par tal.,The design of the cave temple is very distinctive.,architecture,ဂူဘုရား
+MACCI-V-0327,ဧည့်သည်တွေ ဘုန်းကြီးကျောင်း ရှေ့မှာ ဓာတ်ပုံရိုက်ကြတယ်။,Ae thal tway phone gyi kyaung shae hmar dat pone yite kya tal.,Visitors take photos in front of the monastery.,architecture,ဘုန်းကြီးကျောင်း
+MACCI-V-0328,ဇရပ် ကို သေချာ ထိန်းသိမ်းစောင့်ရှောက်ရမယ်။,za yat ko thay char htein thein saung shauk ya mal.,The rest house / pavilion must be carefully preserved.,architecture,ဇရပ်
+MACCI-V-0329,နေဝင်ချိန်မှာ တန်ဆောင်း က အရမ်းလှပါတယ်။,Nay win chain hmar tan saung ka a yan hla par tal.,"At sunset, the pavilion / hall is very beautiful.",architecture,တန်ဆောင်း
+MACCI-V-0330,ကျွန်တော်တို့ မုခ်ဦး ကို သွားရောက်ကြည့်ရှုခဲ့ပါတယ်။,Kya naw do moke oo ko thwar yauk kyi shu khae par tal.,We went to visit the entrance gateway.,architecture,မုခ်ဦး
+MACCI-V-0331,ဒီ တံတိုင်း က ရှေးဟောင်းလက်ရာဖြစ်ပါတယ်။,Di tan tai ka shay haung let yar phyit par tal.,This enclosure wall is an ancient work of craftsmanship.,architecture,တံတိုင်း
+MACCI-V-0332,အုတ်တံတိုင်း ရဲ့ ပုံစံက အရမ်းထူးခြားပါတယ်။,ote tan tai yea pone san ka a yan htoo char par tal.,The design of the brick wall is very distinctive.,architecture,အုတ်တံတိုင်း
+MACCI-V-0333,ဧည့်သည်တွေ ကျုံးမြောင်း ရှေ့မှာ ဓာတ်ပုံရိုက်ကြတယ်။,Ae thal tway kyone myaung shae hmar dat pone yite kya tal.,Visitors take photos in front of the moat.,architecture,ကျုံးမြောင်း
+MACCI-V-0334,မြို့ရိုး ကို သေချာ ထိန်းသိမ်းစောင့်ရှောက်ရမယ်။,myo yo ko thay char htein thein saung shauk ya mal.,The city wall must be carefully preserved.,architecture,မြို့ရိုး
+MACCI-V-0335,နေဝင်ချိန်မှာ နန်းတော် က အရမ်းလှပါတယ်။,Nay win chain hmar nan taw ka a yan hla par tal.,"At sunset, the palace is very beautiful.",architecture,နန်းတော်
+MACCI-V-0336,ကျွန်တော်တို့ ပလ္လင် ကို သွားရောက်ကြည့်ရှုခဲ့ပါတယ်။,Kya naw do pa lin ko thwar yauk kyi shu khae par tal.,We went to visit the throne.,architecture,ပလ္လင်
+MACCI-V-0337,ဒီ တိုက်အိမ် က ရှေးဟောင်းလက်ရာဖြစ်ပါတယ်။,Di tite ain ka shay haung let yar phyit par tal.,This brick house / building is an ancient work of craftsmanship.,architecture,တိုက်အိမ်
+MACCI-V-0338,သစ်သားအိမ် ရဲ့ ပုံစံက အရမ်းထူးခြားပါတယ်။,thit thar ain yea pone san ka a yan htoo char par tal.,The design of the wooden house is very distinctive.,architecture,သစ်သားအိမ်
+MACCI-V-0339,ဧည့်သည်တွေ ဝါးအိမ် ရှေ့မှာ ဓာတ်ပုံရိုက်ကြတယ်။,Ae thal tway war ain shae hmar dat pone yite kya tal.,Visitors take photos in front of the bamboo house.,architecture,ဝါးအိမ်
+MACCI-V-0340,တဲအိမ် ကို သေချာ ထိန်းသိမ်းစောင့်ရှောက်ရမယ်။,te ain ko thay char htein thein saung shauk ya mal.,The hut must be carefully preserved.,architecture,တဲအိမ်
+MACCI-V-0341,နေဝင်ချိန်မှာ ခြေတံရှည်အိမ် က အရမ်းလှပါတယ်။,Nay win chain hmar chay tan shay ain ka a yan hla par tal.,"At sunset, the stilt house is very beautiful.",architecture,ခြေတံရှည်အိမ်
+MACCI-V-0342,ကျွန်တော်တို့ ခေါင်မိုး ကို သွားရောက်ကြည့်ရှုခဲ့ပါတယ်။,Kya naw do khaung mo ko thwar yauk kyi shu khae par tal.,We went to visit the roof.,architecture,ခေါင်မိုး
+MACCI-V-0343,ဒီ သွပ်မိုး က ရှေးဟောင်းလက်ရာဖြစ်ပါတယ်။,Di thut mo ka shay haung let yar phyit par tal.,This corrugated iron roof is an ancient work of craftsmanship.,architecture,သွပ်မိုး
+MACCI-V-0344,သက်ကယ်မိုး ရဲ့ ပုံစံက အရမ်းထူးခြားပါတယ်။,thet ke mo yea pone san ka a yan htoo char par tal.,The design of the thatch roof is very distinctive.,architecture,သက်ကယ်မိုး
+MACCI-V-0345,ဧည့်သည်တွေ အုတ်ကြွပ်မိုး ရှေ့မှာ ဓာတ်ပုံရိုက်ကြတယ်။,Ae thal tway ote kyut mo shae hmar dat pone yite kya tal.,Visitors take photos in front of the tile roof.,architecture,အုတ်ကြွပ်မိုး
+MACCI-V-0346,ထရံ ကို သေချာ ထိန်းသိမ်းစောင့်ရှောက်ရမယ်။,hta yan ko thay char htein thein saung shauk ya mal.,The woven wall panel must be carefully preserved.,architecture,ထရံ
+MACCI-V-0347,နေဝင်ချိန်မှာ ကြမ်းခင်း က အရမ်းလှပါတယ်။,Nay win chain hmar kyan khin ka a yan hla par tal.,"At sunset, the floor is very beautiful.",architecture,ကြမ်းခင်း
+MACCI-V-0348,ကျွန်တော်တို့ သစ်သားကြမ်းခင်း ကို သွားရောက်ကြည့်ရှုခဲ့ပါတယ်။,Kya naw do thit thar kyan khin ko thwar yauk kyi shu khae par tal.,We went to visit the wooden floor.,architecture,သစ်သားကြမ်းခင်း
+MACCI-V-0349,ဒီ လှေကား က ရှေးဟောင်းလက်ရာဖြစ်ပါတယ်။,Di hlay kar ka shay haung let yar phyit par tal.,This staircase is an ancient work of craftsmanship.,architecture,လှေကား
+MACCI-V-0350,လှေကားထစ် ရဲ့ ပုံစံက အရမ်းထူးခြားပါတယ်။,hlay kar htit yea pone san ka a yan htoo char par tal.,The design of the step is very distinctive.,architecture,လှေကားထစ်
+MACCI-V-0351,ဧည့်သည်တွေ တံခါး ရှေ့မှာ ဓာတ်ပုံရိုက်ကြတယ်။,Ae thal tway ta khar shae hmar dat pone yite kya tal.,Visitors take photos in front of the door.,architecture,တံခါး
+MACCI-V-0352,ပြတင်းပေါက် ကို သေချာ ထိန်းသိမ်းစောင့်ရှောက်ရမယ်။,pya tin pauk ko thay char htein thein saung shauk ya mal.,The window must be carefully preserved.,architecture,ပြတင်းပေါက်
+MACCI-V-0353,နေဝင်ချိန်မှာ ဝရန်တာ က အရမ်းလှပါတယ်။,Nay win chain hmar wa yan tar ka a yan hla par tal.,"At sunset, the balcony / veranda is very beautiful.",architecture,ဝရန်တာ
+MACCI-V-0354,ကျွန်တော်တို့ ဝင်းခြံ ကို သွားရောက်ကြည့်ရှုခဲ့ပါတယ်။,Kya naw do win chan ko thwar yauk kyi shu khae par tal.,We went to visit the compound / yard.,architecture,ဝင်းခြံ
+MACCI-V-0355,ဒီ ခြံစည်းရိုး က ရှေးဟောင်းလက်ရာဖြစ်ပါတယ်။,Di chan see yo ka shay haung let yar phyit par tal.,This fence is an ancient work of craftsmanship.,architecture,ခြံစည်းရိုး
+MACCI-V-0356,တံတား ရဲ့ ပုံစံက အရမ်းထူးခြားပါတယ်။,ta tar yea pone san ka a yan htoo char par tal.,The design of the bridge is very distinctive.,architecture,တံတား
+MACCI-V-0357,ဧည့်သည်တွေ သစ်သားတံတား ရှေ့မှာ ဓာတ်ပုံရိုက်ကြတယ်။,Ae thal tway thit thar ta tar shae hmar dat pone yite kya tal.,Visitors take photos in front of the wooden bridge.,architecture,သစ်သားတံတား
+MACCI-V-0358,ကျောက်တံတား ကို သေချာ ထိန်းသိမ်းစောင့်ရှောက်ရမယ်။,kyauk ta tar ko thay char htein thein saung shauk ya mal.,The stone bridge must be carefully preserved.,architecture,ကျောက်တံတား
+MACCI-V-0359,နေဝင်ချိန်မှာ ကြိုးတံတား က အရမ်းလှပါတယ်။,Nay win chain hmar kyo ta tar ka a yan hla par tal.,"At sunset, the suspension bridge is very beautiful.",architecture,ကြိုးတံတား
+MACCI-V-0360,ကျွန်တော်တို့ လမ်း ကို သွားရောက်ကြည့်ရှုခဲ့ပါတယ်။,Kya naw do lan ko thwar yauk kyi shu khae par tal.,We went to visit the road / street.,architecture,လမ်း
+MACCI-V-0361,ဒီ လမ်းကြား က ရှေးဟောင်းလက်ရာဖြစ်ပါတယ်။,Di lan kyar ka shay haung let yar phyit par tal.,This alley is an ancient work of craftsmanship.,architecture,လမ်းကြား
+MACCI-V-0362,ဈေး ရဲ့ ပုံစံက အရမ်းထူးခြားပါတယ်။,zay yea pone san ka a yan htoo char par tal.,The design of the market is very distinctive.,architecture,ဈေး
+MACCI-V-0363,ဧည့်သည်တွေ ဈေးရုံ ရှေ့မှာ ဓာတ်ပုံရိုက်ကြတယ်။,Ae thal tway zay yone shae hmar dat pone yite kya tal.,Visitors take photos in front of the market hall.,architecture,ဈေးရုံ
+MACCI-V-0364,ဆိုင် ကို သေချာ ထိန်းသိမ်းစောင့်ရှောက်ရမယ်။,sai ko thay char htein thein saung shauk ya mal.,The shop must be carefully preserved.,architecture,ဆိုင်
+MACCI-V-0365,နေဝင်ချိန်မှာ ဆိုင်ခန်း က အရမ်းလှပါတယ်။,Nay win chain hmar sai khan ka a yan hla par tal.,"At sunset, the shop unit is very beautiful.",architecture,ဆိုင်ခန်း
+MACCI-V-0366,ကျွန်တော်တို့ ဆေးရုံ ကို သွားရောက်ကြည့်ရှုခဲ့ပါတယ်။,Kya naw do say yone ko thwar yauk kyi shu khae par tal.,We went to visit the hospital.,architecture,ဆေးရုံ
+MACCI-V-0367,ဒီ ရုံးအဆောက်အအုံ က ရှေးဟောင်းလက်ရာဖြစ်ပါတယ်။,Di yone a sauk a own ka shay haung let yar phyit par tal.,This office building is an ancient work of craftsmanship.,architecture,ရုံးအဆောက်အအုံ
+MACCI-V-0368,ဟိုတယ် ရဲ့ ပုံစံက အရမ်းထူးခြားပါတယ်။,ho te yea pone san ka a yan htoo char par tal.,The design of the hotel is very distinctive.,architecture,ဟိုတယ်
+MACCI-V-0369,ဧည့်သည်တွေ ဘူတာရုံ ရှေ့မှာ ဓာတ်ပုံရိုက်ကြတယ်။,Ae thal tway bu tar yone shae hmar dat pone yite kya tal.,Visitors take photos in front of the railway station.,architecture,ဘူတာရုံ
+MACCI-V-0370,လေဆိပ် ကို သေချာ ထိန်းသိမ်းစောင့်ရှောက်ရမယ်။,lay sait ko thay char htein thein saung shauk ya mal.,The airport must be carefully preserved.,architecture,လေဆိပ်
+MACCI-V-0371,နေဝင်ချိန်မှာ ဆိပ်ကမ်း က အရမ်းလှပါတယ်။,Nay win chain hmar sait kan ka a yan hla par tal.,"At sunset, the port / harbour is very beautiful.",architecture,ဆိပ်ကမ်း
+MACCI-V-0372,ကျွန်တော်တို့ မီးပြတိုက် ကို သွားရောက်ကြည့်ရှုခဲ့ပါတယ်။,Kya naw do mee pya tite ko thwar yauk kyi shu khae par tal.,We went to visit the lighthouse.,architecture,မီးပြတိုက်
+MACCI-V-0373,ဒီ မျှော်စင် က ရှေးဟောင်းလက်ရာဖြစ်ပါတယ်။,Di myaw sin ka shay haung let yar phyit par tal.,This watchtower is an ancient work of craftsmanship.,architecture,မျှော်စင်
+MACCI-V-0374,နာရီစင် ရဲ့ ပုံစံက အရမ်းထူးခြားပါတယ်။,na yi sin yea pone san ka a yan htoo char par tal.,The design of the clock tower is very distinctive.,architecture,နာရီစင်
+MACCI-V-0375,ဧည့်သည်တွေ ရေကန် ရှေ့မှာ ဓာတ်ပုံရိုက်ကြတယ်။,Ae thal tway yay kan shae hmar dat pone yite kya tal.,Visitors take photos in front of the lake / pond.,architecture,ရေကန်
+MACCI-V-0376,ရေတွင်း ကို သေချာ ထိန်းသိမ်းစောင့်ရှောက်ရမယ်။,yay twin ko thay char htein thein saung shauk ya mal.,The well must be carefully preserved.,architecture,ရေတွင်း
+MACCI-V-0377,နေဝင်ချိန်မှာ ရေလှောင်ကန် က အရမ်းလှပါတယ်။,Nay win chain hmar yay hlaung kan ka a yan hla par tal.,"At sunset, the reservoir is very beautiful.",architecture,ရေလှောင်ကန်
+MACCI-V-0378,ကျွန်တော်တို့ ဆည်မြောင်း ကို သွားရောက်ကြည့်ရှုခဲ့ပါတယ်။,Kya naw do se myaung ko thwar yauk kyi shu khae par tal.,We went to visit the irrigation canal.,architecture,ဆည်မြောင်း
+MACCI-V-0379,ဒီ ချောင်း က ရှေးဟောင်းလက်ရာဖြစ်ပါတယ်။,Di chaung ka shay haung let yar phyit par tal.,This stream / creek is an ancient work of craftsmanship.,architecture,ချောင်း
+MACCI-V-0380,မြစ် ရဲ့ ပုံစံက အရမ်းထူးခြားပါတယ်။,myit yea pone san ka a yan htoo char par tal.,The design of the river is very distinctive.,architecture,မြစ်
+MACCI-V-0381,ဧည့်သည်တွေ အင်း ရှေ့မှာ ဓာတ်ပုံရိုက်ကြတယ်။,Ae thal tway in shae hmar dat pone yite kya tal.,Visitors take photos in front of the lake.,architecture,အင်း
+MACCI-V-0382,ကျွန်း ကို သေချာ ထိန်းသိမ်းစောင့်ရှောက်ရမယ်။,kyun ko thay char htein thein saung shauk ya mal.,The island must be carefully preserved.,architecture,ကျွန်း
+MACCI-V-0383,နေဝင်ချိန်မှာ ကမ်းခြေ က အရမ်းလှပါတယ်။,Nay win chain hmar kan chay ka a yan hla par tal.,"At sunset, the beach is very beautiful.",architecture,ကမ်းခြေ
+MACCI-V-0384,ဂီတ သံကို ကြားရတာ စိတ်ချမ်းသာပါတယ်။,gi ta than ko kyar ya tar seit chan thar par tal.,Hearing the sound of music is peaceful.,music,ဂီတ
+MACCI-V-0385,ကျွန်တော် သီချင်း ကို နေ့တိုင်း နားထောင်ပါတယ်။,Kya naw thi chin ko nay tine nar htaung par tal.,I listen to song every day.,music,သီချင်း
+MACCI-V-0386,တေးသွား က ပွဲတော်ကို ပိုစည်ကားစေပါတယ်။,tay thwar ka pwe taw ko po si kar say par tal.,melody makes the festival livelier.,music,တေးသွား
+MACCI-V-0387,ဆရာက သံစဉ် အကြောင်း သင်ကြားပေးပါတယ်။,Sa yar ka than sin a kyaung thin kyar pay par tal.,The teacher teaches about tune.,music,သံစဉ်
+MACCI-V-0388,ကလေးတွေ စည်းဝါး ကို စိတ်ဝင်စားကြပါတယ်။,Kha lay tway si war ko seit win sar kya par tal.,Children are interested in rhythm.,music,စည်းဝါး
+MACCI-V-0389,ဒီည တေးရေး ဖျော်ဖြေပွဲ ရှိပါတယ်။,Di nya tay yay phyaw phyay pwe shi par tal.,There is a songwriter / composer performance tonight.,music,တေးရေး
+MACCI-V-0390,အဆိုတော် သံကို ကြားရတာ စိတ်ချမ်းသာပါတယ်။,a so taw than ko kyar ya tar seit chan thar par tal.,Hearing the sound of singer is peaceful.,music,အဆိုတော်
+MACCI-V-0391,ကျွန်တော် တီးဝိုင်း ကို နေ့တိုင်း နားထောင်ပါတယ်။,Kya naw tee wai ko nay tine nar htaung par tal.,I listen to band / orchestra every day.,music,တီးဝိုင်း
+MACCI-V-0392,ဆိုင်းဝိုင်း က ပွဲတော်ကို ပိုစည်ကားစေပါတယ်။,hsai wai ka pwe taw ko po si kar say par tal.,hsaing waing orchestra makes the festival livelier.,music,ဆိုင်းဝိုင်း
+MACCI-V-0393,ဆရာက ဆိုင်းဆရာ အကြောင်း သင်ကြားပေးပါတယ်။,Sa yar ka hsai sa yar a kyaung thin kyar pay par tal.,The teacher teaches about hsaing musician.,music,ဆိုင်းဆရာ
+MACCI-V-0394,ကလေးတွေ ပတ်မကြီး ကို စိတ်ဝင်စားကြပါတယ်။,Kha lay tway pat ma gyi ko seit win sar kya par tal.,Children are interested in pat ma gyi drum circle.,music,ပတ်မကြီး
+MACCI-V-0395,ဒီည စည်တို ဖျော်ဖြေပွဲ ရှိပါတယ်။,Di nya si to phyaw phyay pwe shi par tal.,There is a si to short drum performance tonight.,music,စည်တို
+MACCI-V-0396,စည်ရှည် သံကို ကြားရတာ စိတ်ချမ်းသာပါတယ်။,si shay than ko kyar ya tar seit chan thar par tal.,Hearing the sound of si shay long drum is peaceful.,music,စည်ရှည်
+MACCI-V-0397,ကျွန်တော် ဗုံ ကို နေ့တိုင်း နားထောင်ပါတယ်။,Kya naw bon ko nay tine nar htaung par tal.,I listen to drum every day.,music,ဗုံ
+MACCI-V-0398,နှဲ က ပွဲတော်ကို ပိုစည်ကားစေပါတယ်။,hne ka pwe taw ko po si kar say par tal.,hne reed instrument makes the festival livelier.,music,နှဲ
+MACCI-V-0399,ဆရာက ပလွေ အကြောင်း သင်ကြားပေးပါတယ်။,Sa yar ka pa lway a kyaung thin kyar pay par tal.,The teacher teaches about flute.,music,ပလွေ
+MACCI-V-0400,ကလေးတွေ ဝါးပလွေ ကို စိတ်ဝင်စားကြပါတယ်။,Kha lay tway war pa lway ko seit win sar kya par tal.,Children are interested in bamboo flute.,music,ဝါးပလွေ
+MACCI-V-0401,ဒီည စောင်း ဖျော်ဖြေပွဲ ရှိပါတယ်။,Di nya saung phyaw phyay pwe shi par tal.,There is a saung harp performance tonight.,music,စောင်း
+MACCI-V-0402,မောင်းဆိုင် သံကို ကြားရတာ စိတ်ချမ်းသာပါတယ်။,maung hsai than ko kyar ya tar seit chan thar par tal.,Hearing the sound of gong circle is peaceful.,music,မောင်းဆိုင်
+MACCI-V-0403,ကျွန်တော် ကြေးနောင် ကို နေ့တိုင်း နားထောင်ပါတယ်။,Kya naw kye naung ko nay tine nar htaung par tal.,I listen to kye naung gong chime every day.,music,ကြေးနောင်
+MACCI-V-0404,လင်းကွင်း က ပွဲတော်ကို ပိုစည်ကားစေပါတယ်။,lin kwin ka pwe taw ko po si kar say par tal.,cymbals makes the festival livelier.,music,လင်းကွင်း
+MACCI-V-0405,ဆရာက ဝါးလက်ခုပ် အကြောင်း သင်ကြားပေးပါတယ်။,Sa yar ka war let khoke a kyaung thin kyar pay par tal.,The teacher teaches about bamboo clappers.,music,ဝါးလက်ခုပ်
+MACCI-V-0406,ကလေးတွေ ဂစ်တာ ကို စိတ်ဝင်စားကြပါတယ်။,Kha lay tway git tar ko seit win sar kya par tal.,Children are interested in guitar.,music,ဂစ်တာ
+MACCI-V-0407,ဒီည ပီယာနို ဖျော်ဖြေပွဲ ရှိပါတယ်။,Di nya pi yar no phyaw phyay pwe shi par tal.,There is a piano performance tonight.,music,ပီယာနို
+MACCI-V-0408,တယော သံကို ကြားရတာ စိတ်ချမ်းသာပါတယ်။,ta yaw than ko kyar ya tar seit chan thar par tal.,Hearing the sound of violin / fiddle is peaceful.,music,တယော
+MACCI-V-0409,ကျွန်တော် မယ်ဒလင် ကို နေ့တိုင်း နားထောင်ပါတယ်။,Kya naw me da lin ko nay tine nar htaung par tal.,I listen to mandolin every day.,music,မယ်ဒလင်
+MACCI-V-0410,ဒရမ် က ပွဲတော်ကို ပိုစည်ကားစေပါတယ်။,da ram ka pwe taw ko po si kar say par tal.,drum kit makes the festival livelier.,music,ဒရမ်
+MACCI-V-0411,ဆရာက ကီးဘုတ် အကြောင်း သင်ကြားပေးပါတယ်။,Sa yar ka ki bote a kyaung thin kyar pay par tal.,The teacher teaches about keyboard.,music,ကီးဘုတ်
+MACCI-V-0412,ကလေးတွေ မိုက်ခရိုဖုန်း ကို စိတ်ဝင်စားကြပါတယ်။,Kha lay tway mike kha ro phone ko seit win sar kya par tal.,Children are interested in microphone.,music,မိုက်ခရိုဖုန်း
+MACCI-V-0413,ဒီည စပီကာ ဖျော်ဖြေပွဲ ရှိပါတယ်။,Di nya sa pi kar phyaw phyay pwe shi par tal.,There is a speaker performance tonight.,music,စပီကာ
+MACCI-V-0414,နားကြပ် သံကို ကြားရတာ စိတ်ချမ်းသာပါတယ်။,nar kyat than ko kyar ya tar seit chan thar par tal.,Hearing the sound of earphones is peaceful.,music,နားကြပ်
+MACCI-V-0415,ကျွန်တော် အသံသွင်းခြင်း ကို နေ့တိုင်း နားထောင်ပါတယ်။,Kya naw a than thwin chin ko nay tine nar htaung par tal.,I listen to recording every day.,music,အသံသွင်းခြင်း
+MACCI-V-0416,ဖျော်ဖြေပွဲ က ပွဲတော်ကို ပိုစည်ကားစေပါတယ်။,phyaw phyay pwe ka pwe taw ko po si kar say par tal.,concert / performance makes the festival livelier.,music,ဖျော်ဖြေပွဲ
+MACCI-V-0417,ဆရာက စင်မြင့် အကြောင်း သင်ကြားပေးပါတယ်။,Sa yar ka sin myint a kyaung thin kyar pay par tal.,The teacher teaches about stage.,music,စင်မြင့်
+MACCI-V-0418,ကလေးတွေ ပရိသတ် ကို စိတ်ဝင်စားကြပါတယ်။,Kha lay tway pa yeik that ko seit win sar kya par tal.,Children are interested in audience.,music,ပရိသတ်
+MACCI-V-0419,ဒီည လက်ခုပ်တီးခြင်း ဖျော်ဖြေပွဲ ရှိပါတယ်။,Di nya let khoke tee chin phyaw phyay pwe shi par tal.,There is a clapping / applause performance tonight.,music,လက်ခုပ်တီးခြင်း
+MACCI-V-0420,သီချင်းဆိုခြင်း သံကို ကြားရတာ စိတ်ချမ်းသာပါတယ်။,thi chin so chin than ko kyar ya tar seit chan thar par tal.,Hearing the sound of singing is peaceful.,music,သီချင်းဆိုခြင်း
+MACCI-V-0421,ကျွန်တော် သံပြိုင်ဆိုခြင်း ကို နေ့တိုင်း နားထောင်ပါတယ်။,Kya naw than pyai so chin ko nay tine nar htaung par tal.,I listen to chorus singing every day.,music,သံပြိုင်ဆိုခြင်း
+MACCI-V-0422,အဆိုပြိုင်ပွဲ က ပွဲတော်ကို ပိုစည်ကားစေပါတယ်။,a so pyai pwe ka pwe taw ko po si kar say par tal.,singing competition makes the festival livelier.,music,အဆိုပြိုင်ပွဲ
+MACCI-V-0423,ဆရာက မြန်မာသံ အကြောင်း သင်ကြားပေးပါတယ်။,Sa yar ka myanmar than a kyaung thin kyar pay par tal.,The teacher teaches about Myanmar traditional song style.,music,မြန်မာသံ
+MACCI-V-0424,အက ကို ကြည့်ရတာ အရမ်းလှပါတယ်။,a ka ko kyi ya tar a yan hla par tal.,Watching dance is very beautiful.,dance,အက
+MACCI-V-0425,သူမ ကခြင်း ကို သေချာ လေ့ကျင့်နေပါတယ်။,Thu ma ka chin ko thay char lay kyint nay par tal.,She is practising dancing carefully.,dance,ကခြင်း
+MACCI-V-0426,ပွဲတော်မှာ အကသမား ဖျော်ဖြေကြပါတယ်။,Pwe taw hmar a ka tha mar phyaw phyay kya par tal.,They perform dancer at the festival.,dance,အကသမား
+MACCI-V-0427,အကဆရာ ရဲ့ လှုပ်ရှားမှုတွေက နူးညံ့ပါတယ်။,a ka sa yar yea hloke shar hmu tway ka nu nyant par tal.,The movements of dance teacher are gentle.,dance,အကဆရာ
+MACCI-V-0428,ကျွန်တော် အကအဖွဲ့ သင်ချင်ပါတယ်။,Kya naw a ka a phwe thin chin par tal.,I want to learn dance troupe.,dance,အကအဖွဲ့
+MACCI-V-0429,ရိုးရာအက က မြန်မာ့ရိုးရာအနုပညာတစ်ခု ဖြစ်ပါတယ်။,yo yar a ka ka Myanmar yo yar a nu pyin nyar ta khu phyit par tal.,traditional dance is a traditional Myanmar art.,dance,ရိုးရာအက
+MACCI-V-0430,မြန်မာအက ကို ကြည့်ရတာ အရမ်းလှပါတယ်။,myanmar a ka ko kyi ya tar a yan hla par tal.,Watching Myanmar dance is very beautiful.,dance,မြန်မာအက
+MACCI-V-0431,သူမ ဇာတ်အက ကို သေချာ လေ့ကျင့်နေပါတယ်။,Thu ma zat a ka ko thay char lay kyint nay par tal.,She is practising zat theatre dance carefully.,dance,ဇာတ်အက
+MACCI-V-0432,ပွဲတော်မှာ ရုပ်သေးအက ဖျော်ဖြေကြပါတယ်။,Pwe taw hmar yoke thay a ka phyaw phyay kya par tal.,They perform puppet dance at the festival.,dance,ရုပ်သေးအက
+MACCI-V-0433,ဆင်အက ရဲ့ လှုပ်ရှားမှုတွေက နူးညံ့ပါတယ်။,sin a ka yea hloke shar hmu tway ka nu nyant par tal.,The movements of elephant dance are gentle.,dance,ဆင်အက
+MACCI-V-0434,ကျွန်တော် ဒေါင်းအက သင်ချင်ပါတယ်။,Kya naw daung a ka thin chin par tal.,I want to learn peacock dance.,dance,ဒေါင်းအက
+MACCI-V-0435,ငှက်အက က မြန်မာ့ရိုးရာအနုပညာတစ်ခု ဖြစ်ပါတယ်။,nghet a ka ka Myanmar yo yar a nu pyin nyar ta khu phyit par tal.,bird dance is a traditional Myanmar art.,dance,ငှက်အက
+MACCI-V-0436,ပန်းအက ကို ကြည့်ရတာ အရမ်းလှပါတယ်။,pan a ka ko kyi ya tar a yan hla par tal.,Watching flower dance is very beautiful.,dance,ပန်းအက
+MACCI-V-0437,သူမ လယ်သမားအက ကို သေချာ လေ့ကျင့်နေပါတယ်။,Thu ma le tha mar a ka ko thay char lay kyint nay par tal.,She is practising farmer dance carefully.,dance,လယ်သမားအက
+MACCI-V-0438,ပွဲတော်မှာ တံငါသည်အက ဖျော်ဖြေကြပါတယ်။,Pwe taw hmar ta ngar the a ka phyaw phyay kya par tal.,They perform fisherman dance at the festival.,dance,တံငါသည်အက
+MACCI-V-0439,ဝါးညှပ်အက ရဲ့ လှုပ်ရှားမှုတွေက နူးညံ့ပါတယ်။,war hnyat a ka yea hloke shar hmu tway ka nu nyant par tal.,The movements of bamboo dance are gentle.,dance,ဝါးညှပ်အက
+MACCI-V-0440,ကျွန်တော် အိုးစည်အက သင်ချင်ပါတယ်။,Kya naw oh si a ka thin chin par tal.,I want to learn ozi drum dance.,dance,အိုးစည်အက
+MACCI-V-0441,ဒိုးပတ်အက က မြန်မာ့ရိုးရာအနုပညာတစ်ခု ဖြစ်ပါတယ်။,do pat a ka ka Myanmar yo yar a nu pyin nyar ta khu phyit par tal.,dobat drum dance is a traditional Myanmar art.,dance,ဒိုးပတ်အက
+MACCI-V-0442,သင်္ကြန်အက ကို ကြည့်ရတာ အရမ်းလှပါတယ်။,thingyan a ka ko kyi ya tar a yan hla par tal.,Watching Thingyan dance is very beautiful.,dance,သင်္ကြန်အက
+MACCI-V-0443,သူမ ယိမ်းအက ကို သေချာ လေ့ကျင့်နေပါတယ်။,Thu ma yein a ka ko thay char lay kyint nay par tal.,She is practising yein group dance carefully.,dance,ယိမ်းအက
+MACCI-V-0444,ပွဲတော်မှာ တစ်ကိုယ်တော်အက ဖျော်ဖြေကြပါတယ်။,Pwe taw hmar ta ko taw a ka phyaw phyay kya par tal.,They perform solo dance at the festival.,dance,တစ်ကိုယ်တော်အက
+MACCI-V-0445,အစုအဖွဲ့အက ရဲ့ လှုပ်ရှားမှုတွေက နူးညံ့ပါတယ်။,a su a phwe a ka yea hloke shar hmu tway ka nu nyant par tal.,The movements of group dance are gentle.,dance,အစုအဖွဲ့အက
+MACCI-V-0446,ကျွန်တော် စုံတွဲအက သင်ချင်ပါတယ်။,Kya naw sone twe a ka thin chin par tal.,I want to learn couple dance.,dance,စုံတွဲအက
+MACCI-V-0447,လက်ဟန် က မြန်မာ့ရိုးရာအနုပညာတစ်ခု ဖြစ်ပါတယ်။,let han ka Myanmar yo yar a nu pyin nyar ta khu phyit par tal.,hand gesture is a traditional Myanmar art.,dance,လက်ဟန်
+MACCI-V-0448,ခြေဟန် ကို ကြည့်ရတာ အရမ်းလှပါတယ်။,chay han ko kyi ya tar a yan hla par tal.,Watching footwork is very beautiful.,dance,ခြေဟန်
+MACCI-V-0449,သူမ ကိုယ်ဟန် ကို သေချာ လေ့ကျင့်နေပါတယ်။,Thu ma ko han ko thay char lay kyint nay par tal.,She is practising posture carefully.,dance,ကိုယ်ဟန်
+MACCI-V-0450,ပွဲတော်မှာ မျက်နှာအမူအရာ ဖျော်ဖြေကြပါတယ်။,Pwe taw hmar myet hnar a mu a yar phyaw phyay kya par tal.,They perform facial expression at the festival.,dance,မျက်နှာအမူအရာ
+MACCI-V-0451,အကဝတ်စုံ ရဲ့ လှုပ်ရှားမှုတွေက နူးညံ့ပါတယ်။,a ka wut sone yea hloke shar hmu tway ka nu nyant par tal.,The movements of dance costume are gentle.,dance,အကဝတ်စုံ
+MACCI-V-0452,ကျွန်တော် ခေါင်းဆောင်းတန်ဆာ သင်ချင်ပါတယ်။,Kya naw khaung saung ta nar thin chin par tal.,I want to learn headdress.,dance,ခေါင်းဆောင်းတန်ဆာ
+MACCI-V-0453,မင်းသားဝတ်စုံ က မြန်မာ့ရိုးရာအနုပညာတစ်ခု ဖြစ်ပါတယ်။,min thar wut sone ka Myanmar yo yar a nu pyin nyar ta khu phyit par tal.,prince costume is a traditional Myanmar art.,dance,မင်းသားဝတ်စုံ
+MACCI-V-0454,မင်းသမီးဝတ်စုံ ကို ကြည့်ရတာ အရမ်းလှပါတယ်။,min tha mee wut sone ko kyi ya tar a yan hla par tal.,Watching princess costume is very beautiful.,dance,မင်းသမီးဝတ်စုံ
+MACCI-V-0455,သူမ ဇာတ်မင်းသား ကို သေချာ လေ့ကျင့်နေပါတယ်။,Thu ma zat min thar ko thay char lay kyint nay par tal.,She is practising male theatre lead carefully.,dance,ဇာတ်မင်းသား
+MACCI-V-0456,ပွဲတော်မှာ ဇာတ်မင်းသမီး ဖျော်ဖြေကြပါတယ်။,Pwe taw hmar zat min tha mee phyaw phyay kya par tal.,They perform female theatre lead at the festival.,dance,ဇာတ်မင်းသမီး
+MACCI-V-0457,လူရွှင်တော် ရဲ့ လှုပ်ရှားမှုတွေက နူးညံ့ပါတယ်။,lu shwin taw yea hloke shar hmu tway ka nu nyant par tal.,The movements of comedian are gentle.,dance,လူရွှင်တော်
+MACCI-V-0458,ကျွန်တော် ဇာတ်စင် သင်ချင်ပါတယ်။,Kya naw zat sin thin chin par tal.,I want to learn theatre stage.,dance,ဇာတ်စင်
+MACCI-V-0459,ကန့်လန့်ကာ က မြန်မာ့ရိုးရာအနုပညာတစ်ခု ဖြစ်ပါတယ်။,kant lant kar ka Myanmar yo yar a nu pyin nyar ta khu phyit par tal.,curtain is a traditional Myanmar art.,dance,ကန့်လန့်ကာ
+MACCI-V-0460,နောက်ခံပန်းချီ ကို ကြည့်ရတာ အရမ်းလှပါတယ်။,nauk khan pan chi ko kyi ya tar a yan hla par tal.,Watching backdrop is very beautiful.,dance,နောက်ခံပန်းချီ
+MACCI-V-0461,သူမ အကလေ့ကျင့်ခန်း ကို သေချာ လေ့ကျင့်နေပါတယ်။,Thu ma a ka lay kyint khan ko thay char lay kyint nay par tal.,She is practising dance practice carefully.,dance,အကလေ့ကျင့်ခန်း
+MACCI-V-0462,ပွဲတော်မှာ စည်းချက်ညီခြင်း ဖျော်ဖြေကြပါတယ်။,Pwe taw hmar si chet nyi chin phyaw phyay kya par tal.,They perform keeping rhythm at the festival.,dance,စည်းချက်ညီခြင်း
+MACCI-V-0463,ခြေလှမ်း ရဲ့ လှုပ်ရှားမှုတွေက နူးညံ့ပါတယ်။,chay hlan yea hloke shar hmu tway ka nu nyant par tal.,The movements of step are gentle.,dance,ခြေလှမ်း
+MACCI-V-0464,မင်္ဂလာပါ၊ နေကောင်းလားခင်ဗျာ။,"Mingalar par, nay kaung lar khin byar.","Hello, how are you?",everyday,
+MACCI-V-0465,ကျွန်တော့်နာမည် နန်းထိုက်အောင် ဖြစ်ပါတယ်။,Kya naw na mal Nang Htike Aung phyit par tal.,My name is Nang Htike Aung.,everyday,
+MACCI-V-0466,ဒီနေ့ ရာသီဥတု အရမ်းကောင်းပါတယ်။,Di nay yar thi u tu a yan kaung par tal.,The weather is very good today.,everyday,
+MACCI-V-0467,မနက်ဖြန် မနက်ရှစ်နာရီမှာ တွေ့ကြမယ်။,Ma net phyan ma net shit na yi hmar tway kya mal.,We will meet tomorrow at eight in the morning.,everyday,
+MACCI-V-0468,ကျေးဇူးပြုပြီး ရေတစ်ခွက် ပေးပါ။,Kyay zu pyu pyi yay ta khwet pay par.,Please give me a glass of water.,everyday,
+MACCI-V-0469,ကျွန်တော် မြန်မာဘာသာ သင်နေပါတယ်။,Kya naw Myanmar bar thar thin nay par tal.,I am learning the Burmese language.,everyday,
+MACCI-V-0470,ဈေးက အိမ်နဲ့ သိပ်မဝေးပါဘူး။,Zay ka ein nae theik ma way par bu.,The market is not very far from home.,everyday,
+MACCI-V-0471,ဒီစာအုပ်ကို ဖတ်ပြီးသွားပြီလား။,Di sar oke ko phat pyi thwar pyi lar.,Have you finished reading this book?,everyday,
+MACCI-V-0472,အလုပ်ပြီးရင် အိမ်ပြန်မယ်။,A lote pyi yin ein pyan mal.,I will go home when work is finished.,everyday,
+MACCI-V-0473,သူငယ်ချင်းနဲ့ လက်ဖက်ရည်ဆိုင် သွားမယ်။,Thu ngal chin nae let phat yay sine thwar mal.,I will go to a tea shop with my friend.,everyday,
+MACCI-V-0474,ဒီနေ့ ထမင်းကို မိသားစုနဲ့ စားမယ်။,Di nay htamin ko mi thar su nae sar mal.,Today I will eat rice with my family.,everyday,
+MACCI-V-0475,ကျောင်းသားတွေ စာသင်ခန်းထဲမှာ ရှိပါတယ်။,Kyaung thar tway sar thin khan htal hmar shi par tal.,The students are in the classroom.,everyday,
+MACCI-V-0476,ဖုန်းနံပါတ်ကို ဖြည်းဖြည်းပြောပေးပါ။,Phone nan bat ko phyae phyae pyaw pay par.,Please say the phone number slowly.,everyday,
+MACCI-V-0477,ဒီလမ်းက ဘယ်ကို သွားတာလဲ။,Di lan ka bal ko thwar tar lal.,Where does this road go?,everyday,
+MACCI-V-0478,ကားမှတ်တိုင်က ဟိုဘက်မှာ ရှိပါတယ်။,Kar hmat tine ka ho bat hmar shi par tal.,The bus stop is over there.,everyday,
+MACCI-V-0479,ကျွန်တော် မနက်တိုင်း လမ်းလျှောက်ပါတယ်။,Kya naw ma net tine lan shauk par tal.,I walk every morning.,everyday,
+MACCI-V-0480,ညဘက်မှာ ကြယ်တွေ မြင်ရပါတယ်။,Nya bat hmar kyal tway myin ya par tal.,Stars can be seen at night.,everyday,
+MACCI-V-0481,မိုးရွာရင် ထီးယူသွားပါ။,Mo ywar yin hti yu thwar par.,Take an umbrella if it rains.,everyday,
+MACCI-V-0482,ဒီကွန်ပျူတာက အရမ်းမြန်ပါတယ်။,Di computer ka a yan myan par tal.,This computer is very fast.,everyday,
+MACCI-V-0483,အင်တာနက် အသုံးပြုလို့ ရလား။,Internet a thone pyu lo ya lar.,Can I use the internet?,everyday,
+MACCI-V-0484,ကျွန်တော် အီးမေးလ် ပို့လိုက်ပါပြီ။,Kya naw email po lite par pyi.,I have sent the email.,everyday,
+MACCI-V-0485,အစည်းအဝေးက နေ့လယ်နှစ်နာရီမှာ စမယ်။,A si a way ka nay lal hnit na yi hmar sa mal.,The meeting will start at two in the afternoon.,everyday,
+MACCI-V-0486,ဒီအလုပ်ကို ဒီနေ့ ပြီးအောင်လုပ်မယ်။,Di a lote ko di nay pyi aung lote mal.,I will finish this work today.,everyday,
+MACCI-V-0487,ဆရာက မေးခွန်းကို ရှင်းပြပေးပါတယ်။,Sa yar ka may khun ko shin pya pay par tal.,The teacher explains the question.,everyday,
+MACCI-V-0488,ကလေးတွေ ပန်းခြံထဲမှာ ကစားနေတယ်။,Kha lay tway pan chan htal hmar ka sar nay tal.,The children are playing in the park.,everyday,
+MACCI-V-0489,ခွေးလေးက အိမ်ရှေ့မှာ အိပ်နေတယ်။,Khway lay ka ein shae hmar ate nay tal.,The little dog is sleeping in front of the house.,everyday,
+MACCI-V-0490,ကြောင်က သစ်ပင်ပေါ် တက်သွားတယ်။,Kyaung ka thit pin paw tat thwar tal.,The cat climbed up the tree.,everyday,
+MACCI-V-0491,ငှက်တွေ မနက်ခင်းမှာ တေးဆိုကြတယ်။,Nghat tway ma net khin hmar tay so kya tal.,Birds sing in the morning.,everyday,
+MACCI-V-0492,မြစ်ရေက ဒီနေ့ ကြည်လင်နေပါတယ်။,Myit yay ka di nay kyi lin nay par tal.,The river water is clear today.,everyday,
+MACCI-V-0493,တောင်ပေါ်က မြင်ကွင်းက လှပါတယ်။,Taung paw ka myin kwin ka hla par tal.,The view from the mountain is beautiful.,everyday,
+MACCI-V-0494,ကျွန်တော်တို့ ရွာကို မနက်ဖြန် သွားမယ်။,Kya naw do ywar ko ma net phyan thwar mal.,We will go to the village tomorrow.,everyday,
+MACCI-V-0495,လယ်သမားတွေ စပါးစိုက်နေကြတယ်။,Lal tha mar tway sa par site nay kya tal.,The farmers are planting rice.,everyday,
+MACCI-V-0496,ဆေးခန်းက ဘယ်အချိန် ဖွင့်သလဲ။,Say khan ka bal a chain phwint tha lal.,What time does the clinic open?,everyday,
+MACCI-V-0497,ကျန်းမာရေးအတွက် ရေများများသောက်ပါ။,Kyan mar yay a twet yay myar myar thauk par.,Drink plenty of water for your health.,everyday,
+MACCI-V-0498,ဒီဆေးကို ထမင်းစားပြီးမှ သောက်ပါ။,Di say ko htamin sar pyi hma thauk par.,Take this medicine after eating.,everyday,
+MACCI-V-0499,ဈေးနှုန်းက ဘယ်လောက်ကျသလဲ။,Zay hnone ka bal lauk kya tha lal.,How much does it cost?,everyday,
+MACCI-V-0500,ငွေသားနဲ့ ပေးလို့ ရပါတယ်။,Ngway thar nae pay lo ya par tal.,You can pay in cash.,everyday,
+MACCI-V-0501,လက်မှတ်နှစ်စောင် ဝယ်ချင်ပါတယ်။,Let hmat hnit saung wal chin par tal.,I want to buy two tickets.,everyday,
+MACCI-V-0502,ရထားက ညနေငါးနာရီမှာ ထွက်မယ်။,Ya htar ka nya nay ngar na yi hmar htwet mal.,The train will leave at five in the evening.,everyday,
+MACCI-V-0503,လေယာဉ်က အချိန်မှန် ရောက်လာပါတယ်။,Lay yin ka a chain hman yauk lar par tal.,The plane arrived on time.,everyday,
+MACCI-V-0504,ဟိုတယ်မှာ အခန်းတစ်ခန်း ယူချင်ပါတယ်။,Hotel hmar a khan ta khan yu chin par tal.,I want a room at the hotel.,everyday,
+MACCI-V-0505,မနက်စာက ခုနစ်နာရီမှာ ရပါတယ်။,Ma net sar ka khu hnit na yi hmar ya par tal.,Breakfast is available at seven.,everyday,
+MACCI-V-0506,ဓာတ်ပုံတစ်ပုံ ရိုက်ပေးလို့ ရလား။,Dat pone ta pone yite pay lo ya lar.,Can you take a photo for me?,everyday,
+MACCI-V-0507,ဒီပန်းက အနံ့မွှေးပါတယ်။,Di pan ka a nant hmmway par tal.,This flower smells sweet.,everyday,
+MACCI-V-0508,သစ်ပင်အောက်မှာ အရိပ်ရပါတယ်။,Thit pin auk hmar a yeik ya par tal.,There is shade under the tree.,everyday,
+MACCI-V-0509,ကျွန်တော် သီချင်းနားထောင်ရတာ ကြိုက်တယ်။,Kya naw thi chin nar htaung ya tar kyite tal.,I like listening to music.,everyday,
+MACCI-V-0510,ရုပ်ရှင်က ညကိုးနာရီမှာ စပြမယ်။,Yoke shin ka nya ko na yi hmar sa pya mal.,The film will start at nine at night.,everyday,
+MACCI-V-0511,စာကြည့်တိုက်မှာ စာအုပ်များစွာ ရှိပါတယ်။,Sar kyi tite hmar sar oke myar swar shi par tal.,There are many books in the library.,everyday,
+MACCI-V-0512,တက္ကသိုလ်ကျောင်းသားတွေ စာမေးပွဲ ဖြေနေတယ်။,Tet ka tho kyaung thar tway sar may pwe phyay nay tal.,University students are taking an exam.,everyday,
+MACCI-V-0513,ပညာရေးက အနာဂတ်အတွက် အရေးကြီးတယ်။,Pyin nyar yay ka a nar gat a twet a yay kyi tal.,Education is important for the future.,everyday,
+MACCI-V-0514,နည်းပညာက ဘဝကို လွယ်ကူစေပါတယ်။,Nae pyin nyar ka ba wa ko lwal ku say par tal.,Technology makes life easier.,everyday,
+MACCI-V-0515,ကျွန်တော်တို့ အတူတူ အလုပ်လုပ်ကြမယ်။,Kya naw do a tu tu a lote lote kya mal.,We will work together.,everyday,
+MACCI-V-0516,အချိန်ကို တန်ဖိုးထားသင့်ပါတယ်။,A chain ko tan pho htar thin par tal.,We should value time.,everyday,
+MACCI-V-0517,ကြိုးစားရင် အောင်မြင်နိုင်ပါတယ်။,Kyo sar yin aung myin naing par tal.,"If you try, you can succeed.",everyday,
+MACCI-V-0518,ဒီနေ့က တနင်္လာနေ့ ဖြစ်ပါတယ်။,Di nay ka ta nin lar nay phyit par tal.,Today is Monday.,everyday,
+MACCI-V-0519,တစ်နှစ်မှာ လဆယ့်နှစ်လ ရှိပါတယ်။,Ta hnit hmar la sae hnit la shi par tal.,There are twelve months in a year.,everyday,
+MACCI-V-0520,နံပါတ်တွေကို အစဉ်လိုက် ပြောပြပါ။,Nan bat tway ko a sin lite pyaw pya par.,Please say the numbers in order.,everyday,
+MACCI-V-0521,တစ်ကနေ ဆယ်အထိ ရေတွက်ကြည့်ပါ။,Tit ka nay sal a hti yay twet kyi par.,Try counting from one to ten.,everyday,
+MACCI-V-0522,ဘယ်ဘက်ကို ကွေ့ရမလဲ။,Bal bat ko kway ya ma lal.,Which way should I turn?,everyday,
+MACCI-V-0523,တည့်တည့်သွားရင် ဈေးရောက်မယ်။,Tae tae thwar yin zay yauk mal.,Go straight and you will reach the market.,everyday,
+MACCI-V-0524,တံတားကို ဖြတ်ပြီး ဟိုဘက်သွားပါ။,Ta dar ko phyat pyi ho bat thwar par.,Cross the bridge and go to the other side.,everyday,
+MACCI-V-0525,အိမ်တံခါးကို ပိတ်ထားပါ။,Ein ta gar ko pate htar par.,Please keep the house door closed.,everyday,
+MACCI-V-0526,ပြတင်းပေါက်ဖွင့်ရင် လေဝင်လာမယ်။,Pa tin pauk phwint yin lay win lar mal.,"If you open the window, air will come in.",everyday,
+MACCI-V-0527,မီးဖိုချောင်မှာ ထမင်းချက်နေပါတယ်။,Mi pho chaung hmar htamin chat nay par tal.,Rice is being cooked in the kitchen.,everyday,
+MACCI-V-0528,အဝတ်တွေကို နေပူထဲမှာ လှန်းထားတယ်။,A wut tway ko nay pu htal hmar hlan htar tal.,The clothes are hung out in the sun.,everyday,
+MACCI-V-0529,ညနေခင်းမှာ လေအေးအေး တိုက်ပါတယ်။,Nya nay khin hmar lay ay ay tite par tal.,A cool breeze blows in the evening.,everyday,
+MACCI-V-0530,ကျွန်တော် စောစော အိပ်ချင်ပါတယ်။,Kya naw saw saw ate chin par tal.,I want to sleep early.,everyday,
+MACCI-V-0531,မနက်ခင်း ကော်ဖီသောက်ရတာ ကြိုက်တယ်။,Ma net khin coffee thauk ya tar kyite tal.,I like drinking coffee in the morning.,everyday,
+MACCI-V-0532,သူငယ်ချင်းကို ကျေးဇူးတင်ပါတယ်။,Thu ngal chin ko kyay zu tin par tal.,"Thank you, my friend.",everyday,
+MACCI-V-0533,နောက်တစ်ခါ ထပ်တွေ့ကြမယ်။,Naut ta khar htat tway kya mal.,We will meet again.,everyday,
+MACCI-V-0534,ဂရုစိုက်ပြီး သွားပါနော်။,Ga yu site pyi thwar par naw.,Please go carefully.,everyday,
