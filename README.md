@@ -17,6 +17,29 @@ MACCI is an independent initiative by Nang Htike Aung to build a legally reusabl
 
 Coverage spans traditional and historical clothing, cultural practice (weddings, Thingyan, dance, instruments, crafts, food), architecture and environments (Bagan, Mandalay, Yangon, Inle Lake, villages, teak houses, monasteries), and daily life.
 
+## MACCI Master Registry
+
+MACCI is organised as one master collection with thematic subsets. Full registry (license policy and source per subset): [`master_registry/REGISTRY.md`](master_registry/REGISTRY.md) · [`registry.csv`](master_registry/registry.csv) · [`registry.json`](master_registry/registry.json). Shared metadata schema, license policy, review protocol, citation and versioning: [`master_registry/SHARED_INFRASTRUCTURE.md`](master_registry/SHARED_INFRASTRUCTURE.md).
+
+Statuses verified against the Hugging Face API on 2026-12-30. **Pending subsets are planned names only — not live, not linked, and not to be cited as published.** Subset counts overlap the main dataset and each other; do not sum them. Acheik, Thanaka and Thingyan records stay in MACCI main and are also published as separate dedicated datasets.
+
+| Subset | Hugging Face dataset | Images | Status |
+|---|---|---:|---|
+| MACCI Master (main dataset) | [nanghtikeaung/myanmar-ai-cultural-dataset](https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset) | 10,455 | **Published** |
+| Clothing | [nanghtikeaung/myanmar-traditional-clothing](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing) | 508 | **Published** |
+| Thanaka | [nanghtikeaung/myanmar-thanaka](https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka) | 25 | **Published** |
+| Acheik | [nanghtikeaung/myanmar-acheik](https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik) | 10 | **Published** |
+| Thingyan | [nanghtikeaung/myanmar-thingyan-water-festival](https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival) | 67 | **Published** |
+| Lacquerware | `nanghtikeaung/myanmar-lacquerware` (planned) | — | Pending — not live |
+| Performing Arts | `nanghtikeaung/myanmar-performing-arts` (planned) | — | Pending — not live |
+| Food | `nanghtikeaung/myanmar-food` (planned) | — | Pending — not live |
+| Crafts | `nanghtikeaung/myanmar-crafts` (planned) | — | Pending — not live |
+| Ethnic Cultures | `nanghtikeaung/myanmar-ethnic-cultures` (planned) | — | Pending — not live |
+| Festivals | `nanghtikeaung/myanmar-festivals` (planned) | — | Pending — not live |
+| Traditional Knowledge | `nanghtikeaung/myanmar-traditional-knowledge` (repo created, empty) | 0 | Pending — dataset not yet published |
+| Architecture | `nanghtikeaung/myanmar-architecture` (planned) | — | Pending — not live |
+| Oral Traditions | `nanghtikeaung/myanmar-oral-traditions` (planned) | — | Pending — not live |
+
 ## Filtering acheik (အချိတ် / luntaya)
 
 Acheik is filterable inside MACCI main and the clothing subset, and is also
@@ -64,6 +87,7 @@ Research interests: Generative AI, Multimodal AI, Computer Vision, AI Video Gene
 | `schema/` | Metadata field descriptions for the dataset records and registries |
 | `myanmar-traditional-clothing/` | Structured clothing subset docs + metadata (508 images; image files on Hugging Face) |
 | `registry/` | Source and rights registry (21,303 items) |
+| `master_registry/` | MACCI Master Registry: main dataset + thematic subsets with verified published/pending status (`REGISTRY.md`, `registry.csv`, `registry.json`) and shared infrastructure rules (`SHARED_INFRASTRUCTURE.md`) |
 | `CITATION.cff` | Citation metadata |
 | `LICENSE` | License for the original documentation and code in this repository |
 
