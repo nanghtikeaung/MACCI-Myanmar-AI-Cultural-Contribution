@@ -8,6 +8,7 @@ MACCI is an independent initiative by Nang Htike Aung to build a legally reusabl
 
 - **Public dataset:** https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset
 - **Myanmar Traditional Clothing subset (508 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing — structured by ethnic group, textile type and historical era; docs/metadata in `myanmar-traditional-clothing/`
+- **Myanmar Thanaka subset (25 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka — dedicated thanaka dataset (face paint, bark logs, grinding stone/kyauk-pyin, market, paste) with bilingual captions and per-record licences
 - **Zenodo archive / DOI:** [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373) (https://zenodo.org/records/25744373)
 - **10,455 public images** with bilingual (Burmese–English) captions and structured cultural annotations
 - **21,303 registry items** documenting discovered sources, rights screening, and inclusion decisions (`registry/registry_items.csv`)
