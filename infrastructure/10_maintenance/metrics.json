@@ -1,0 +1,15 @@
+{
+  "creator": "Nang Htike Aung",
+  "orcid": "0009-0006-4711-4533",
+  "doi": "10.5281/zenodo.25744373",
+  "version": "1.0.0",
+  "generated": "2026-12-30",
+  "main_images": 10455,
+  "glossary_terms": 670,
+  "benchmark_v1": 100,
+  "benchmark_v2": 50,
+  "knowledge_graph_nodes": 678,
+  "knowledge_graph_edges": 675,
+  "scored_baseline": null,
+  "official_adoption": null
+}

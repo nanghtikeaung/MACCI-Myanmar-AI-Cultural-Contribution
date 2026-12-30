@@ -1,0 +1,83 @@
+{
+  "creator": "Nang Htike Aung",
+  "categories": {
+    "clothing_textiles": [
+      "longyi",
+      "acheik",
+      "traditional weaving",
+      "wedding clothing",
+      "accessories",
+      "regional clothing",
+      "ethnic clothing"
+    ],
+    "beauty_personal": [
+      "thanaka",
+      "cosmetic practices",
+      "hairstyles",
+      "ornaments"
+    ],
+    "festivals_traditions": [
+      "Thingyan",
+      "Thadingyut",
+      "Tazaungdaing",
+      "ceremonies",
+      "rituals"
+    ],
+    "food_culinary": [
+      "mohinga",
+      "laphet",
+      "snacks",
+      "regional cuisine",
+      "cooking",
+      "food customs"
+    ],
+    "architecture_heritage": [
+      "Bagan",
+      "Pyu",
+      "Konbaung",
+      "traditional houses",
+      "pagodas",
+      "monasteries",
+      "palaces"
+    ],
+    "performing_arts": [
+      "music",
+      "dance",
+      "instruments",
+      "Yoke The",
+      "theatre"
+    ],
+    "crafts": [
+      "lacquerware",
+      "wood carving",
+      "bronze casting",
+      "silverware",
+      "pottery",
+      "painting",
+      "weaving"
+    ],
+    "language_documentary": [
+      "Burmese language",
+      "manuscripts",
+      "literature",
+      "oral traditions",
+      "inscriptions",
+      "historical photography",
+      "Pyu script"
+    ],
+    "traditional_knowledge": [
+      "agriculture",
+      "medicine",
+      "natural materials",
+      "environmental knowledge"
+    ],
+    "regional_community": [
+      "regional traditions",
+      "community practices",
+      "ethnic heritage",
+      "local customs",
+      "dialects"
+    ]
+  },
+  "rule": "Never generalize one community's traditions as all Myanmar; ethnicity only when source states it."
+}

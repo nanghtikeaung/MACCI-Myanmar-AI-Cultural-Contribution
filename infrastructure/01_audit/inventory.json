@@ -1,0 +1,242 @@
+{
+  "generated": "2026-12-30",
+  "creator": "Nang Htike Aung",
+  "orcid": "0009-0006-4711-4533",
+  "directories": [
+    {
+      "path": "__pycache__",
+      "files": 1,
+      "bytes": 8229
+    },
+    {
+      "path": "audit",
+      "files": 85,
+      "bytes": 268975170
+    },
+    {
+      "path": "benchmark",
+      "files": 5,
+      "bytes": 187426
+    },
+    {
+      "path": "clothing_crawl",
+      "files": 242,
+      "bytes": 107759920
+    },
+    {
+      "path": "clothing_extra",
+      "files": 28,
+      "bytes": 5235809
+    },
+    {
+      "path": "clothing_extra2",
+      "files": 14,
+      "bytes": 4598411
+    },
+    {
+      "path": "clothing_extra3",
+      "files": 2,
+      "bytes": 254342
+    },
+    {
+      "path": "crawl2",
+      "files": 391,
+      "bytes": 102163832
+    },
+    {
+      "path": "dataset_v1",
+      "files": 10474,
+      "bytes": 8148794475
+    },
+    {
+      "path": "docs",
+      "files": 11,
+      "bytes": 24602
+    },
+    {
+      "path": "ecosystem",
+      "files": 32,
+      "bytes": 194215
+    },
+    {
+      "path": "entity",
+      "files": 9,
+      "bytes": 95361
+    },
+    {
+      "path": "flickr_crawl",
+      "files": 199,
+      "bytes": 47159488
+    },
+    {
+      "path": "github_profile",
+      "files": 1,
+      "bytes": 1429
+    },
+    {
+      "path": "github_repo",
+      "files": 101,
+      "bytes": 21470475
+    },
+    {
+      "path": "glossary",
+      "files": 2,
+      "bytes": 218395
+    },
+    {
+      "path": "hf_release",
+      "files": 10464,
+      "bytes": 8178807724
+    },
+    {
+      "path": "identity",
+      "files": 9,
+      "bytes": 22274
+    },
+    {
+      "path": "infrastructure",
+      "files": 16,
+      "bytes": 391626
+    },
+    {
+      "path": "kaggle_mirror",
+      "files": 49,
+      "bytes": 107886357
+    },
+    {
+      "path": "lora",
+      "files": 1303,
+      "bytes": 3244905800
+    },
+    {
+      "path": "lora_research",
+      "files": 16,
+      "bytes": 281580
+    },
+    {
+      "path": "lora_studio2",
+      "files": 44,
+      "bytes": 1831516
+    },
+    {
+      "path": "master_registry",
+      "files": 6,
+      "bytes": 52454
+    },
+    {
+      "path": "modelscope_mirror",
+      "files": 2,
+      "bytes": 6495
+    },
+    {
+      "path": "myanmar-acheik",
+      "files": 17,
+      "bytes": 13908610
+    },
+    {
+      "path": "myanmar-architecture",
+      "files": 3403,
+      "bytes": 2931328411
+    },
+    {
+      "path": "myanmar-crafts",
+      "files": 83,
+      "bytes": 64354109
+    },
+    {
+      "path": "myanmar-lacquerware",
+      "files": 24,
+      "bytes": 13970832
+    },
+    {
+      "path": "myanmar-oral-traditions",
+      "files": 8,
+      "bytes": 357330
+    },
+    {
+      "path": "myanmar-thanaka",
+      "files": 32,
+      "bytes": 18171369
+    },
+    {
+      "path": "myanmar-thingyan-water-festival",
+      "files": 74,
+      "bytes": 44467710
+    },
+    {
+      "path": "myanmar-traditional-clothing",
+      "files": 524,
+      "bytes": 304129785
+    },
+    {
+      "path": "myanmar-traditional-knowledge",
+      "files": 7,
+      "bytes": 566453
+    },
+    {
+      "path": "paper",
+      "files": 2,
+      "bytes": 113443
+    },
+    {
+      "path": "proposals",
+      "files": 26,
+      "bytes": 57179
+    },
+    {
+      "path": "recognition",
+      "files": 14,
+      "bytes": 100701
+    },
+    {
+      "path": "repo_structure_staging",
+      "files": 89,
+      "bytes": 11015503
+    },
+    {
+      "path": "research",
+      "files": 83,
+      "bytes": 1407188
+    },
+    {
+      "path": "submissions",
+      "files": 25,
+      "bytes": 224569
+    },
+    {
+      "path": "subsets",
+      "files": 360,
+      "bytes": 241230706
+    },
+    {
+      "path": "subsets_registry",
+      "files": 1,
+      "bytes": 2218
+    },
+    {
+      "path": "thanaka_acheik",
+      "files": 100,
+      "bytes": 71072396
+    },
+    {
+      "path": "tools",
+      "files": 30,
+      "bytes": 29144456
+    },
+    {
+      "path": "voice",
+      "files": 4,
+      "bytes": 162414
+    },
+    {
+      "path": "zenodo_parts",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "path": "zenodo_parts_v11",
+      "files": 6,
+      "bytes": 999087364
+    }
+  ]
+}

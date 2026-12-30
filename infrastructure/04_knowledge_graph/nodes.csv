@@ -1,0 +1,679 @@
+id,name,type
+macci:category/architecture,architecture,DefinedTerm
+macci:category/clothing,clothing,DefinedTerm
+macci:category/cultural,cultural,DefinedTerm
+macci:category/daily_life,daily_life,DefinedTerm
+macci:category/dance,dance,DefinedTerm
+macci:category/festival,festival,DefinedTerm
+macci:category/food,food,DefinedTerm
+macci:category/music,music,DefinedTerm
+macci:term/0001,longyi,DefinedTerm
+macci:term/0002,htamein (women's longyi),DefinedTerm
+macci:term/0003,paso (men's longyi),DefinedTerm
+macci:term/0004,shirt / blouse,DefinedTerm
+macci:term/0005,taikpon jacket,DefinedTerm
+macci:term/0006,front-fastening blouse,DefinedTerm
+macci:term/0007,side-fastening blouse,DefinedTerm
+macci:term/0008,gaung baung headwrap,DefinedTerm
+macci:term/0009,shawl / scarf,DefinedTerm
+macci:term/0010,acheik textile pattern,DefinedTerm
+macci:term/0011,lun acheik textile,DefinedTerm
+macci:term/0012,acheik htamein,DefinedTerm
+macci:term/0013,silk fabric,DefinedTerm
+macci:term/0014,cotton fabric,DefinedTerm
+macci:term/0015,velvet,DefinedTerm
+macci:term/0016,lace fabric,DefinedTerm
+macci:term/0017,ribbon,DefinedTerm
+macci:term/0018,shoes / footwear,DefinedTerm
+macci:term/0019,flip-flops,DefinedTerm
+macci:term/0020,velvet slippers,DefinedTerm
+macci:term/0021,socks,DefinedTerm
+macci:term/0022,hat / cap,DefinedTerm
+macci:term/0023,khamauk bamboo hat,DefinedTerm
+macci:term/0024,umbrella,DefinedTerm
+macci:term/0025,gloves,DefinedTerm
+macci:term/0026,belt,DefinedTerm
+macci:term/0027,button,DefinedTerm
+macci:term/0028,pocket,DefinedTerm
+macci:term/0029,collar,DefinedTerm
+macci:term/0030,long sleeves,DefinedTerm
+macci:term/0031,short sleeves,DefinedTerm
+macci:term/0032,trousers,DefinedTerm
+macci:term/0033,shorts,DefinedTerm
+macci:term/0034,skirt,DefinedTerm
+macci:term/0035,dress / gown,DefinedTerm
+macci:term/0036,jacket / coat,DefinedTerm
+macci:term/0037,raincoat,DefinedTerm
+macci:term/0038,sweater,DefinedTerm
+macci:term/0039,T-shirt,DefinedTerm
+macci:term/0040,jeans,DefinedTerm
+macci:term/0041,sportswear,DefinedTerm
+macci:term/0042,pyjamas,DefinedTerm
+macci:term/0043,swimsuit,DefinedTerm
+macci:term/0044,jewellery,DefinedTerm
+macci:term/0045,earrings,DefinedTerm
+macci:term/0046,necklace,DefinedTerm
+macci:term/0047,bracelet / bangle,DefinedTerm
+macci:term/0048,ring,DefinedTerm
+macci:term/0049,anklet,DefinedTerm
+macci:term/0050,hairpin,DefinedTerm
+macci:term/0051,hair comb,DefinedTerm
+macci:term/0052,hair tie,DefinedTerm
+macci:term/0053,glasses,DefinedTerm
+macci:term/0054,sunglasses,DefinedTerm
+macci:term/0055,watch / clock,DefinedTerm
+macci:term/0056,shoulder bag,DefinedTerm
+macci:term/0057,handbag,DefinedTerm
+macci:term/0058,backpack,DefinedTerm
+macci:term/0059,wallet / purse,DefinedTerm
+macci:term/0060,gold thread,DefinedTerm
+macci:term/0061,silver thread,DefinedTerm
+macci:term/0062,embroidery,DefinedTerm
+macci:term/0063,weaving,DefinedTerm
+macci:term/0064,loom,DefinedTerm
+macci:term/0065,yarn / thread,DefinedTerm
+macci:term/0066,needle,DefinedTerm
+macci:term/0067,sewing thread,DefinedTerm
+macci:term/0068,seam / stitching,DefinedTerm
+macci:term/0069,hem,DefinedTerm
+macci:term/0070,cloth / fabric,DefinedTerm
+macci:term/0071,traditional outfit,DefinedTerm
+macci:term/0072,wedding outfit,DefinedTerm
+macci:term/0073,school uniform,DefinedTerm
+macci:term/0074,headband,DefinedTerm
+macci:term/0075,scarf / muffler,DefinedTerm
+macci:term/0076,cooked rice,DefinedTerm
+macci:term/0077,uncooked rice,DefinedTerm
+macci:term/0078,glutinous rice,DefinedTerm
+macci:term/0079,fried rice,DefinedTerm
+macci:term/0080,rice salad,DefinedTerm
+macci:term/0081,mohinga,DefinedTerm
+macci:term/0082,coconut noodle soup,DefinedTerm
+macci:term/0083,Shan noodles,DefinedTerm
+macci:term/0084,noodles,DefinedTerm
+macci:term/0085,noodle salad,DefinedTerm
+macci:term/0086,nan gyi thoke,DefinedTerm
+macci:term/0087,nan bya thoke,DefinedTerm
+macci:term/0088,glass noodle soup,DefinedTerm
+macci:term/0089,si chet noodles,DefinedTerm
+macci:term/0090,dumpling / wonton,DefinedTerm
+macci:term/0091,steamed bun,DefinedTerm
+macci:term/0092,fried dough stick,DefinedTerm
+macci:term/0093,paratha,DefinedTerm
+macci:term/0094,flatbread,DefinedTerm
+macci:term/0095,htattaya layered flatbread,DefinedTerm
+macci:term/0096,mont lin maya,DefinedTerm
+macci:term/0097,mont phet htoke,DefinedTerm
+macci:term/0098,mont lone yay paw,DefinedTerm
+macci:term/0099,shwe yin aye,DefinedTerm
+macci:term/0100,falooda,DefinedTerm
+macci:term/0101,agar jelly,DefinedTerm
+macci:term/0102,sago,DefinedTerm
+macci:term/0103,palm sugar,DefinedTerm
+macci:term/0104,sugar,DefinedTerm
+macci:term/0105,salt,DefinedTerm
+macci:term/0106,chilli,DefinedTerm
+macci:term/0107,black pepper,DefinedTerm
+macci:term/0108,turmeric,DefinedTerm
+macci:term/0109,ginger,DefinedTerm
+macci:term/0110,garlic,DefinedTerm
+macci:term/0111,onion / shallot,DefinedTerm
+macci:term/0112,lemongrass,DefinedTerm
+macci:term/0113,mint,DefinedTerm
+macci:term/0114,coriander leaves,DefinedTerm
+macci:term/0115,basil,DefinedTerm
+macci:term/0116,tamarind,DefinedTerm
+macci:term/0117,lime,DefinedTerm
+macci:term/0118,coconut,DefinedTerm
+macci:term/0119,coconut milk,DefinedTerm
+macci:term/0120,peanut,DefinedTerm
+macci:term/0121,sesame,DefinedTerm
+macci:term/0122,ngapi fermented paste,DefinedTerm
+macci:term/0123,fish sauce,DefinedTerm
+macci:term/0124,soy sauce,DefinedTerm
+macci:term/0125,oil,DefinedTerm
+macci:term/0126,peanut oil,DefinedTerm
+macci:term/0127,sesame oil,DefinedTerm
+macci:term/0128,curry / dish,DefinedTerm
+macci:term/0129,chicken curry,DefinedTerm
+macci:term/0130,pork curry,DefinedTerm
+macci:term/0131,beef curry,DefinedTerm
+macci:term/0132,fish curry,DefinedTerm
+macci:term/0133,prawn curry,DefinedTerm
+macci:term/0134,soup,DefinedTerm
+macci:term/0135,sour soup,DefinedTerm
+macci:term/0136,lentil / bean soup,DefinedTerm
+macci:term/0137,thoke salad,DefinedTerm
+macci:term/0138,tea leaf salad,DefinedTerm
+macci:term/0139,ginger salad,DefinedTerm
+macci:term/0140,tomato salad,DefinedTerm
+macci:term/0141,mango salad,DefinedTerm
+macci:term/0142,meal spread,DefinedTerm
+macci:term/0143,milk tea,DefinedTerm
+macci:term/0144,plain hot tea,DefinedTerm
+macci:term/0145,coffee,DefinedTerm
+macci:term/0146,fruit,DefinedTerm
+macci:term/0147,mango,DefinedTerm
+macci:term/0148,banana,DefinedTerm
+macci:term/0149,pineapple,DefinedTerm
+macci:term/0150,papaya,DefinedTerm
+macci:term/0151,watermelon,DefinedTerm
+macci:term/0152,durian,DefinedTerm
+macci:term/0153,mangosteen,DefinedTerm
+macci:term/0154,rambutan,DefinedTerm
+macci:term/0155,orange,DefinedTerm
+macci:term/0156,grape,DefinedTerm
+macci:term/0157,apple,DefinedTerm
+macci:term/0158,coconut water,DefinedTerm
+macci:term/0159,snack / cake,DefinedTerm
+macci:term/0160,sticky rice parcel,DefinedTerm
+macci:term/0161,oily rice,DefinedTerm
+macci:term/0162,coconut rice,DefinedTerm
+macci:term/0163,butter rice,DefinedTerm
+macci:term/0164,danbauk biryani,DefinedTerm
+macci:term/0165,fritters,DefinedTerm
+macci:term/0166,bottle gourd fritter,DefinedTerm
+macci:term/0167,onion fritter,DefinedTerm
+macci:term/0168,bean fritter,DefinedTerm
+macci:term/0169,tofu / chickpea tofu,DefinedTerm
+macci:term/0170,warm tofu dish,DefinedTerm
+macci:term/0171,pickle,DefinedTerm
+macci:term/0172,pickled mango,DefinedTerm
+macci:term/0173,Thingyan,DefinedTerm
+macci:term/0174,New Year,DefinedTerm
+macci:term/0175,Tagu month,DefinedTerm
+macci:term/0176,Kason month,DefinedTerm
+macci:term/0177,Nayon month,DefinedTerm
+macci:term/0178,Waso month,DefinedTerm
+macci:term/0179,Wagaung month,DefinedTerm
+macci:term/0180,Tawthalin month,DefinedTerm
+macci:term/0181,Thadingyut month,DefinedTerm
+macci:term/0182,Tazaungmon month,DefinedTerm
+macci:term/0183,Natdaw month,DefinedTerm
+macci:term/0184,Pyatho month,DefinedTerm
+macci:term/0185,Tabodwe month,DefinedTerm
+macci:term/0186,Tabaung month,DefinedTerm
+macci:term/0187,full moon day,DefinedTerm
+macci:term/0188,waxing moon,DefinedTerm
+macci:term/0189,waning moon,DefinedTerm
+macci:term/0190,new moon,DefinedTerm
+macci:term/0191,festival,DefinedTerm
+macci:term/0192,traditional festival,DefinedTerm
+macci:term/0193,water festival activities,DefinedTerm
+macci:term/0194,water splashing,DefinedTerm
+macci:term/0195,festival pavilion,DefinedTerm
+macci:term/0196,ata pot,DefinedTerm
+macci:term/0197,padauk flower,DefinedTerm
+macci:term/0198,festival of lights,DefinedTerm
+macci:term/0199,hot-air balloon,DefinedTerm
+macci:term/0200,Tazaungdaing festival,DefinedTerm
+macci:term/0201,lantern,DefinedTerm
+macci:term/0202,oil lamp cup,DefinedTerm
+macci:term/0203,candle,DefinedTerm
+macci:term/0204,fireworks,DefinedTerm
+macci:term/0205,boat race,DefinedTerm
+macci:term/0206,rowing race,DefinedTerm
+macci:term/0207,new rice eating festival,DefinedTerm
+macci:term/0208,harvest festival,DefinedTerm
+macci:term/0209,htamane festival,DefinedTerm
+macci:term/0210,htamane,DefinedTerm
+macci:term/0211,wedding celebration,DefinedTerm
+macci:term/0212,birthday party,DefinedTerm
+macci:term/0213,housewarming,DefinedTerm
+macci:term/0214,shop opening,DefinedTerm
+macci:term/0215,school festival,DefinedTerm
+macci:term/0216,sports festival,DefinedTerm
+macci:term/0217,film festival,DefinedTerm
+macci:term/0218,literary festival,DefinedTerm
+macci:term/0219,flower festival,DefinedTerm
+macci:term/0220,fruit festival,DefinedTerm
+macci:term/0221,market fair,DefinedTerm
+macci:term/0222,festival market,DefinedTerm
+macci:term/0223,zat theatre performance,DefinedTerm
+macci:term/0224,puppet show,DefinedTerm
+macci:term/0225,anyeint performance,DefinedTerm
+macci:term/0226,elephant dance festival,DefinedTerm
+macci:term/0227,festival day,DefinedTerm
+macci:term/0228,holiday,DefinedTerm
+macci:term/0229,public holiday,DefinedTerm
+macci:term/0230,school holiday,DefinedTerm
+macci:term/0231,anniversary celebration,DefinedTerm
+macci:term/0232,graduation ceremony,DefinedTerm
+macci:term/0233,award ceremony,DefinedTerm
+macci:term/0234,opening ceremony,DefinedTerm
+macci:term/0235,closing ceremony,DefinedTerm
+macci:term/0236,ceremony,DefinedTerm
+macci:term/0237,reception,DefinedTerm
+macci:term/0238,dinner party,DefinedTerm
+macci:term/0239,celebration / festivities,DefinedTerm
+macci:term/0240,dance show,DefinedTerm
+macci:term/0241,singing show,DefinedTerm
+macci:term/0242,football match,DefinedTerm
+macci:term/0243,lethwei match,DefinedTerm
+macci:term/0244,stupa / pagoda,DefinedTerm
+macci:term/0245,temple,DefinedTerm
+macci:term/0246,cave temple,DefinedTerm
+macci:term/0247,monastery,DefinedTerm
+macci:term/0248,rest house / pavilion,DefinedTerm
+macci:term/0249,pavilion / hall,DefinedTerm
+macci:term/0250,entrance gateway,DefinedTerm
+macci:term/0251,enclosure wall,DefinedTerm
+macci:term/0252,brick wall,DefinedTerm
+macci:term/0253,moat,DefinedTerm
+macci:term/0254,city wall,DefinedTerm
+macci:term/0255,palace,DefinedTerm
+macci:term/0256,throne,DefinedTerm
+macci:term/0257,brick house / building,DefinedTerm
+macci:term/0258,wooden house,DefinedTerm
+macci:term/0259,bamboo house,DefinedTerm
+macci:term/0260,hut,DefinedTerm
+macci:term/0261,stilt house,DefinedTerm
+macci:term/0262,roof,DefinedTerm
+macci:term/0263,corrugated iron roof,DefinedTerm
+macci:term/0264,thatch roof,DefinedTerm
+macci:term/0265,tile roof,DefinedTerm
+macci:term/0266,woven wall panel,DefinedTerm
+macci:term/0267,floor,DefinedTerm
+macci:term/0268,wooden floor,DefinedTerm
+macci:term/0269,staircase,DefinedTerm
+macci:term/0270,step,DefinedTerm
+macci:term/0271,door,DefinedTerm
+macci:term/0272,window,DefinedTerm
+macci:term/0273,balcony / veranda,DefinedTerm
+macci:term/0274,compound / yard,DefinedTerm
+macci:term/0275,fence,DefinedTerm
+macci:term/0276,bridge,DefinedTerm
+macci:term/0277,wooden bridge,DefinedTerm
+macci:term/0278,stone bridge,DefinedTerm
+macci:term/0279,suspension bridge,DefinedTerm
+macci:term/0280,road / street,DefinedTerm
+macci:term/0281,alley,DefinedTerm
+macci:term/0282,market,DefinedTerm
+macci:term/0283,market hall,DefinedTerm
+macci:term/0284,shop,DefinedTerm
+macci:term/0285,shop unit,DefinedTerm
+macci:term/0286,hospital,DefinedTerm
+macci:term/0287,office building,DefinedTerm
+macci:term/0288,hotel,DefinedTerm
+macci:term/0289,railway station,DefinedTerm
+macci:term/0290,airport,DefinedTerm
+macci:term/0291,port / harbour,DefinedTerm
+macci:term/0292,lighthouse,DefinedTerm
+macci:term/0293,watchtower,DefinedTerm
+macci:term/0294,clock tower,DefinedTerm
+macci:term/0295,lake / pond,DefinedTerm
+macci:term/0296,well,DefinedTerm
+macci:term/0297,reservoir,DefinedTerm
+macci:term/0298,irrigation canal,DefinedTerm
+macci:term/0299,stream / creek,DefinedTerm
+macci:term/0300,river,DefinedTerm
+macci:term/0301,lake (inland water),DefinedTerm
+macci:term/0302,island,DefinedTerm
+macci:term/0303,beach,DefinedTerm
+macci:term/0304,mountain,DefinedTerm
+macci:term/0305,hill,DefinedTerm
+macci:term/0306,plain,DefinedTerm
+macci:term/0307,valley,DefinedTerm
+macci:term/0308,cave,DefinedTerm
+macci:term/0309,park / garden,DefinedTerm
+macci:term/0310,garden,DefinedTerm
+macci:term/0311,forest,DefinedTerm
+macci:term/0312,paddy field,DefinedTerm
+macci:term/0313,dry field / farm plot,DefinedTerm
+macci:term/0314,kitchen,DefinedTerm
+macci:term/0315,bedroom,DefinedTerm
+macci:term/0316,living room,DefinedTerm
+macci:term/0317,bathroom,DefinedTerm
+macci:term/0318,toilet,DefinedTerm
+macci:term/0319,dining room,DefinedTerm
+macci:term/0320,warehouse,DefinedTerm
+macci:term/0321,pillar / column,DefinedTerm
+macci:term/0322,dome,DefinedTerm
+macci:term/0323,hti umbrella finial,DefinedTerm
+macci:term/0324,bell,DefinedTerm
+macci:term/0325,chinthe lion statue,DefinedTerm
+macci:term/0326,naga serpent,DefinedTerm
+macci:term/0327,sculpture / carving,DefinedTerm
+macci:term/0328,wood carving,DefinedTerm
+macci:term/0329,stone carving,DefinedTerm
+macci:term/0330,glass mosaic gilding,DefinedTerm
+macci:term/0331,gilding,DefinedTerm
+macci:term/0332,mural / wall painting,DefinedTerm
+macci:term/0333,teak wood,DefinedTerm
+macci:term/0334,padauk wood,DefinedTerm
+macci:term/0335,bamboo,DefinedTerm
+macci:term/0336,rattan,DefinedTerm
+macci:term/0337,brick,DefinedTerm
+macci:term/0338,stone,DefinedTerm
+macci:term/0339,sand,DefinedTerm
+macci:term/0340,cement,DefinedTerm
+macci:term/0341,home / house,DefinedTerm
+macci:term/0342,family,DefinedTerm
+macci:term/0343,parents,DefinedTerm
+macci:term/0344,father,DefinedTerm
+macci:term/0345,mother,DefinedTerm
+macci:term/0346,son,DefinedTerm
+macci:term/0347,daughter,DefinedTerm
+macci:term/0348,elder brother,DefinedTerm
+macci:term/0349,elder sister,DefinedTerm
+macci:term/0350,younger brother,DefinedTerm
+macci:term/0351,younger sister,DefinedTerm
+macci:term/0352,younger brother (female speaker),DefinedTerm
+macci:term/0353,uncle,DefinedTerm
+macci:term/0354,aunt,DefinedTerm
+macci:term/0355,grandfather,DefinedTerm
+macci:term/0356,grandmother,DefinedTerm
+macci:term/0357,friend,DefinedTerm
+macci:term/0358,neighbour,DefinedTerm
+macci:term/0359,teacher (male / respectful),DefinedTerm
+macci:term/0360,teacher (female),DefinedTerm
+macci:term/0361,student (male),DefinedTerm
+macci:term/0362,student (female),DefinedTerm
+macci:term/0363,book,DefinedTerm
+macci:term/0364,notebook,DefinedTerm
+macci:term/0365,pencil,DefinedTerm
+macci:term/0366,ballpoint pen,DefinedTerm
+macci:term/0367,fountain pen,DefinedTerm
+macci:term/0368,ruler,DefinedTerm
+macci:term/0369,eraser,DefinedTerm
+macci:term/0370,classroom,DefinedTerm
+macci:term/0371,blackboard,DefinedTerm
+macci:term/0372,chalk,DefinedTerm
+macci:term/0373,table / desk,DefinedTerm
+macci:term/0374,chair,DefinedTerm
+macci:term/0375,bench,DefinedTerm
+macci:term/0376,bed,DefinedTerm
+macci:term/0377,mattress,DefinedTerm
+macci:term/0378,pillow,DefinedTerm
+macci:term/0379,blanket,DefinedTerm
+macci:term/0380,mosquito net,DefinedTerm
+macci:term/0381,mat,DefinedTerm
+macci:term/0382,hand fan,DefinedTerm
+macci:term/0383,electric fan,DefinedTerm
+macci:term/0384,lamp,DefinedTerm
+macci:term/0385,lighter / matches,DefinedTerm
+macci:term/0386,torch / flashlight,DefinedTerm
+macci:term/0387,water cup,DefinedTerm
+macci:term/0388,cup / bowl,DefinedTerm
+macci:term/0389,plate / dish,DefinedTerm
+macci:term/0390,bowl,DefinedTerm
+macci:term/0391,spoon,DefinedTerm
+macci:term/0392,fork,DefinedTerm
+macci:term/0393,chopsticks,DefinedTerm
+macci:term/0394,knife,DefinedTerm
+macci:term/0395,scissors,DefinedTerm
+macci:term/0396,pot,DefinedTerm
+macci:term/0397,wok / pan,DefinedTerm
+macci:term/0398,kettle,DefinedTerm
+macci:term/0399,rice pot,DefinedTerm
+macci:term/0400,steamer / rice cooker,DefinedTerm
+macci:term/0401,stove,DefinedTerm
+macci:term/0402,wood stove,DefinedTerm
+macci:term/0403,gas stove,DefinedTerm
+macci:term/0404,refrigerator,DefinedTerm
+macci:term/0405,washing machine,DefinedTerm
+macci:term/0406,television,DefinedTerm
+macci:term/0407,radio,DefinedTerm
+macci:term/0408,phone,DefinedTerm
+macci:term/0409,mobile phone,DefinedTerm
+macci:term/0410,computer,DefinedTerm
+macci:term/0411,laptop,DefinedTerm
+macci:term/0412,internet,DefinedTerm
+macci:term/0413,electricity,DefinedTerm
+macci:term/0414,water,DefinedTerm
+macci:term/0415,drinking water,DefinedTerm
+macci:term/0416,purified water,DefinedTerm
+macci:term/0417,soap,DefinedTerm
+macci:term/0418,toothbrush,DefinedTerm
+macci:term/0419,toothpaste,DefinedTerm
+macci:term/0420,face towel,DefinedTerm
+macci:term/0421,shampoo,DefinedTerm
+macci:term/0422,thanaka,DefinedTerm
+macci:term/0423,thanaka log,DefinedTerm
+macci:term/0424,thanaka grinding stone,DefinedTerm
+macci:term/0425,mirror,DefinedTerm
+macci:term/0426,shopping,DefinedTerm
+macci:term/0427,vendor,DefinedTerm
+macci:term/0428,money,DefinedTerm
+macci:term/0429,kyat,DefinedTerm
+macci:term/0430,cash,DefinedTerm
+macci:term/0431,price,DefinedTerm
+macci:term/0432,small change,DefinedTerm
+macci:term/0433,ticket,DefinedTerm
+macci:term/0434,bus stop,DefinedTerm
+macci:term/0435,bus,DefinedTerm
+macci:term/0436,car,DefinedTerm
+macci:term/0437,motorcycle,DefinedTerm
+macci:term/0438,bicycle,DefinedTerm
+macci:term/0439,trishaw,DefinedTerm
+macci:term/0440,three-wheeler,DefinedTerm
+macci:term/0441,train,DefinedTerm
+macci:term/0442,boat,DefinedTerm
+macci:term/0443,ship / large boat,DefinedTerm
+macci:term/0444,airplane,DefinedTerm
+macci:term/0445,walking,DefinedTerm
+macci:term/0446,running,DefinedTerm
+macci:term/0447,sleeping,DefinedTerm
+macci:term/0448,working,DefinedTerm
+macci:term/0449,reading,DefinedTerm
+macci:term/0450,writing,DefinedTerm
+macci:term/0451,cooking,DefinedTerm
+macci:term/0452,washing clothes,DefinedTerm
+macci:term/0453,bathing,DefinedTerm
+macci:term/0454,tea shop,DefinedTerm
+macci:term/0455,restaurant / rice shop,DefinedTerm
+macci:term/0456,pharmacy,DefinedTerm
+macci:term/0457,bookshop,DefinedTerm
+macci:term/0458,clothing shop,DefinedTerm
+macci:term/0459,gold shop,DefinedTerm
+macci:term/0460,barber / hair salon,DefinedTerm
+macci:term/0461,clinic,DefinedTerm
+macci:term/0462,bank,DefinedTerm
+macci:term/0463,post office,DefinedTerm
+macci:term/0464,music,DefinedTerm
+macci:term/0465,song,DefinedTerm
+macci:term/0466,melody,DefinedTerm
+macci:term/0467,tune,DefinedTerm
+macci:term/0468,rhythm,DefinedTerm
+macci:term/0469,songwriter / composer,DefinedTerm
+macci:term/0470,singer,DefinedTerm
+macci:term/0471,band / orchestra,DefinedTerm
+macci:term/0472,hsaing waing orchestra,DefinedTerm
+macci:term/0473,hsaing musician,DefinedTerm
+macci:term/0474,pat ma gyi drum circle,DefinedTerm
+macci:term/0475,si to short drum,DefinedTerm
+macci:term/0476,si shay long drum,DefinedTerm
+macci:term/0477,drum,DefinedTerm
+macci:term/0478,hne reed instrument,DefinedTerm
+macci:term/0479,flute,DefinedTerm
+macci:term/0480,bamboo flute,DefinedTerm
+macci:term/0481,saung harp,DefinedTerm
+macci:term/0482,gong circle,DefinedTerm
+macci:term/0483,kye naung gong chime,DefinedTerm
+macci:term/0484,cymbals,DefinedTerm
+macci:term/0485,bamboo clappers,DefinedTerm
+macci:term/0486,guitar,DefinedTerm
+macci:term/0487,piano,DefinedTerm
+macci:term/0488,violin / fiddle,DefinedTerm
+macci:term/0489,mandolin,DefinedTerm
+macci:term/0490,drum kit,DefinedTerm
+macci:term/0491,keyboard (instrument),DefinedTerm
+macci:term/0492,microphone,DefinedTerm
+macci:term/0493,speaker,DefinedTerm
+macci:term/0494,earphones,DefinedTerm
+macci:term/0495,recording,DefinedTerm
+macci:term/0496,concert / performance,DefinedTerm
+macci:term/0497,stage,DefinedTerm
+macci:term/0498,audience,DefinedTerm
+macci:term/0499,clapping / applause,DefinedTerm
+macci:term/0500,singing,DefinedTerm
+macci:term/0501,chorus singing,DefinedTerm
+macci:term/0502,singing competition,DefinedTerm
+macci:term/0503,Myanmar traditional song style,DefinedTerm
+macci:term/0504,modern / pop song,DefinedTerm
+macci:term/0505,karaoke,DefinedTerm
+macci:term/0506,musical instrument,DefinedTerm
+macci:term/0507,string instrument,DefinedTerm
+macci:term/0508,wind instrument,DefinedTerm
+macci:term/0509,percussion instrument,DefinedTerm
+macci:term/0510,lyrics,DefinedTerm
+macci:term/0511,chorus / refrain,DefinedTerm
+macci:term/0512,background music,DefinedTerm
+macci:term/0513,film song,DefinedTerm
+macci:term/0514,children's song,DefinedTerm
+macci:term/0515,love song,DefinedTerm
+macci:term/0516,national anthem,DefinedTerm
+macci:term/0517,musician,DefinedTerm
+macci:term/0518,art,DefinedTerm
+macci:term/0519,artist,DefinedTerm
+macci:term/0520,dance,DefinedTerm
+macci:term/0521,dancing,DefinedTerm
+macci:term/0522,dancer,DefinedTerm
+macci:term/0523,dance teacher,DefinedTerm
+macci:term/0524,dance troupe,DefinedTerm
+macci:term/0525,traditional dance,DefinedTerm
+macci:term/0526,Myanmar dance,DefinedTerm
+macci:term/0527,zat theatre dance,DefinedTerm
+macci:term/0528,puppet dance,DefinedTerm
+macci:term/0529,elephant dance,DefinedTerm
+macci:term/0530,peacock dance,DefinedTerm
+macci:term/0531,bird dance,DefinedTerm
+macci:term/0532,flower dance,DefinedTerm
+macci:term/0533,farmer dance,DefinedTerm
+macci:term/0534,fisherman dance,DefinedTerm
+macci:term/0535,bamboo dance,DefinedTerm
+macci:term/0536,ozi drum dance,DefinedTerm
+macci:term/0537,dobat drum dance,DefinedTerm
+macci:term/0538,Thingyan dance,DefinedTerm
+macci:term/0539,yein group dance,DefinedTerm
+macci:term/0540,solo dance,DefinedTerm
+macci:term/0541,group dance,DefinedTerm
+macci:term/0542,couple dance,DefinedTerm
+macci:term/0543,hand gesture,DefinedTerm
+macci:term/0544,footwork,DefinedTerm
+macci:term/0545,posture,DefinedTerm
+macci:term/0546,facial expression,DefinedTerm
+macci:term/0547,dance costume,DefinedTerm
+macci:term/0548,headdress,DefinedTerm
+macci:term/0549,prince costume,DefinedTerm
+macci:term/0550,princess costume,DefinedTerm
+macci:term/0551,male theatre lead,DefinedTerm
+macci:term/0552,female theatre lead,DefinedTerm
+macci:term/0553,comedian (zat),DefinedTerm
+macci:term/0554,theatre stage,DefinedTerm
+macci:term/0555,curtain,DefinedTerm
+macci:term/0556,backdrop,DefinedTerm
+macci:term/0557,dance practice,DefinedTerm
+macci:term/0558,keeping rhythm,DefinedTerm
+macci:term/0559,step,DefinedTerm
+macci:term/0560,turning / spinning,DefinedTerm
+macci:term/0561,jumping,DefinedTerm
+macci:term/0562,bending,DefinedTerm
+macci:term/0563,raising hands,DefinedTerm
+macci:term/0564,swaying the waist,DefinedTerm
+macci:term/0565,head movement,DefinedTerm
+macci:term/0566,modern dance,DefinedTerm
+macci:term/0567,hip-hop dance,DefinedTerm
+macci:term/0568,traditional performance,DefinedTerm
+macci:term/0569,anyeint,DefinedTerm
+macci:term/0570,zat theatre,DefinedTerm
+macci:term/0571,puppet / marionette,DefinedTerm
+macci:term/0572,puppeteer,DefinedTerm
+macci:term/0573,string puppet,DefinedTerm
+macci:term/0574,hand puppet,DefinedTerm
+macci:term/0575,shadow puppet,DefinedTerm
+macci:term/0576,culture,DefinedTerm
+macci:term/0577,tradition,DefinedTerm
+macci:term/0578,custom,DefinedTerm
+macci:term/0579,heritage / long tradition,DefinedTerm
+macci:term/0580,heritage,DefinedTerm
+macci:term/0581,cultural heritage,DefinedTerm
+macci:term/0582,language,DefinedTerm
+macci:term/0583,Burmese language,DefinedTerm
+macci:term/0584,Burmese script / literature,DefinedTerm
+macci:term/0585,letter / character,DefinedTerm
+macci:term/0586,proverb,DefinedTerm
+macci:term/0587,riddle,DefinedTerm
+macci:term/0588,story / tale,DefinedTerm
+macci:term/0589,legend,DefinedTerm
+macci:term/0590,folktale,DefinedTerm
+macci:term/0591,poem,DefinedTerm
+macci:term/0592,novel / story,DefinedTerm
+macci:term/0593,article / essay,DefinedTerm
+macci:term/0594,newspaper,DefinedTerm
+macci:term/0595,magazine,DefinedTerm
+macci:term/0596,film / movie,DefinedTerm
+macci:term/0597,video,DefinedTerm
+macci:term/0598,photograph,DefinedTerm
+macci:term/0599,painting,DefinedTerm
+macci:term/0600,painter,DefinedTerm
+macci:term/0601,handicraft,DefinedTerm
+macci:term/0602,craft skill,DefinedTerm
+macci:term/0603,weaving craft,DefinedTerm
+macci:term/0604,embroidery craft,DefinedTerm
+macci:term/0605,goldsmithing,DefinedTerm
+macci:term/0606,silversmithing,DefinedTerm
+macci:term/0607,blacksmithing,DefinedTerm
+macci:term/0608,pottery,DefinedTerm
+macci:term/0609,earthen pot,DefinedTerm
+macci:term/0610,lacquerware,DefinedTerm
+macci:term/0611,lacquer covered bowl,DefinedTerm
+macci:term/0612,betel box,DefinedTerm
+macci:term/0613,betel quid,DefinedTerm
+macci:term/0614,betel leaf,DefinedTerm
+macci:term/0615,areca nut,DefinedTerm
+macci:term/0616,hospitality,DefinedTerm
+macci:term/0617,guest,DefinedTerm
+macci:term/0618,host,DefinedTerm
+macci:term/0619,gift,DefinedTerm
+macci:term/0620,gift giving,DefinedTerm
+macci:term/0621,greeting,DefinedTerm
+macci:term/0622,mingalaba (hello),DefinedTerm
+macci:term/0623,thank you,DefinedTerm
+macci:term/0624,sorry / excuse me,DefinedTerm
+macci:term/0625,yes (polite),DefinedTerm
+macci:term/0626,how are you,DefinedTerm
+macci:term/0627,introduction,DefinedTerm
+macci:term/0628,handshake,DefinedTerm
+macci:term/0629,elders,DefinedTerm
+macci:term/0630,community,DefinedTerm
+macci:term/0631,village,DefinedTerm
+macci:term/0632,town / city,DefinedTerm
+macci:term/0633,capital city,DefinedTerm
+macci:term/0634,district,DefinedTerm
+macci:term/0635,region,DefinedTerm
+macci:term/0636,state,DefinedTerm
+macci:term/0637,country,DefinedTerm
+macci:term/0638,Myanmar,DefinedTerm
+macci:term/0639,history,DefinedTerm
+macci:term/0640,museum,DefinedTerm
+macci:term/0641,library,DefinedTerm
+macci:term/0642,university,DefinedTerm
+macci:term/0643,school,DefinedTerm
+macci:term/0644,education,DefinedTerm
+macci:term/0645,health,DefinedTerm
+macci:term/0646,agriculture,DefinedTerm
+macci:term/0647,livestock raising,DefinedTerm
+macci:term/0648,fishing,DefinedTerm
+macci:term/0649,trade / commerce,DefinedTerm
+macci:term/0650,tourism,DefinedTerm
+macci:term/0651,environment,DefinedTerm
+macci:term/0652,weather / climate,DefinedTerm
+macci:term/0653,rainy season,DefinedTerm
+macci:term/0654,cool season,DefinedTerm
+macci:term/0655,hot season,DefinedTerm
+macci:term/0656,tree,DefinedTerm
+macci:term/0657,flower,DefinedTerm
+macci:term/0658,padauk tree,DefinedTerm
+macci:term/0659,teak tree,DefinedTerm
+macci:term/0660,toddy palm tree,DefinedTerm
+macci:term/0661,coconut palm,DefinedTerm
+macci:term/0662,banana plant,DefinedTerm
+macci:term/0663,mango tree,DefinedTerm
+macci:term/0664,banyan tree,DefinedTerm
+macci:term/0665,rain tree,DefinedTerm
+macci:term/0666,orchid,DefinedTerm
+macci:term/0667,rose,DefinedTerm
+macci:term/0668,jasmine,DefinedTerm
+macci:term/0669,khayay flower,DefinedTerm
+macci:term/0670,gangaw flower,DefinedTerm

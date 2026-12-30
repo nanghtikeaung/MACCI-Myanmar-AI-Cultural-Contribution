@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MACCI Cultural Record",
+  "creator": "Nang Htike Aung",
+  "type": "object",
+  "required": [
+    "record_id",
+    "dataset_id",
+    "title",
+    "category",
+    "verification_status",
+    "rights",
+    "cultural_review"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "pattern": "^MACCI-[A-Z-]+-[0-9]{6}$"
+    },
+    "dataset_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "object",
+      "required": [
+        "my",
+        "en"
+      ],
+      "properties": {
+        "my": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      }
+    },
+    "alternative_names": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "category": {
+      "type": "string"
+    },
+    "subcategory": {
+      "type": "string"
+    },
+    "description": {
+      "type": "object",
+      "properties": {
+        "my": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      }
+    },
+    "definition": {
+      "type": "object"
+    },
+    "historical_context": {
+      "type": "string"
+    },
+    "cultural_significance": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string"
+    },
+    "community_context": {
+      "type": "string",
+      "description": "Only if source-stated; never inferred from appearance"
+    },
+    "materials": {
+      "type": "array"
+    },
+    "techniques": {
+      "type": "array"
+    },
+    "patterns": {
+      "type": "array"
+    },
+    "colors": {
+      "type": "array"
+    },
+    "traditional_usage": {
+      "type": "string"
+    },
+    "modern_usage": {
+      "type": "string"
+    },
+    "related_concepts": {
+      "type": "array"
+    },
+    "media": {
+      "type": "array"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "source_url": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "license": {
+          "type": "string"
+        },
+        "license_url": {
+          "type": "string"
+        }
+      }
+    },
+    "rights": {
+      "type": "object",
+      "properties": {
+        "view": {
+          "enum": [
+            "allowed",
+            "denied",
+            "unknown"
+          ]
+        },
+        "download": {
+          "enum": [
+            "allowed",
+            "denied",
+            "unknown"
+          ]
+        },
+        "store": {
+          "enum": [
+            "allowed",
+            "denied",
+            "unknown"
+          ]
+        },
+        "redistribute": {
+          "enum": [
+            "allowed",
+            "denied",
+            "unknown"
+          ]
+        },
+        "derivatives": {
+          "enum": [
+            "allowed",
+            "denied",
+            "unknown"
+          ]
+        },
+        "ai_training": {
+          "enum": [
+            "allowed",
+            "denied",
+            "unknown"
+          ]
+        },
+        "commercial_ai_training": {
+          "enum": [
+            "allowed",
+            "denied",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "unesco_mapping": {
+      "type": "object",
+      "properties": {
+        "framework": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "INSCRIBED",
+            "TENTATIVE",
+            "NOMINATED",
+            "PROPOSED",
+            "DOCUMENTED",
+            "NOT_APPLICABLE",
+            "UNVERIFIED"
+          ]
+        },
+        "official_reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "cultural_review": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "VERIFIED",
+            "COMMUNITY_REVIEWED",
+            "EXPERT_REVIEWED",
+            "PENDING_REVIEW",
+            "UNVERIFIED",
+            "DISPUTED"
+          ]
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "verification_status": {
+      "enum": [
+        "APPROVED",
+        "REVIEW_REQUIRED",
+        "RESTRICTED",
+        "EXCLUDED"
+      ]
+    },
+    "tags": {
+      "type": "array"
+    },
+    "version": {
+      "type": "string"
+    },
+    "last_updated": {
+      "type": "string"
+    }
+  }
+}
