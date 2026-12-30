@@ -38,6 +38,7 @@ sensitive personal characteristics are never inferred from appearance.
 | `dataset_creator_curator` / `project` | `Nang Htike Aung` / Myanmar AI Cultural Contribution Initiative (MACCI) |
 | `verified_by` / `verified_date` | Reviewer and date where a record has completed verification |
 | `excluded_from_public_release` | Whether the record is withheld from the public release |
+| `is_acheik` / `subset_tags` / `acheik_evidence` | Acheik (အချိတ်/luntaya) subset filter: boolean, tag list containing `acheik` when true, and the source fields stating the term. Evidence-only (source title/original title/source description/caption, standalone term); `ngacheik` rice excluded. 2 of 10,455 in MACCI main and 2 of 508 in the clothing subset (`MACCI-000001`, `MACCI-010042`); also available as separate dataset `nanghtikeaung/myanmar-acheik` |
 
 ## `registry_items.csv` — source and rights registry (20,846 items)
 

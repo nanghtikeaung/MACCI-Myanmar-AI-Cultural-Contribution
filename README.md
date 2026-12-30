@@ -17,6 +17,33 @@ MACCI is an independent initiative by Nang Htike Aung to build a legally reusabl
 
 Coverage spans traditional and historical clothing, cultural practice (weddings, Thingyan, dance, instruments, crafts, food), architecture and environments (Bagan, Mandalay, Yangon, Inle Lake, villages, teak houses, monasteries), and daily life.
 
+## Filtering acheik (အချိတ် / luntaya)
+
+Acheik is filterable inside MACCI main and the clothing subset, and is also
+available as a separate dataset:
+[nanghtikeaung/myanmar-acheik](https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik).
+Every record carries `is_acheik` (boolean), `subset_tags` (contains `acheik`
+when true) and `acheik_evidence`. Tagging is evidence-only: the source
+title / original title / source description / caption must explicitly state
+*acheik* or *luntaya* (အချိတ် / လွန်းတရာ) as a standalone term; appearance
+alone never tags a record, and *ngacheik / nga cheik* (glutinous rice) is
+explicitly excluded. Counts: **2 of 10,455** in MACCI main and **2 of 508**
+in Myanmar Traditional Clothing — the same records, `MACCI-000001` and
+`MACCI-010042`.
+
+```python
+from datasets import load_dataset
+ds = load_dataset("nanghtikeaung/myanmar-ai-cultural-dataset", split="train")
+acheik = ds.filter(lambda x: x["is_acheik"])          # 2 records
+
+import pandas as pd
+df = pd.read_json(
+    "hf://datasets/nanghtikeaung/myanmar-traditional-clothing/metadata/images.jsonl",
+    lines=True,
+)
+acheik_clothing = df[df["is_acheik"]]                 # MACCI-000001, MACCI-010042
+```
+
 ## Creator
 
 - **Nang Htike Aung** — Independent AI Researcher & Dataset Creator; AI Business Strategic Educator; founder of Yellow Institute
