@@ -32,11 +32,11 @@ Machine-readable versions: [`registry.csv`](registry.csv) ·
 
 | Subset | Hugging Face dataset | Count | Status | License policy | Source |
 |---|---|---:|---|---|---|
-| MACCI Master (main dataset) | [nanghtikeaung/myanmar-ai-cultural-dataset](https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset) | 10,455 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Wikimedia Commons, Smithsonian Open Access (Cooper Hewitt) and other allowlist sources; per-record source_url in metadata |
-| Clothing | [nanghtikeaung/myanmar-traditional-clothing](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing) | 508 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Derived from MACCI main (clothing-category + source-title-evidenced traditional clothing records) |
-| Thanaka | [nanghtikeaung/myanmar-thanaka](https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka) | 25 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | MACCI main + allowlist sources; per-record source_url in metadata |
+| MACCI Master (main dataset) | [nanghtikeaung/myanmar-ai-cultural-dataset](https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset) | 10,617 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Wikimedia Commons, Smithsonian Open Access (Cooper Hewitt) and other allowlist sources; per-record source_url in metadata |
+| Clothing | [nanghtikeaung/myanmar-traditional-clothing](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing) | 515 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Derived from MACCI main (clothing-category + source-title-evidenced traditional clothing records) |
+| Thanaka | [nanghtikeaung/myanmar-thanaka](https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka) | 32 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | MACCI main + allowlist sources; per-record source_url in metadata |
 | Acheik | [nanghtikeaung/myanmar-acheik](https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik) | 10 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | MACCI main + allowlist sources; 2 source-evidenced + 8 related_unconfirmed context records |
-| Thingyan | [nanghtikeaung/myanmar-thingyan-water-festival](https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival) | 67 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | 47 records from MACCI main + 20 further Wikimedia Commons records |
+| Thingyan | [nanghtikeaung/myanmar-thingyan-water-festival](https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival) | 68 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | 47 records from MACCI main + 20 further Wikimedia Commons records |
 | Lacquerware | [nanghtikeaung/myanmar-lacquerware](https://huggingface.co/datasets/nanghtikeaung/myanmar-lacquerware) | 17 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | MACCI main + allowlist sources; per-record source_url in metadata |
 | Performing Arts | [nanghtikeaung/myanmar-performing-arts](https://huggingface.co/datasets/nanghtikeaung/myanmar-performing-arts) | 163 | **Published** | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | MACCI main + allowlist sources; per-record source_url in metadata |
 | Food | `nanghtikeaung/myanmar-food` (repo created, empty) | 0 | Pending — repo created, dataset not yet published | `license: other`, per-record PD/CC0/CC BY/CC BY-SA | Repo created empty 2026-12-30 (only .gitattributes, 0 images); planned — allowlist sources only, per-record source_url required |
@@ -54,7 +54,7 @@ Each planned/published name was checked against the Hugging Face public API
 2026-12-30:
 
 - **Published (images)** = HTTP 200, `private: false`; count = image files
-  (`.jpg/.jpeg/.png/.webp`) in `siblings`: macci master (main dataset) 10,455, clothing 508, thanaka 25, acheik 10, thingyan 67, lacquerware 17, performing arts 163.
+  (`.jpg/.jpeg/.png/.webp`) in `siblings`: macci master (main dataset) 10,617, clothing 515, thanaka 32, acheik 10, thingyan 68, lacquerware 17, performing arts 163.
 - **Published (text)** = HTTP 200, public, with row count verified from the
   data CSV: Traditional Knowledge 670 glossary terms (`cc-by-4.0`, original
   text) · Oral Traditions 534 sentences (`cc0-1.0`, original text,
