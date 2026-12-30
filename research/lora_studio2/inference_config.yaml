@@ -1,0 +1,44 @@
+# MACCI LoRA Studio 2.0 — inference / evaluation configuration (Modules 5+8)
+# Founder: Nang Htike Aung. Evaluation only — no weights are published from this framework.
+# Clothing LoRA licence decision pending (majority CC BY-SA training data): keep outputs private
+# until Nang Htike Aung decides. Base-vs-LoRA grids must use identical seed/settings per pair.
+
+model:
+  family: flux                # flux | sdxl — must match the LoRA's training family
+  base_model: unsloth/FLUX.1-schnell   # Apache-2.0; ungated mirror (original is gated)
+  # Fallback: family: sdxl, base_model: stabilityai/stable-diffusion-xl-base-1.0
+  lora_path: ../lora/output_flux/final   # existing MACCI FLUX checkpoint (private, unpublished)
+  lora_weight_name: pytorch_lora_weights.safetensors
+  adapter_name: macci
+  lora_scale: 1.0             # sweep 0.6 / 0.8 / 1.0 when judging over/under-cooking
+  quantization: nf4           # none | nf4 (nf4 + cpu offload fits T4 16GB; run eval in a subprocess)
+  cpu_offload: true
+  mixed_precision: auto       # auto = bf16 if supported, else fp16 on CUDA, else fp32
+
+generation:
+  # FLUX.1-schnell is step-distilled: 4 steps, guidance 0. (FLUX.1-dev would be ~28-50 steps,
+  # guidance 3.5, but dev is non-commercial and not a MACCI release base.)
+  # SDXL fallback: num_inference_steps 30, guidance_scale 7.0.
+  num_inference_steps: 4
+  guidance_scale: 0.0
+  width: 512                  # match training resolution first; then test 768/1024 generalisation
+  height: 512
+  seed: 42
+  num_images_per_prompt: 1
+
+evaluation:
+  # Fixed prompt set: same prompts/seeds for base and every checkpoint, so grids are comparable.
+  # Score garment correctness (longyi wrap, acheik wave pattern, thanaka placement, gaung baung),
+  # period separation (historical vs modern dress must not blend), and absence of stereotyping.
+  save_grid: true
+  output_dir: ./runs/eval
+  prompts:
+    - "a Myanmar woman wearing macci_myanmar_clothing, acheik htamein, thanaka on cheeks, studio portrait"
+    - "a Myanmar man wearing macci_myanmar_clothing, longyi and gaung baung, standing in a market"
+    - "folded macci_myanmar_clothing textiles, acheik wave pattern, product photo"
+    - "macci_myanmar_clothing, traditional Myanmar dress at a pagoda festival, golden hour"
+  architecture_prompts:       # use with an architecture LoRA (trigger macci_myanmar_architecture)
+    - "macci_myanmar_architecture, ancient Bagan pagodas at sunrise, mist"
+    - "macci_myanmar_architecture, traditional teak monastery interior, carved wood"
+    - "macci_myanmar_architecture, Mandalay palace moat and walls, golden hour"
+  negative_prompt: ""         # FLUX schnell ignores negative prompts (guidance 0); SDXL only

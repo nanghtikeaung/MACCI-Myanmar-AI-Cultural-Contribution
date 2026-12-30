@@ -72,3 +72,12 @@ If you use the MACCI dataset, please cite it as below and credit per-record imag
 MACCI continues beyond images: consented Burmese voice data, licensed video and motion references for dance and ceremony, a Burmese–English cultural terminology glossary, and a Myanmar cultural generation evaluation benchmark. See `docs/09_master_contribution_plan.md`.
 
 Contributions are welcome under documented consent and attribution — see `docs/08_contributor_recognition_request.md`.
+
+## Publications, audit and research
+
+- **Dataset paper (SSRN):** https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7885340
+- **Forensic audit (2026-12-30):** [`audit/`](audit/) — audit, fix, validation, license and clothing reports for the 10,455-image release and 508-image clothing subset
+- **Myanmar LoRA research:** [`research/lora/`](research/lora/) — existing-model registry, license audit, benchmark prompts and comparison reports
+- **LoRA Studio 2.0:** [`research/lora_studio2/`](research/lora_studio2/) — forensic audit, dataset/caption engineering, training configs and evaluation suite (no weights published pending evaluation and licence decision)
+- **Kaggle mirror:** https://www.kaggle.com/datasets/nanghtikeaung/macci-myanmar-cultural-dataset
+- **Landing page:** https://nanghtikeaung.github.io/

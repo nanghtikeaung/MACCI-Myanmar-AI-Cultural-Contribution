@@ -1,0 +1,47 @@
+metric,value
+founder,Nang Htike Aung
+orcid,0009-0006-4711-4533
+old_lora_images,237
+clothing_dataset_images,508
+overlap_record_ids,235
+old_only_record_ids,"[""MACCI-000007"", ""MACCI-000011""]"
+clothing_only_records,273
+old_manifest_categories,"{""historical_clothing"": 9, ""traditional_clothing"": 9, ""culture"": 4, ""clothing"": 215}"
+clothing_categories,"{""traditional_clothing"": 9, ""historical_clothing"": 9, ""culture"": 7, ""clothing"": 480, ""characters"": 3}"
+clothing_folders,"{""textiles/acheik"": 2, ""images/kachin"": 5, ""images/unspecified"": 287, ""historical/colonial"": 25, ""images/shan"": 26, ""images/karen"": 17, ""historical/konbaung"": 5, ""textiles/weaving"": 29, ""textiles/embroidery"": 6, ""images/akha"": 10, ""images/chin"": 3, ""images/rakhine"": 4, ""images/lahu"": 2, ""textiles/silk"": 50, ""images/mon"": 3, ""images/kayah"": 10, ""images/pao"": 24}"
+ethnic_group_source_stated,"{""Unspecified"": 396, ""Kachin"": 5, ""Shan"": 28, ""Karen"": 19, ""Akha"": 10, ""Chin"": 3, ""Arakanese (source term)"": 2, ""Padaung (source term)"": 1, ""Lahu"": 2, ""Kekawngdu (source term)"": 1, ""Mon"": 3, ""Kayan"": 9, ""Gaungto (source term)"": 2, ""Rakhine"": 2, ""Kayah"": 1, ""Pa-O"": 24}"
+garment_type_source_stated,"{""Acheik htamein"": 1, ""Longyi"": 31, ""Sarong"": 2, ""Robe"": 5, ""Footwear"": 1, ""Unspecified"": 418, ""Gaung baung (headwrap)"": 1, ""Traditional dress (generic, source term)"": 34, ""Htamein"": 4, ""Skirt"": 4, ""Paso"": 1, ""Ensemble"": 5, ""Trousers"": 1}"
+textile_type_source_stated,"{""Acheik"": 3, ""Unspecified"": 413, ""Weaving"": 30, ""Embroidery"": 6, ""Silk"": 56}"
+period_source_stated,"{""Unspecified"": 478, ""Colonial"": 21, ""Colonial (by source date)"": 2, ""Pre-colonial (source date 1799)"": 1, ""Post-1948 (source date 1976)"": 2, ""Post-1948 (source date 1961)"": 1, ""Konbaung"": 3}"
+review_status,"{""Verified"": 16, ""Pending Cultural Review"": 41, ""Unspecified"": 281, ""Probable"": 170}"
+human_verified_true,18
+licenses_508,"{""CC BY-SA 3.0"": 44, ""CC BY 2.0"": 112, ""Public domain"": 85, ""CC BY-SA 4.0"": 155, ""CC0"": 33, ""CC BY-SA 2.0"": 60, ""CC BY 4.0"": 17, ""CC BY 3.0"": 1, ""CC BY-SA 3.0 de"": 1}"
+license_url_missing,48
+creator_unknown,11
+duplicate_source_url_groups,24
+duplicate_source_url_extra_copies,24
+duplicate_sha256_groups_508,0
+duplicate_sha256_old237,0
+file_sha_mismatch_vs_metadata_508,0
+generic_template_caption_en,263
+caption_my_machine_draft_marker,223
+caption_my_unique_values,39
+caption_en_unique_values,476
+old_captions_with_trigger_first,237
+old_captions_unique,237
+thanaka_flagged_no_garment_named,23
+audit_flags_nonempty,302
+min_side_lt_512,21
+min_side_lt_768,85
+max_side_lt_1024,51
+eligible_pool_A,422
+excluded_total,86
+excluded_by_reason,"{""pending_cultural_review"": 41, ""thanaka_reference_no_garment_named"": 21, ""duplicate_source_url_copy"": 24}"
+subsets,"{""A_general"": {""eligible"": 422, ""threshold"": 50, ""trainable_standalone"": true, ""splits"": {""train"": 337, ""val"": 43, ""test"": 42}}, ""B_textile_weaving"": {""eligible"": 88, ""threshold"": 50, ""trainable_standalone"": true, ""splits"": {""train"": 71, ""test"": 3, ""val"": 14}}, ""C_ethnic_pooled"": {""eligible"": 75, ""threshold"": 50, ""trainable_standalone"": true, ""splits"": {""train"": 60, ""val"": 8, ""test"": 7}}, ""D_historical_candidates"": {""eligible"": 19, ""threshold"": 50, ""trainable_standalone"": false, ""splits"": {""train"": 15, ""test"": 3, ""val"": 1}}}"
+ethnic_eligible_counts,"{""Kachin"": 3, ""Shan"": 14, ""Karen"": 19, ""Akha"": 5, ""Chin"": 3, ""Arakanese (source term)"": 1, ""Lahu"": 2, ""Rakhine"": 1, ""Mon"": 2, ""Kayah"": 1, ""Pa-O"": 24}"
+ethnic_standalone_threshold,40
+ethnic_groups_meeting_standalone_threshold,[]
+split_counts_A,"{""train"": 337, ""val"": 43, ""test"": 42}"
+caption_quality_A,"{""descriptive"": 203, ""generic_template_needs_recaption"": 219}"
+licenses_A,"{""CC BY-SA 3.0"": 27, ""CC BY 2.0"": 99, ""Public domain"": 67, ""CC BY-SA 4.0"": 135, ""CC0"": 26, ""CC BY-SA 2.0"": 50, ""CC BY 4.0"": 16, ""CC BY 3.0"": 1, ""CC BY-SA 3.0 de"": 1}"
+sharealike_in_A,213

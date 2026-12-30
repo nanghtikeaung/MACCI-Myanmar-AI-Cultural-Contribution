@@ -1,0 +1,84 @@
+# MACCI LoRA Studio 2.0 — training configuration (Module 5)
+# Founder: Nang Htike Aung. Framework only: editing this file does not start training.
+# DO NOT publish clothing weights: training set is majority CC BY-SA, licence decision pending.
+# Any key can be overridden on the CLI, e.g.:
+#   python train_lora.py --config training_config.yaml --rank 32 --learning-rate 1e-4
+#   python train_lora.py --config training_config.yaml --dry-run   # validate only, no model load
+
+run:
+  name: macci_clothing_flux_schnell_r16_lr5e5   # used in output dir + log filenames
+  seed: 42
+  output_dir: ./runs/macci_clothing_flux_schnell_r16_lr5e5
+
+model:
+  # Primary (Module 2): FLUX.1-schnell, Apache-2.0. Ungated mirror used by MACCI on Kaggle
+  # (original black-forest-labs/FLUX.1-schnell is gated and returned 401 there).
+  family: flux                # flux | sdxl
+  base_model: unsloth/FLUX.1-schnell
+  revision: null              # pin a commit hash here for reproducible runs
+  # Fallback (Module 2): family: sdxl, base_model: stabilityai/stable-diffusion-xl-base-1.0
+  # NEVER use FLUX.1-dev for a distributable LoRA: non-commercial weights licence.
+  quantization: nf4           # none | nf4  (nf4 = 4-bit transformer/UNet, required on T4 16GB for FLUX)
+  train_text_encoder: false   # frozen encoders: big VRAM saving, trigger token still learns via denoiser
+
+data:
+  train_dir: ../lora/clothing        # image .jpg/.png + same-stem caption .txt pairs
+  manifest_csv: ../lora/clothing_manifest.csv   # provenance/licence record, not read by trainer
+  trigger_token: macci_myanmar_clothing         # prepended if a caption lacks it
+  resolution: 512             # 512 on T4; 768/1024 needs 24GB+ for FLUX (see BASE_MODEL_RESEARCH.md)
+  center_crop: true
+  random_flip: false          # keep false: garment wrap direction / text / asymmetry matter
+  caption_dropout: 0.0        # 0.05-0.1 can help trigger binding on larger sets; 0 for 237 images
+  shuffle_captions: false     # keep trigger first; do not shuffle it away
+  num_workers: 2
+
+lora:
+  rank: 16                    # sweep 8/16/32 (see EXPERIMENT_MATRIX.md)
+  alpha: 16                   # alpha == rank is the MACCI baseline; alpha=rank/2 softens updates
+  dropout: 0.0
+  target_modules:             # attention projections; add ff/mlp modules only with VRAM headroom
+    - to_q
+    - to_k
+    - to_v
+    - to_out.0
+    # FLUX double-stream text-side projections (uncomment for stronger text conditioning):
+    # - add_q_proj
+    # - add_k_proj
+    # - add_v_proj
+    # - to_add_out
+
+training:
+  epochs: 8                   # MACCI FLUX baseline; ignored if max_train_steps > 0
+  max_train_steps: 0          # 0 = derive from epochs x dataset / effective batch
+  train_batch_size: 1
+  gradient_accumulation_steps: 4   # effective batch 4 on T4
+  learning_rate: 5.0e-5       # sweep 2.5e-5 / 5e-5 / 1e-4 (see EXPERIMENT_MATRIX.md)
+  lr_scheduler: cosine        # cosine | constant | constant_with_warmup | linear
+  lr_warmup_steps: 20
+  optimizer: adamw8bit        # adamw | adamw8bit (bitsandbytes; falls back to adamw if unavailable)
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_weight_decay: 0.01
+  adam_epsilon: 1.0e-8
+  max_grad_norm: 1.0
+  mixed_precision: auto       # auto = bf16 if GPU supports it, else fp16 on CUDA, else fp32 (T4 -> fp16)
+  gradient_checkpointing: true
+  enable_xformers: false      # optional; SDPA is the default attention path
+  snr_gamma: null             # SDXL only; e.g. 5.0. Ignored for FLUX flow matching
+  # FLUX flow-matching timestep sampling (Diffusers compute_density_for_timestep_sampling):
+  weighting_scheme: logit_normal   # logit_normal | uniform | mode | cosmap
+  logit_mean: 0.0
+  logit_std: 1.0
+  mode_scale: 1.29
+  max_sequence_length: 512    # FLUX T5 tokens; 256 saves VRAM, captions here are short
+
+checkpointing:
+  save_every_epochs: 1        # checkpoint-epoch<N>/ with adapter + optimizer + rng state
+  save_final: true            # final/ in Diffusers load_lora_weights format
+  resume_from_checkpoint: null  # null | latest | path to checkpoint-epoch<N>
+  keep_last_checkpoints: 0    # 0 = keep all (needed for epoch selection); >0 prunes oldest
+
+logging:
+  log_every_steps: 10
+  log_with: none              # none | tensorboard
+  # Always written regardless: <output_dir>/train.log, metrics.jsonl, resolved_config.yaml

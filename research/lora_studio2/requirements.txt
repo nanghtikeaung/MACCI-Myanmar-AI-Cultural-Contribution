@@ -1,0 +1,26 @@
+# MACCI LoRA Studio 2.0 — training/inference dependencies (Module 5)
+# Install PyTorch first, matched to your CUDA (Kaggle/Colab already provide it), e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# Then: pip install -r requirements.txt
+# Versions are floors known to support FLUX + SDXL LoRA via Diffusers/PEFT; pin exact
+# versions in the run folder (pip freeze) when a run is actually launched.
+
+torch>=2.3.0
+torchvision>=0.18.0
+diffusers>=0.32.0
+transformers>=4.44.0
+accelerate>=0.33.0
+peft>=0.12.0
+safetensors>=0.4.3
+huggingface_hub>=0.24.0
+Pillow>=10.0
+numpy>=1.26
+PyYAML>=6.0
+tqdm>=4.66
+
+# Optional: 4-bit NF4 quantisation + 8-bit AdamW (required for FLUX on T4 16GB;
+# Linux/CUDA only — omit on macOS/CPU and set quantization: none, optimizer: adamw)
+bitsandbytes>=0.43.0; platform_system == "Linux"
+
+# Optional: TensorBoard logging (logging.log_with: tensorboard)
+# tensorboard>=2.16

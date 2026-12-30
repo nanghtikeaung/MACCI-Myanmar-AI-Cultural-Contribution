@@ -1,0 +1,55 @@
+name: MACCI validation
+
+# Validates documentation, citation metadata, and (when present) dataset
+# registries / benchmark files. Standard library only, no network, no secrets.
+# Safe for forks and pull requests: read-only permissions, no pull_request_target.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate MACCI docs, citation, registries, benchmark
+        run: python3 .github/scripts/validate_macci.py
+
+      - name: Check for accidental secrets in tracked text files
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          patterns = [
+              r"ghp_[A-Za-z0-9]{20,}", r"github_pat_[A-Za-z0-9_]{20,}",
+              r"hf_[A-Za-z0-9]{20,}", r"sk-[A-Za-z0-9]{20,}",
+              r"-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----",
+          ]
+          bad = []
+          for p in pathlib.Path(".").rglob("*"):
+              if p.is_file() and p.suffix.lower() in {".md", ".yml", ".yaml", ".cff", ".csv", ".json", ".py", ".txt"}:
+                  text = p.read_text(encoding="utf-8", errors="ignore")
+                  for pat in patterns:
+                      if re.search(pat, text):
+                          bad.append(f"{p}: matches {pat}")
+          if bad:
+              print("\n".join(bad)); sys.exit(1)
+          print("secret scan: clean")
+          PY

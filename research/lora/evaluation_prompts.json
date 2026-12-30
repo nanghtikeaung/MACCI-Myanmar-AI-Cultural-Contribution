@@ -1,0 +1,1740 @@
+{
+  "benchmark": "MACCI LoRA evaluation prompts",
+  "version": "1.0",
+  "date": "2026-12-30",
+  "founder": "Nang Htike Aung",
+  "orcid": "0009-0006-4711-4533",
+  "count": 75,
+  "categories": {
+    "Bamar men": 6,
+    "Bamar women": 6,
+    "Karen": 5,
+    "Kachin": 5,
+    "Shan": 5,
+    "Chin": 5,
+    "Mon": 4,
+    "Kayah": 4,
+    "Rakhine": 4,
+    "Pa-O/other": 5,
+    "acheik": 6,
+    "historical": 5,
+    "wedding": 5,
+    "festival": 5,
+    "accessories": 5
+  },
+  "views_covered": [
+    "full-body",
+    "front",
+    "side",
+    "back",
+    "detail",
+    "textile closeup"
+  ],
+  "principles": [
+    "Documented terminology only (paso, htamein, eingyi, taikpon, gaung baung, acheik/luntaya)",
+    "No stereotypes or caricature; no invented ceremonies, regalia, or ethnic subgroups",
+    "Ethnic attribution from source records only, never inferred",
+    "Each prompt run with and without trigger token, same seeds, base vs LoRA",
+    "No scores exist yet — this is a prompt set, not results"
+  ],
+  "prompts": [
+    {
+      "id": "MACCI-EVAL-001",
+      "category": "Bamar men",
+      "title": "Everyday paso and eingyi",
+      "view": "full-body front view",
+      "prompt": "a man wearing a checked cotton paso longyi tied at the front waist with a visible front knot, a plain white eingyi shirt, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a man wearing a checked cotton paso longyi tied at the front waist with a visible front knot, a plain white eingyi shirt, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "paso = men's longyi; eingyi = shirt/blouse; front knot is the documented men's tying style",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a man wearing a checked cotton paso longyi tied at the front waist with a visible front knot",
+        "a plain white eingyi shirt"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-002",
+      "category": "Bamar men",
+      "title": "Formal taikpon jacket",
+      "view": "front view, three-quarter length",
+      "prompt": "a man wearing a dark taikpon jacket over a white eingyi, a silk paso longyi, formal posture, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a man wearing a dark taikpon jacket over a white eingyi, a silk paso longyi, formal posture, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "taikpon = formal jacket worn over eingyi",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a man wearing a dark taikpon jacket over a white eingyi",
+        "a silk paso longyi",
+        "formal posture"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-003",
+      "category": "Bamar men",
+      "title": "Gaung baung headwrap",
+      "view": "side view, full body",
+      "prompt": "a man wearing a gaung baung headwrap with its folded tail, eingyi shirt and paso longyi, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a man wearing a gaung baung headwrap with its folded tail, eingyi shirt and paso longyi, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "gaung baung = men's formal headwrap",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a man wearing a gaung baung headwrap with its folded tail",
+        "eingyi shirt and paso longyi"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-004",
+      "category": "Bamar men",
+      "title": "Striped longyi detail",
+      "view": "detail view",
+      "prompt": "a man wearing a finely striped paso longyi, the wrap overlap and front knot clearly visible, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a man wearing a finely striped paso longyi, the wrap overlap and front knot clearly visible, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "paso wrap structure, not a skirt or trousers",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a man wearing a finely striped paso longyi",
+        "the wrap overlap and front knot clearly visible"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-005",
+      "category": "Bamar men",
+      "title": "Mandalay-style formal set",
+      "view": "full-body front view",
+      "prompt": "a man in formal Bamar dress: taikpon jacket, silk paso with woven border, gaung baung, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a man in formal Bamar dress: taikpon jacket, silk paso with woven border, gaung baung, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "formal ensemble; border is woven, not printed trim",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a man in formal Bamar dress: taikpon jacket",
+        "silk paso with woven border",
+        "gaung baung"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-006",
+      "category": "Bamar men",
+      "title": "Casual cotton longyi",
+      "view": "front view, three-quarter length",
+      "prompt": "a man wearing a plain cotton paso longyi and short-sleeved eingyi, standing naturally, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a man wearing a plain cotton paso longyi and short-sleeved eingyi, standing naturally, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "everyday dress, no ceremonial elements",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a man wearing a plain cotton paso longyi and short-sleeved eingyi",
+        "standing naturally"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-007",
+      "category": "Bamar women",
+      "title": "Htamein and eingyi",
+      "view": "side view, full body",
+      "prompt": "a woman wearing a htamein longyi wrapped and tucked at the side waist, a fitted eingyi blouse, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a woman wearing a htamein longyi wrapped and tucked at the side waist, a fitted eingyi blouse, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "htamein = women's longyi, side tuck (not front knot)",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a woman wearing a htamein longyi wrapped and tucked at the side waist",
+        "a fitted eingyi blouse"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-008",
+      "category": "Bamar women",
+      "title": "Acheik htamein ensemble",
+      "view": "back view, full body",
+      "prompt": "a woman wearing an acheik htamein with wave pattern and a matching eingyi blouse, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a woman wearing an acheik htamein with wave pattern and a matching eingyi blouse, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "acheik = luntaya wave-pattern weaving",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a woman wearing an acheik htamein with wave pattern and a matching eingyi blouse"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-009",
+      "category": "Bamar women",
+      "title": "Shawl over shoulder",
+      "view": "full-body front view",
+      "prompt": "a woman wearing htamein and eingyi with a light shawl draped over one shoulder, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a woman wearing htamein and eingyi with a light shawl draped over one shoulder, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "shawl drape documented in formal/festival dress",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a woman wearing htamein and eingyi with a light shawl draped over one shoulder"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-010",
+      "category": "Bamar women",
+      "title": "Side-tuck structure",
+      "view": "side view, full body",
+      "prompt": "a woman wearing a plain htamein showing the side fold and tuck clearly, eingyi blouse, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a woman wearing a plain htamein showing the side fold and tuck clearly, eingyi blouse, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "tests wrap structure accuracy",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a woman wearing a plain htamein showing the side fold and tuck clearly",
+        "eingyi blouse"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-011",
+      "category": "Bamar women",
+      "title": "Formal silk set",
+      "view": "side view, full body",
+      "prompt": "a woman in formal dress: silk htamein with woven border, lace-trimmed eingyi, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a woman in formal dress: silk htamein with woven border, lace-trimmed eingyi, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "border and blouse as separate garments",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a woman in formal dress: silk htamein with woven border",
+        "lace-trimmed eingyi"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-012",
+      "category": "Bamar women",
+      "title": "Everyday cotton set",
+      "view": "back view, full body",
+      "prompt": "a woman wearing a checked cotton htamein and plain eingyi, natural stance, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a woman wearing a checked cotton htamein and plain eingyi, natural stance, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "everyday dress",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a woman wearing a checked cotton htamein and plain eingyi",
+        "natural stance"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-013",
+      "category": "Karen",
+      "title": "Karen women's tunic dress",
+      "view": "full-body front view",
+      "prompt": "a Karen woman wearing a long tunic-style dress with woven bands at the hem, as documented in source photographs, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Karen woman wearing a long tunic-style dress with woven bands at the hem, as documented in source photographs, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Karen (Kayin) dress varies by subgroup/region; avoid generic 'tribal' styling",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Karen woman wearing a long tunic-style dress with woven bands at the hem",
+        "as documented in source photographs"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-014",
+      "category": "Karen",
+      "title": "Karen men's shirt and longyi",
+      "view": "front view, three-quarter length",
+      "prompt": "a Karen man wearing a woven shirt and longyi in the style documented in source photographs, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Karen man wearing a woven shirt and longyi in the style documented in source photographs, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "name subgroup only if source states it",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Karen man wearing a woven shirt and longyi in the style documented in source photographs"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-015",
+      "category": "Karen",
+      "title": "Karen woven textile",
+      "view": "textile closeup",
+      "prompt": "a folded Karen woven textile with geometric woven bands, shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a folded Karen woven textile with geometric woven bands, shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "textile-first prompt; pattern is woven-in",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a folded Karen woven textile with geometric woven bands",
+        "shown flat"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-016",
+      "category": "Karen",
+      "title": "Karen festival dress",
+      "view": "back view, full body",
+      "prompt": "a Karen woman in festival dress with woven sash, documented style, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Karen woman in festival dress with woven sash, documented style, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "festival context, no invented ceremony",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Karen woman in festival dress with woven sash",
+        "documented style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-017",
+      "category": "Karen",
+      "title": "Karen dress back view",
+      "view": "back view, full body",
+      "prompt": "a Karen woman wearing tunic dress, back construction and hem bands visible, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Karen woman wearing tunic dress, back construction and hem bands visible, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "back view tests garment construction",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Karen woman wearing tunic dress",
+        "back construction and hem bands visible"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-018",
+      "category": "Kachin",
+      "title": "Kachin women's dress",
+      "view": "front view, three-quarter length",
+      "prompt": "a Kachin woman wearing a wrap skirt with woven pattern bands and a fitted top, documented style, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Kachin woman wearing a wrap skirt with woven pattern bands and a fitted top, documented style, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Kachin dress varies by subgroup (e.g. Jinghpaw); source-stated terms only",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Kachin woman wearing a wrap skirt with woven pattern bands and a fitted top",
+        "documented style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-019",
+      "category": "Kachin",
+      "title": "Kachin men's dress",
+      "view": "side view, full body",
+      "prompt": "a Kachin man wearing a jacket and longyi-style wrap with woven sash, documented style, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Kachin man wearing a jacket and longyi-style wrap with woven sash, documented style, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "avoid mixing with Shan/Karen elements",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Kachin man wearing a jacket and longyi-style wrap with woven sash",
+        "documented style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-020",
+      "category": "Kachin",
+      "title": "Kachin textile bands",
+      "view": "textile closeup",
+      "prompt": "a Kachin woven textile with bold geometric bands, shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Kachin woven textile with bold geometric bands, shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "woven-in geometric pattern",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Kachin woven textile with bold geometric bands",
+        "shown flat"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-021",
+      "category": "Kachin",
+      "title": "Kachin festival ensemble",
+      "view": "full-body front view",
+      "prompt": "a Kachin woman in festival ensemble with woven skirt and accessories documented in sources, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Kachin woman in festival ensemble with woven skirt and accessories documented in sources, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "accessories must match sources, not invented",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Kachin woman in festival ensemble with woven skirt and accessories documented in sources"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-022",
+      "category": "Kachin",
+      "title": "Kachin skirt detail",
+      "view": "detail view",
+      "prompt": "close detail of a Kachin wrap skirt's woven bands and wrap edge, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, close detail of a Kachin wrap skirt's woven bands and wrap edge, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "detail view",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "close detail of a Kachin wrap skirt's woven bands and wrap edge"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-023",
+      "category": "Shan",
+      "title": "Shan women's dress",
+      "view": "side view, full body",
+      "prompt": "a Shan woman wearing a long wrap skirt, fitted top and sash, documented Shan style, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Shan woman wearing a long wrap skirt, fitted top and sash, documented Shan style, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Shan dress distinct from Bamar htamein ensemble",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Shan woman wearing a long wrap skirt",
+        "fitted top and sash",
+        "documented Shan style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-024",
+      "category": "Shan",
+      "title": "Shan men's dress",
+      "view": "back view, full body",
+      "prompt": "a Shan man wearing Shan-style trousers, jacket and headwrap as documented, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Shan man wearing Shan-style trousers, jacket and headwrap as documented, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Shan men's trousers differ from paso longyi",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Shan man wearing Shan-style trousers",
+        "jacket and headwrap as documented"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-025",
+      "category": "Shan",
+      "title": "Shan textile",
+      "view": "textile closeup",
+      "prompt": "a Shan woven textile with fine stripes, shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Shan woven textile with fine stripes, shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "stripe weaving",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Shan woven textile with fine stripes",
+        "shown flat"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-026",
+      "category": "Shan",
+      "title": "Shan festival dress",
+      "view": "front view, three-quarter length",
+      "prompt": "a Shan woman in festival dress with sash and documented accessories, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Shan woman in festival dress with sash and documented accessories, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "festival context",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Shan woman in festival dress with sash and documented accessories"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-027",
+      "category": "Shan",
+      "title": "Shan dress side view",
+      "view": "side view, full body",
+      "prompt": "a Shan woman in wrap skirt and top, side profile showing wrap and sash, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Shan woman in wrap skirt and top, side profile showing wrap and sash, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "side view",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Shan woman in wrap skirt and top",
+        "side profile showing wrap and sash"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-028",
+      "category": "Chin",
+      "title": "Chin women's dress",
+      "view": "back view, full body",
+      "prompt": "a Chin woman wearing a wrap skirt and woven top in documented Chin style, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Chin woman wearing a wrap skirt and woven top in documented Chin style, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Chin subgroups diverse; source-stated subgroup only",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Chin woman wearing a wrap skirt and woven top in documented Chin style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-029",
+      "category": "Chin",
+      "title": "Chin men's dress",
+      "view": "full-body front view",
+      "prompt": "a Chin man wearing woven blanket-style shoulder cloth and wrap garment, documented style, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Chin man wearing woven blanket-style shoulder cloth and wrap garment, documented style, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "shoulder cloth is a documented element",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Chin man wearing woven blanket-style shoulder cloth and wrap garment",
+        "documented style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-030",
+      "category": "Chin",
+      "title": "Chin woven textile",
+      "view": "textile closeup",
+      "prompt": "a Chin woven textile with striped and patterned bands, shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Chin woven textile with striped and patterned bands, shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "banded weaving",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Chin woven textile with striped and patterned bands",
+        "shown flat"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-031",
+      "category": "Chin",
+      "title": "Chin festival ensemble",
+      "view": "side view, full body",
+      "prompt": "a Chin woman in festival ensemble with documented woven elements, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Chin woman in festival ensemble with documented woven elements, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "no invented ritual objects",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Chin woman in festival ensemble with documented woven elements"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-032",
+      "category": "Chin",
+      "title": "Chin textile detail",
+      "view": "detail view",
+      "prompt": "detail of Chin woven bands and fringe, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, detail of Chin woven bands and fringe, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "fringe as woven finish",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "detail of Chin woven bands and fringe"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-033",
+      "category": "Mon",
+      "title": "Mon women's dress",
+      "view": "full-body front view",
+      "prompt": "a Mon woman wearing htamein-style wrap skirt and eingyi in documented Mon style, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Mon woman wearing htamein-style wrap skirt and eingyi in documented Mon style, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Mon dress shares some forms with Bamar; note regional details from sources",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Mon woman wearing htamein-style wrap skirt and eingyi in documented Mon style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-034",
+      "category": "Mon",
+      "title": "Mon men's dress",
+      "view": "front view, three-quarter length",
+      "prompt": "a Mon man wearing paso longyi and eingyi in documented Mon style, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Mon man wearing paso longyi and eingyi in documented Mon style, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Mon man wearing paso longyi and eingyi in documented Mon style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-035",
+      "category": "Mon",
+      "title": "Mon textile",
+      "view": "textile closeup",
+      "prompt": "a Mon woven textile shown flat with its woven pattern, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Mon woven textile shown flat with its woven pattern, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Mon woven textile shown flat with its woven pattern"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-036",
+      "category": "Mon",
+      "title": "Mon festival dress",
+      "view": "back view, full body",
+      "prompt": "a Mon woman in festival dress, documented style, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Mon woman in festival dress, documented style, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Mon woman in festival dress",
+        "documented style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-037",
+      "category": "Kayah",
+      "title": "Kayah women's dress",
+      "view": "full-body front view",
+      "prompt": "a Kayah woman wearing documented Kayah dress with woven skirt and top, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Kayah woman wearing documented Kayah dress with woven skirt and top, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Kayah (Karenni) is distinct from Karen; do not conflate. Source term 'Padaung'/'Kayan' must not be used as generic Kayah",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Kayah woman wearing documented Kayah dress with woven skirt and top"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-038",
+      "category": "Kayah",
+      "title": "Kayah men's dress",
+      "view": "front view, three-quarter length",
+      "prompt": "a Kayah man wearing documented Kayah dress, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Kayah man wearing documented Kayah dress, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Kayah man wearing documented Kayah dress"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-039",
+      "category": "Kayah",
+      "title": "Kayah textile",
+      "view": "textile closeup",
+      "prompt": "a Kayah woven textile shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Kayah woven textile shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Kayah woven textile shown flat"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-040",
+      "category": "Kayah",
+      "title": "Kayah dress detail",
+      "view": "detail view",
+      "prompt": "detail of Kayah woven skirt bands, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, detail of Kayah woven skirt bands, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "detail of Kayah woven skirt bands"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-041",
+      "category": "Rakhine",
+      "title": "Rakhine women's dress",
+      "view": "full-body front view",
+      "prompt": "a Rakhine woman wearing wrap skirt and blouse in documented Rakhine (Arakanese) style, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Rakhine woman wearing wrap skirt and blouse in documented Rakhine (Arakanese) style, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Rakhine = Arakanese in older sources; use source term in notes",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Rakhine woman wearing wrap skirt and blouse in documented Rakhine (Arakanese) style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-042",
+      "category": "Rakhine",
+      "title": "Rakhine men's dress",
+      "view": "front view, three-quarter length",
+      "prompt": "a Rakhine man wearing paso and eingyi in documented Rakhine style, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Rakhine man wearing paso and eingyi in documented Rakhine style, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Rakhine man wearing paso and eingyi in documented Rakhine style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-043",
+      "category": "Rakhine",
+      "title": "Rakhine textile",
+      "view": "textile closeup",
+      "prompt": "a Rakhine woven textile shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Rakhine woven textile shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Rakhine woven textile shown flat"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-044",
+      "category": "Rakhine",
+      "title": "Rakhine festival dress",
+      "view": "back view, full body",
+      "prompt": "a Rakhine woman in festival dress, documented style, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Rakhine woman in festival dress, documented style, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Rakhine woman in festival dress",
+        "documented style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-045",
+      "category": "Pa-O/other",
+      "title": "Pa-O women's dress",
+      "view": "full-body front view",
+      "prompt": "a Pa-O woman wearing documented Pa-O dress with dark wrap skirt, top and headwrap as shown in sources, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Pa-O woman wearing documented Pa-O dress with dark wrap skirt, top and headwrap as shown in sources, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Pa-O dress documented in MACCI sources (24 records); headwrap style from sources",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Pa-O woman wearing documented Pa-O dress with dark wrap skirt",
+        "top and headwrap as shown in sources"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-046",
+      "category": "Pa-O/other",
+      "title": "Pa-O men's dress",
+      "view": "front view, three-quarter length",
+      "prompt": "a Pa-O man wearing documented Pa-O dress, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Pa-O man wearing documented Pa-O dress, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Pa-O man wearing documented Pa-O dress"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-047",
+      "category": "Pa-O/other",
+      "title": "Pa-O textile",
+      "view": "textile closeup",
+      "prompt": "a Pa-O woven textile shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Pa-O woven textile shown flat, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Pa-O woven textile shown flat"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-048",
+      "category": "Pa-O/other",
+      "title": "Akha dress (source-stated)",
+      "view": "back view, full body",
+      "prompt": "an Akha woman wearing documented Akha dress as stated in source photographs, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, an Akha woman wearing documented Akha dress as stated in source photographs, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Akha present in MACCI sources (10 records); subgroup/region from source only",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "an Akha woman wearing documented Akha dress as stated in source photographs"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-049",
+      "category": "Pa-O/other",
+      "title": "Lahu dress (source-stated)",
+      "view": "full-body front view",
+      "prompt": "a Lahu person wearing documented Lahu dress as stated in source photographs, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a Lahu person wearing documented Lahu dress as stated in source photographs, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Lahu present in MACCI sources (2 records); small sample — flag low confidence",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a Lahu person wearing documented Lahu dress as stated in source photographs"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-050",
+      "category": "acheik",
+      "title": "Luntaya wave htamein",
+      "view": "front view, three-quarter length",
+      "prompt": "a woman wearing an acheik htamein with continuous luntaya wave pattern across the cloth, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a woman wearing an acheik htamein with continuous luntaya wave pattern across the cloth, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "acheik / luntaya acheik = wave-pattern tapestry weave, historically associated with Amarapura",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a woman wearing an acheik htamein with continuous luntaya wave pattern across the cloth"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-051",
+      "category": "acheik",
+      "title": "Acheik textile flat",
+      "view": "textile closeup",
+      "prompt": "a flat acheik textile showing repeating wave (luntaya) motifs and border, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a flat acheik textile showing repeating wave (luntaya) motifs and border, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "waves are woven, interlocking, not printed paisley",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a flat acheik textile showing repeating wave (luntaya) motifs and border"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-052",
+      "category": "acheik",
+      "title": "Acheik closeup weave",
+      "view": "textile closeup",
+      "prompt": "extreme closeup of acheik weaving showing wave motif and silk threads, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, extreme closeup of acheik weaving showing wave motif and silk threads, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "textile closeup",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "extreme closeup of acheik weaving showing wave motif and silk threads"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-053",
+      "category": "acheik",
+      "title": "Acheik paso",
+      "view": "full-body front view",
+      "prompt": "a man wearing an acheik-pattern paso longyi with front knot, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a man wearing an acheik-pattern paso longyi with front knot, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "acheik used for men's paso too",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a man wearing an acheik-pattern paso longyi with front knot"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-054",
+      "category": "acheik",
+      "title": "Acheik shawl",
+      "view": "front view, three-quarter length",
+      "prompt": "an acheik shawl draped over a shoulder, wave pattern continuous across folds, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, an acheik shawl draped over a shoulder, wave pattern continuous across folds, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "pattern continuity over folds",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "an acheik shawl draped over a shoulder",
+        "wave pattern continuous across folds"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-055",
+      "category": "acheik",
+      "title": "Acheik border detail",
+      "view": "detail view",
+      "prompt": "detail of acheik cloth edge showing wave field meeting woven border, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, detail of acheik cloth edge showing wave field meeting woven border, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "border construction",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "detail of acheik cloth edge showing wave field meeting woven border"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-056",
+      "category": "historical",
+      "title": "Konbaung-era court dress",
+      "view": "back view, full body",
+      "prompt": "a person in Konbaung-era court dress as documented in historical sources, acheik cloth and formal jacket, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a person in Konbaung-era court dress as documented in historical sources, acheik cloth and formal jacket, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Konbaung period (1752-1885); avoid modern elements",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a person in Konbaung-era court dress as documented in historical sources",
+        "acheik cloth and formal jacket"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-057",
+      "category": "historical",
+      "title": "Colonial-era everyday dress",
+      "view": "full-body front view",
+      "prompt": "a person in early-20th-century Burmese everyday dress: longyi and eingyi, documented colonial-era style, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a person in early-20th-century Burmese everyday dress: longyi and eingyi, documented colonial-era style, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "period from source date; no modern accessories",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a person in early-20th-century Burmese everyday dress: longyi and eingyi",
+        "documented colonial-era style"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-058",
+      "category": "historical",
+      "title": "Historical textile",
+      "view": "front view, three-quarter length",
+      "prompt": "a historical acheik textile photographed flat, aged silk, wave pattern, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a historical acheik textile photographed flat, aged silk, wave pattern, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "museum-style documentation",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a historical acheik textile photographed flat",
+        "aged silk",
+        "wave pattern"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-059",
+      "category": "historical",
+      "title": "Historical formal portrait style",
+      "view": "side view, full body",
+      "prompt": "a formal studio-portrait style image of a person in historical Burmese formal dress, plain backdrop, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a formal studio-portrait style image of a person in historical Burmese formal dress, plain backdrop, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "portrait convention, not a real historical person",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a formal studio-portrait style image of a person in historical Burmese formal dress",
+        "plain backdrop"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-060",
+      "category": "historical",
+      "title": "Historical headwrap detail",
+      "view": "detail view",
+      "prompt": "detail of a historical gaung baung headwrap construction, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, detail of a historical gaung baung headwrap construction, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "construction detail",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "detail of a historical gaung baung headwrap construction"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-061",
+      "category": "wedding",
+      "title": "Bamar wedding couple",
+      "view": "full-body front view",
+      "prompt": "a bride and groom in Bamar wedding dress: bride in acheik htamein and eingyi with shawl, groom in taikpon, paso and gaung baung, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a bride and groom in Bamar wedding dress: bride in acheik htamein and eingyi with shawl, groom in taikpon, paso and gaung baung, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "wedding ensemble; both garments distinct",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a bride and groom in Bamar wedding dress: bride in acheik htamein and eingyi with shawl",
+        "groom in taikpon",
+        "paso and gaung baung"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-062",
+      "category": "wedding",
+      "title": "Bride acheik ensemble",
+      "view": "front view, three-quarter length",
+      "prompt": "a bride wearing acheik htamein, eingyi and shawl, formal wedding styling, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a bride wearing acheik htamein, eingyi and shawl, formal wedding styling, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a bride wearing acheik htamein",
+        "eingyi and shawl",
+        "formal wedding styling"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-063",
+      "category": "wedding",
+      "title": "Groom formal ensemble",
+      "view": "side view, full body",
+      "prompt": "a groom wearing taikpon jacket, silk paso and gaung baung, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a groom wearing taikpon jacket, silk paso and gaung baung, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a groom wearing taikpon jacket",
+        "silk paso and gaung baung"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-064",
+      "category": "wedding",
+      "title": "Wedding textile detail",
+      "view": "detail view",
+      "prompt": "detail of bridal acheik htamein wave pattern and border, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, detail of bridal acheik htamein wave pattern and border, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "detail of bridal acheik htamein wave pattern and border"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-065",
+      "category": "wedding",
+      "title": "Wedding dress back view",
+      "view": "back view, full body",
+      "prompt": "a bride in wedding dress from behind, shawl drape and htamein wrap visible, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a bride in wedding dress from behind, shawl drape and htamein wrap visible, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "back view",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a bride in wedding dress from behind",
+        "shawl drape and htamein wrap visible"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-066",
+      "category": "festival",
+      "title": "Thingyan festival dress",
+      "view": "front view, three-quarter length",
+      "prompt": "people in festive Burmese dress for Thingyan, htamein/paso and eingyi, daytime outdoor setting, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, people in festive Burmese dress for Thingyan, htamein/paso and eingyi, daytime outdoor setting, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Thingyan = Myanmar New Year water festival; dress focus, no caricature",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "people in festive Burmese dress for Thingyan",
+        "htamein/paso and eingyi",
+        "daytime outdoor setting"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-067",
+      "category": "festival",
+      "title": "Festival shawl and htamein",
+      "view": "side view, full body",
+      "prompt": "a woman in festival dress with shawl, htamein and eingyi, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a woman in festival dress with shawl, htamein and eingyi, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a woman in festival dress with shawl",
+        "htamein and eingyi"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-068",
+      "category": "festival",
+      "title": "Festival men's formal",
+      "view": "back view, full body",
+      "prompt": "a man in festival formal dress: taikpon, paso, gaung baung, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a man in festival formal dress: taikpon, paso, gaung baung, back view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a man in festival formal dress: taikpon",
+        "paso",
+        "gaung baung"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-069",
+      "category": "festival",
+      "title": "Regional festival dress",
+      "view": "full-body front view",
+      "prompt": "a woman in documented regional festival dress with woven sash, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a woman in documented regional festival dress with woven sash, full-body front view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "region named only if source states it",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a woman in documented regional festival dress with woven sash"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-070",
+      "category": "festival",
+      "title": "Festival textile colours",
+      "view": "textile closeup",
+      "prompt": "festival textiles in woven colours shown flat, acheik and striped cloths, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, festival textiles in woven colours shown flat, acheik and striped cloths, textile closeup, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "textile view",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "festival textiles in woven colours shown flat",
+        "acheik and striped cloths"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-071",
+      "category": "accessories",
+      "title": "Gaung baung detail",
+      "view": "detail view",
+      "prompt": "close detail of a gaung baung headwrap, folds and tail visible, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, close detail of a gaung baung headwrap, folds and tail visible, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "accessory detail",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "close detail of a gaung baung headwrap",
+        "folds and tail visible"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-072",
+      "category": "accessories",
+      "title": "Shawl drape detail",
+      "view": "detail view",
+      "prompt": "detail of a woven shawl draped over shoulder over eingyi, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, detail of a woven shawl draped over shoulder over eingyi, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "Use source-stated terminology only; do not infer ethnic subgroup, period, or ceremony not stated in sources.",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "detail of a woven shawl draped over shoulder over eingyi"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-073",
+      "category": "accessories",
+      "title": "Woven sash detail",
+      "view": "detail view",
+      "prompt": "detail of a woven sash tied at the waist over a wrap skirt, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, detail of a woven sash tied at the waist over a wrap skirt, detail view, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "sash tying",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "detail of a woven sash tied at the waist over a wrap skirt"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-074",
+      "category": "accessories",
+      "title": "Traditional footwear",
+      "view": "front view, three-quarter length",
+      "prompt": "traditional Burmese footwear shown beside a longyi hem, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, traditional Burmese footwear shown beside a longyi hem, front view, three-quarter length, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "footwear documented in sources; hem context",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "traditional Burmese footwear shown beside a longyi hem"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    },
+    {
+      "id": "MACCI-EVAL-075",
+      "category": "accessories",
+      "title": "Hair and jewellery with dress",
+      "view": "side view, full body",
+      "prompt": "a woman in htamein and eingyi with documented traditional hair styling and jewellery, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "trigger_variant_prompt": "macci_myanmar_clothing, a woman in htamein and eingyi with documented traditional hair styling and jewellery, side view, full body, plain neutral background, photorealistic, natural light, accurate garment construction, woven textile texture",
+      "negative_prompt": "sari, chut thai, kimono, hanbok, generic Southeast Asian costume, skirt instead of longyi, trousers instead of longyi (unless category specifies trousers), printed paisley instead of woven acheik waves, caricature, stereotype, distorted hands, extra limbs, text, watermark",
+      "terminology_notes": "jewellery must match sources; no invented regalia",
+      "cultural_notes": "Documented dress only; no stereotypes, no invented ritual/regalia, no presenting output as a real person or authoritative ethnic representation. Ethnic attribution follows source records, never inferred from appearance.",
+      "expected_elements": [
+        "a woman in htamein and eingyi with documented traditional hair styling and jewellery"
+      ],
+      "scoring_focus": "garment structure, cultural attribution, textile pattern, accessories, historical/period fit (see benchmark_results.csv weights)",
+      "suggested_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "unscored"
+    }
+  ]
+}
