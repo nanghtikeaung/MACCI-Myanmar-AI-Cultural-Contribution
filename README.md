@@ -8,8 +8,8 @@ MACCI is an independent initiative by Nang Htike Aung to build a legally reusabl
 
 - **Public dataset:** https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset
 - **Zenodo archive / DOI:** [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373) (https://zenodo.org/records/25744373)
-- **10,164 public images** with bilingual (Burmese–English) captions and structured cultural annotations
-- **21,012 registry items** documenting discovered sources, rights screening, and inclusion decisions (`registry/registry_items.csv`)
+- **10,261 public images** with bilingual (Burmese–English) captions and structured cultural annotations
+- **21,109 registry items** documenting discovered sources, rights screening, and inclusion decisions (`registry/registry_items.csv`)
 - Sources include Wikimedia Commons and Smithsonian Open Access (Cooper Hewitt), collected only where the applicable license permits collection and redistribution
 - Every record carries its original title, source URL, creator, license name and URL, attribution text, and usage conditions — see `schema/` for the full field description
 
@@ -33,7 +33,7 @@ Research interests: Generative AI, Multimodal AI, Computer Vision, AI Video Gene
 | `proposals/` | Contribution proposals prepared for model and dataset communities (Alibaba Wan, Alibaba Qwen, Tencent Hunyuan, Hugging Face, Mozilla Common Voice) |
 | `entity/` | Creator profile page and press kit |
 | `schema/` | Metadata field descriptions for the dataset records and registries |
-| `registry/` | Source and rights registry (21,012 items) |
+| `registry/` | Source and rights registry (21,109 items) |
 | `CITATION.cff` | Citation metadata |
 | `LICENSE` | License for the original documentation and code in this repository |
 
