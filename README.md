@@ -159,7 +159,7 @@ Contributions are welcome under documented consent and attribution — see `docs
 ## Publications, audit and research
 
 - **Dataset paper (SSRN):** https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7885340
-- **Forensic audit (2026-12-30):** [`audit/`](audit/) — audit, fix, validation, license and clothing reports for the 10,615-image release and 508-image clothing subset
+- **Forensic audit (2026-12-30):** [`audit/`](audit/) — audit, fix, validation, license and clothing reports for the 10,455-image release and 508-image clothing subset (historical audit snapshot; current counts above)
 - **Myanmar LoRA research:** [`research/lora/`](research/lora/) — existing-model registry, license audit, benchmark prompts and comparison reports
 - **LoRA Studio 2.0:** [`research/lora_studio2/`](research/lora_studio2/) — forensic audit, dataset/caption engineering, training configs and evaluation suite (no weights published pending evaluation and licence decision)
 - **Kaggle mirror:** https://www.kaggle.com/datasets/nanghtikeaung/macci-myanmar-cultural-dataset
