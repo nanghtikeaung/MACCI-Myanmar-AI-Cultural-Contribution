@@ -7,6 +7,7 @@ MACCI is an independent initiative by Nang Htike Aung to build a legally reusabl
 ## Dataset
 
 - **Public dataset:** https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset
+- **Myanmar Traditional Clothing subset (508 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing — structured by ethnic group, textile type and historical era; docs/metadata in `myanmar-traditional-clothing/`
 - **Zenodo archive / DOI:** [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373) (https://zenodo.org/records/25744373)
 - **10,455 public images** with bilingual (Burmese–English) captions and structured cultural annotations
 - **21,303 registry items** documenting discovered sources, rights screening, and inclusion decisions (`registry/registry_items.csv`)
@@ -33,6 +34,7 @@ Research interests: Generative AI, Multimodal AI, Computer Vision, AI Video Gene
 | `proposals/` | Contribution proposals prepared for model and dataset communities (Alibaba Wan, Alibaba Qwen, Tencent Hunyuan, Hugging Face, Mozilla Common Voice) |
 | `entity/` | Creator profile page and press kit |
 | `schema/` | Metadata field descriptions for the dataset records and registries |
+| `myanmar-traditional-clothing/` | Structured clothing subset docs + metadata (508 images; image files on Hugging Face) |
 | `registry/` | Source and rights registry (21,303 items) |
 | `CITATION.cff` | Citation metadata |
 | `LICENSE` | License for the original documentation and code in this repository |

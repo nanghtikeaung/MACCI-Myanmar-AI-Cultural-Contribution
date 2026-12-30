@@ -2,7 +2,7 @@
 
 A structured subset of the [Myanmar AI Cultural Contribution Initiative (MACCI) dataset](https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset) (DOI: [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373)), curated by **Nang Htike Aung** (ORCID [0009-0006-4711-4533](https://orcid.org/0009-0006-4711-4533)), independent researcher and dataset creator.
 
-**498 images** of Myanmar traditional clothing and textiles, organised by ethnic group, textile type and historical era.
+**508 images** of Myanmar traditional clothing and textiles, organised by ethnic group, textile type and historical era. Rebuilt from the full MACCI release of **10,455 public images** (21,303 registry items): all clothing-category records plus records whose original source title explicitly states traditional clothing.
 
 ## Structure
 
@@ -13,7 +13,7 @@ A structured subset of the [Myanmar AI Cultural Contribution Initiative (MACCI) 
 | `images/akha/` | 10 |
 | `images/chin/` | 3 |
 | `images/kachin/` | 5 |
-| `images/karen/` | 9 |
+| `images/karen/` | 17 |
 | `images/kayah/` | 10 |
 | `images/lahu/` | 2 |
 | `images/mon/` | 3 |
@@ -24,7 +24,7 @@ A structured subset of the [Myanmar AI Cultural Contribution Initiative (MACCI) 
 | `textiles/acheik/` | 2 |
 | `textiles/embroidery/` | 6 |
 | `textiles/silk/` | 50 |
-| `textiles/weaving/` | 27 |
+| `textiles/weaving/` | 29 |
 
 Empty folders (`images/bamar/male`, `images/bamar/female`, `historical/pagan`, `historical/ava`) are kept for structure: no current record's source metadata states those labels.
 
