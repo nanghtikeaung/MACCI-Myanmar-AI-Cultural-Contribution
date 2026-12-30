@@ -77,6 +77,28 @@ acheik_clothing = df[df["is_acheik"]]                 # MACCI-000001, MACCI-0100
 
 Research interests: Generative AI, Multimodal AI, Computer Vision, AI Video Generation, Cultural AI Representation, Myanmar Cultural Heritage, Burmese Language AI, Open Dataset Development.
 
+## Repository structure
+
+```text
+registry/        master registry (md/csv/json) + source & rights registry
+schemas/         metadata, dataset and licence JSON schemas
+datasets/        one folder per subset: card, LICENSE.md, metadata/
+  clothing/ thanaka/ acheik/ thingyan/ lacquerware/ performing-arts/
+  food/ crafts/ ethnic/ festivals/ traditional-knowledge/ architecture/ oral/
+benchmarks/      cultural generation benchmark prompts, rubric, templates
+models/          LoRA packages/research documentation (no weights published)
+tools/           validation script + pipeline script list
+research/        LoRA research, LoRA Studio 2.0, audit links
+documentation/   methodology, ethics, cultural review, reproducibility
+workflows/       CI validation workflow (see token-scope note there)
+```
+
+Subset status (published vs pending) is verified against the Hugging Face
+API and recorded in [`datasets/README.md`](datasets/README.md) and the
+master registry above; pending subsets are planned names only and must not
+be cited as published. Subset counts overlap the main dataset — do not sum
+them.
+
 ## Repository contents
 
 | Path | Contents |

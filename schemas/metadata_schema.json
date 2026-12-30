@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MACCI cultural record metadata (current published fields)",
+  "description": "Schema for one MACCI cultural record, using the fields as currently published in subset metadata. See README.md: the founder's exact cultural-record schema example is pending; records will migrate when it is provided.",
+  "type": "object",
+  "properties": {
+    "image_id": {
+      "type": "string",
+      "description": "Stable record identifier (also published as `record_id`, e.g. `MACCI-000001`)"
+    },
+    "category": {
+      "type": "string",
+      "description": "Cultural category of the record"
+    },
+    "subset_tags": {
+      "type": "array",
+      "description": "Thematic subsets this record belongs to (e.g. `acheik`, `clothing`)",
+      "items": {
+        "type": "string"
+      }
+    },
+    "ethnic_group": {
+      "type": "string",
+      "description": "Ethnic group only where source metadata states it; never inferred from appearance; `UNKNOWN`/unspecified otherwise"
+    },
+    "garment": {
+      "type": "string",
+      "description": "Garment type where evidenced (published as `garment_type` in clothing metadata)"
+    },
+    "textile": {
+      "type": "string",
+      "description": "Textile type where evidenced (published as `textile_type`)"
+    },
+    "period": {
+      "type": "string",
+      "description": "Historical period where source metadata supports it"
+    },
+    "source_url": {
+      "type": "string",
+      "description": "Record page URL at the source collection",
+      "format": "uri"
+    },
+    "creator": {
+      "type": "string",
+      "description": "Original creator as stated by the source"
+    },
+    "license": {
+      "type": "string",
+      "description": "Per-record licence name (allowlist: public domain, CC0, CC BY, CC BY-SA variants)"
+    },
+    "license_url": {
+      "type": "string",
+      "description": "Licence deed/legal-code URL",
+      "format": "uri"
+    },
+    "attribution": {
+      "type": "string",
+      "description": "Attribution text to use for this record (published as `attribution`/`attribution_text`)"
+    },
+    "caption_en": {
+      "type": "string",
+      "description": "English caption"
+    },
+    "caption_my": {
+      "type": "string",
+      "description": "Burmese caption"
+    },
+    "review_status": {
+      "type": "string",
+      "description": "Curation review status (e.g. `review_required`, `Pending Cultural Review`, `Verified`)"
+    },
+    "human_verified": {
+      "type": "boolean",
+      "description": "Whether a human has verified this record; false until verified — never claimed by default"
+    },
+    "classification_basis": {
+      "type": "string",
+      "description": "Why the record sits in its category/folder: the source evidence for the label"
+    }
+  },
+  "required": [
+    "image_id",
+    "category",
+    "source_url",
+    "creator",
+    "license",
+    "license_url",
+    "attribution",
+    "caption_en",
+    "caption_my",
+    "review_status",
+    "human_verified"
+  ]
+}

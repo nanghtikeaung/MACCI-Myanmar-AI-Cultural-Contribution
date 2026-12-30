@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MACCI per-record licence record",
+  "description": "One row of a subset metadata/license_records.csv. There is no blanket licence over MACCI images; this per-record record is authoritative for reuse.",
+  "type": "object",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string",
+      "description": "Allowlist only: public domain, CC0, CC BY, CC BY-SA variants"
+    },
+    "license_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "creator": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "attribution": {
+      "type": "string"
+    },
+    "commercial_use": {
+      "type": "boolean"
+    },
+    "redistribution": {
+      "type": "boolean"
+    },
+    "attribution_required": {
+      "type": "boolean"
+    },
+    "rights_conditions": {
+      "type": "string",
+      "description": "e.g. ShareAlike for CC BY-SA"
+    }
+  },
+  "required": [
+    "record_id",
+    "license",
+    "license_url",
+    "creator",
+    "source_url",
+    "attribution"
+  ]
+}

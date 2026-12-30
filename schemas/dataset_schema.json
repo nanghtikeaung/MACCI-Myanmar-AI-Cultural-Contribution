@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MACCI dataset registry entry",
+  "description": "One entry in the MACCI master registry (registry/master_registry.json).",
+  "type": "object",
+  "properties": {
+    "subset": {
+      "type": "string"
+    },
+    "hf_repo": {
+      "type": "string"
+    },
+    "hf_url": {
+      "type": "string"
+    },
+    "planned_hf_url": {
+      "type": "string"
+    },
+    "count": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "count_unit": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "published",
+        "pending"
+      ]
+    },
+    "license_policy": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "relation_to_main": {
+      "type": "string"
+    },
+    "verified_on": {
+      "type": "string"
+    },
+    "verification": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "subset",
+    "hf_repo",
+    "status",
+    "license_policy",
+    "source"
+  ]
+}
