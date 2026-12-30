@@ -7,13 +7,13 @@ MACCI is an independent initiative by Nang Htike Aung to build a legally reusabl
 ## Dataset
 
 - **Public dataset:** https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset
-- **Myanmar Traditional Clothing subset (508 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing — structured by ethnic group, textile type and historical era; docs/metadata in `myanmar-traditional-clothing/`
+- **Myanmar Traditional Clothing subset (513 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing — structured by ethnic group, textile type and historical era; docs/metadata in `myanmar-traditional-clothing/`
 - **Myanmar Thanaka subset (25 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka — dedicated thanaka dataset (face paint, bark logs, grinding stone/kyauk-pyin, market, paste) with bilingual captions and per-record licences
 - **Myanmar Acheik subset (10 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik
 - **Myanmar Thingyan subset (67 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival
 - **Zenodo archive / DOI (current, v1.1):** [10.5281/zenodo.25788222](https://doi.org/10.5281/zenodo.25788222) (https://zenodo.org/records/25788222)
 - Historical v1.0 DOI: [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373) (https://zenodo.org/records/25744373) — superseded by v1.1, retained for citation history
-- **10,455 public images** with bilingual (Burmese–English) captions and structured cultural annotations
+- **10,505 public images** with bilingual (Burmese–English) captions and structured cultural annotations
 - **21,303 registry items** documenting discovered sources, rights screening, and inclusion decisions (`registry/registry_items.csv`)
 - Sources include Wikimedia Commons and Smithsonian Open Access (Cooper Hewitt), collected only where the applicable license permits collection and redistribution
 - Every record carries its original title, source URL, creator, license name and URL, attribution text, and usage conditions — see `schema/` for the full field description
@@ -28,7 +28,7 @@ Statuses verified against the Hugging Face API on 2026-12-30. **Pending subsets 
 
 | Subset | Hugging Face dataset | Count | Status |
 |---|---|---:|---|
-| MACCI Master (main dataset) | [nanghtikeaung/myanmar-ai-cultural-dataset](https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset) | 10,455 | **Published** |
+| MACCI Master (main dataset) | [nanghtikeaung/myanmar-ai-cultural-dataset](https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset) | 10,505 | **Published** |
 | Clothing | [nanghtikeaung/myanmar-traditional-clothing](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing) | 508 | **Published** |
 | Thanaka | [nanghtikeaung/myanmar-thanaka](https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka) | 25 | **Published** |
 | Acheik | [nanghtikeaung/myanmar-acheik](https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik) | 10 | **Published** |
@@ -53,7 +53,7 @@ when true) and `acheik_evidence`. Tagging is evidence-only: the source
 title / original title / source description / caption must explicitly state
 *acheik* or *luntaya* (အချိတ် / လွန်းတရာ) as a standalone term; appearance
 alone never tags a record, and *ngacheik / nga cheik* (glutinous rice) is
-explicitly excluded. Counts: **2 of 10,455** in MACCI main and **2 of 508**
+explicitly excluded. Counts: **2 of 10,505** in MACCI main and **2 of 513**
 in Myanmar Traditional Clothing — the same records, `MACCI-000001` and
 `MACCI-010042`.
 
@@ -113,7 +113,7 @@ them.
 | `proposals/` | Contribution proposals prepared for model and dataset communities (Alibaba Wan, Alibaba Qwen, Tencent Hunyuan, Hugging Face, Mozilla Common Voice) |
 | `entity/` | Creator profile page and press kit |
 | `schema/` | Metadata field descriptions for the dataset records and registries |
-| `myanmar-traditional-clothing/` | Structured clothing subset docs + metadata (508 images; image files on Hugging Face) |
+| `myanmar-traditional-clothing/` | Structured clothing subset docs + metadata (513 images; image files on Hugging Face) |
 | `registry/` | Source and rights registry (21,303 items) |
 | `master_registry/` | MACCI Master Registry: main dataset + thematic subsets with verified published/pending status (`REGISTRY.md`, `registry.csv`, `registry.json`) and shared infrastructure rules (`SHARED_INFRASTRUCTURE.md`) |
 | `infrastructure/` | Stages 1–10 infrastructure: audit, schema/taxonomy, research engine, knowledge graph, benchmark v2, static API (`infrastructure/06_api/api/v1/`), website, governance, release pipeline, maintenance |
@@ -160,7 +160,7 @@ Contributions are welcome under documented consent and attribution — see `docs
 ## Publications, audit and research
 
 - **Dataset paper (SSRN):** https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7885340
-- **Forensic audit (2026-12-30):** [`audit/`](audit/) — audit, fix, validation, license and clothing reports for the 10,455-image release and 508-image clothing subset
+- **Forensic audit (2026-12-30):** [`audit/`](audit/) — audit, fix, validation, license and clothing reports for the 10,505-image release and 508-image clothing subset
 - **Myanmar LoRA research:** [`research/lora/`](research/lora/) — existing-model registry, license audit, benchmark prompts and comparison reports
 - **LoRA Studio 2.0:** [`research/lora_studio2/`](research/lora_studio2/) — forensic audit, dataset/caption engineering, training configs and evaluation suite (no weights published pending evaluation and licence decision)
 - **Kaggle mirror:** https://www.kaggle.com/datasets/nanghtikeaung/macci-myanmar-cultural-dataset
