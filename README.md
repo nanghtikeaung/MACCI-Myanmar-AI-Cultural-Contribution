@@ -9,7 +9,10 @@ MACCI is an independent initiative by Nang Htike Aung to build a legally reusabl
 - **Public dataset:** https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset
 - **Myanmar Traditional Clothing subset (508 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing — structured by ethnic group, textile type and historical era; docs/metadata in `myanmar-traditional-clothing/`
 - **Myanmar Thanaka subset (25 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka — dedicated thanaka dataset (face paint, bark logs, grinding stone/kyauk-pyin, market, paste) with bilingual captions and per-record licences
-- **Zenodo archive / DOI:** [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373) (https://zenodo.org/records/25744373)
+- **Myanmar Acheik subset (10 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik
+- **Myanmar Thingyan subset (67 images):** https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival
+- **Zenodo archive / DOI (current, v1.1):** [10.5281/zenodo.25788222](https://doi.org/10.5281/zenodo.25788222) (https://zenodo.org/records/25788222)
+- Historical v1.0 DOI: [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373) (https://zenodo.org/records/25744373) — superseded by v1.1, retained for citation history
 - **10,455 public images** with bilingual (Burmese–English) captions and structured cultural annotations
 - **21,303 registry items** documenting discovered sources, rights screening, and inclusion decisions (`registry/registry_items.csv`)
 - Sources include Wikimedia Commons and Smithsonian Open Access (Cooper Hewitt), collected only where the applicable license permits collection and redistribution
@@ -91,6 +94,9 @@ tools/           validation script + pipeline script list
 research/        LoRA research, LoRA Studio 2.0, audit links
 documentation/   methodology, ethics, cultural review, reproducibility
 workflows/       CI validation workflow (see token-scope note there)
+infrastructure/  stages 1-10: audit, schema, knowledge graph, benchmark, API, website, governance, release, maintenance
+recognition/     researcher profile, citation/attribution policy, roadmaps, collaboration database (no partnership claimed)
+ecosystem/       Myanmar AI ecosystem map: datasets, models, researchers, organisations, publications (listing is not endorsement)
 ```
 
 Subset status (published vs pending) is verified against the Hugging Face
@@ -110,7 +116,10 @@ them.
 | `myanmar-traditional-clothing/` | Structured clothing subset docs + metadata (508 images; image files on Hugging Face) |
 | `registry/` | Source and rights registry (21,303 items) |
 | `master_registry/` | MACCI Master Registry: main dataset + thematic subsets with verified published/pending status (`REGISTRY.md`, `registry.csv`, `registry.json`) and shared infrastructure rules (`SHARED_INFRASTRUCTURE.md`) |
-| `CITATION.cff` | Citation metadata |
+| `infrastructure/` | Stages 1–10 infrastructure: audit, schema/taxonomy, research engine, knowledge graph, benchmark v2, static API (`infrastructure/06_api/api/v1/`), website, governance, release pipeline, maintenance |
+| `recognition/` | Recognition & attribution pack: researcher profile, citation policy, landscape/roadmap/strategy documents, collaboration database — no partnership, endorsement or adoption is claimed |
+| `ecosystem/` | Myanmar AI ecosystem map (datasets, models, researchers, organisations, publications, projects, reports) — a context catalogue; listing is not endorsement or partnership, and unverified rows are flagged in the files |
+| `CITATION.cff` | Citation metadata (v1.1) |
 | `LICENSE` | License for the original documentation and code in this repository |
 
 ## Licensing
@@ -136,7 +145,8 @@ If you use the MACCI dataset, please cite it as below and credit per-record imag
   year      = {2026},
   publisher = {Hugging Face},
   url       = {https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset},
-  doi       = {10.5281/zenodo.25744373},
+  doi       = {10.5281/zenodo.25788222},
+  version   = {1.1},
   note      = {ORCID: 0009-0006-4711-4533}
 }
 ```
@@ -154,4 +164,8 @@ Contributions are welcome under documented consent and attribution — see `docs
 - **Myanmar LoRA research:** [`research/lora/`](research/lora/) — existing-model registry, license audit, benchmark prompts and comparison reports
 - **LoRA Studio 2.0:** [`research/lora_studio2/`](research/lora_studio2/) — forensic audit, dataset/caption engineering, training configs and evaluation suite (no weights published pending evaluation and licence decision)
 - **Kaggle mirror:** https://www.kaggle.com/datasets/nanghtikeaung/macci-myanmar-cultural-dataset
-- **Landing page:** https://nanghtikeaung.github.io/
+- **Zenodo v1.1 (current):** https://doi.org/10.5281/zenodo.25788222 · historical v1.0: https://doi.org/10.5281/zenodo.25744373
+- **Infrastructure:** [`infrastructure/`](infrastructure/) — including the static API source in `infrastructure/06_api/api/v1/`
+- **Recognition & attribution:** [`recognition/`](recognition/) — start with `recognition/CITATION_POLICY.md`
+- **Myanmar AI ecosystem map:** [`ecosystem/`](ecosystem/) — see `ecosystem/README.md` and `ecosystem/SUMMARY.md`
+- **Landing page:** https://nanghtikeaung.github.io/ · MACCI page: https://nanghtikeaung.github.io/macci.html · static API: https://nanghtikeaung.github.io/api/v1/datasets.json

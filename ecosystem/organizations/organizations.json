@@ -1,0 +1,367 @@
+{
+  "metadata": {
+    "title": "Myanmar AI Ecosystem - organizations",
+    "prepared_for": "Myanmar AI Cultural Contribution Initiative (MACCI)",
+    "founder_credit": "Nang Htike Aung, ORCID 0009-0006-4711-4533",
+    "date": "2026-12-30",
+    "method": "Web search of primary sources (own sites/CVs, papers, ORCID, official org pages, model/dataset cards). Nationality was not inferred from names. Public contact only; no one was contacted.",
+    "verification": "VERIFIED = primary source confirms identity/role and Myanmar/Burmese connection basis stated. UNVERIFIED = insufficient/conflicting primary evidence; do not cite as confirmed."
+  },
+  "records": [
+    {
+      "id": "O001",
+      "name": "Myanmar AI Cultural Contribution Initiative (MACCI)",
+      "also_known_as": "",
+      "categories": "cultural;dataset;community;educators",
+      "organisation_type": "Independent research initiative",
+      "location_or_base": "Myanmar",
+      "myanmar_connection_basis": "Founder Nang Htike Aung, ORCID 0009-0006-4711-4533",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset",
+      "source_urls": [
+        "https://orcid.org/0009-0006-4711-4533",
+        "https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset"
+      ],
+      "notable_work": "Legally reusable Myanmar cultural image dataset with per-record licences",
+      "notes": "Publisher of this ecosystem map; DOI reserved/pending in local records"
+    },
+    {
+      "id": "O002",
+      "name": "Language Understanding Lab, Myanmar",
+      "also_known_as": "LU Lab",
+      "categories": "NLP;speech;OCR;dataset;community",
+      "organisation_type": "Research lab",
+      "location_or_base": "Myanmar (remote/diaspora members)",
+      "myanmar_connection_basis": "Founded by Ye Kyaw Thu; Myanmar-language research",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://sites.google.com/site/yekyawthunlp/",
+        "https://ph05.tci-thaijo.org/index.php/JIIST/article/view/260"
+      ],
+      "notable_work": "Burmese/ethnic NLP, MT, speech, OCR, benchmarks",
+      "notes": "No standalone official website found in this pass"
+    },
+    {
+      "id": "O003",
+      "name": "Natural Language Processing Lab, UCSY",
+      "also_known_as": "UCSY NLP Lab",
+      "categories": "NLP;speech;dataset;educators",
+      "organisation_type": "University research lab",
+      "location_or_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "UCSY Myanmar; started 2006 per lab overview",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://www.nict.go.jp/en/asean_ivo/lde9n2000000alzt-att/Khin_Mar_Soe.pdf",
+        "https://aclanthology.org/L16-1249.pdf"
+      ],
+      "notable_work": "MT, ASR/TTS, NER/transliteration, ALT/UCSY corpora",
+      "notes": ""
+    },
+    {
+      "id": "O004",
+      "name": "NLP Research Lab, University of Technology (Yatanarpon Cyber City)",
+      "also_known_as": "UTYCC NLP Lab",
+      "categories": "NLP;educators;dataset",
+      "organisation_type": "University research lab",
+      "location_or_base": "Pyin Oo Lwin, Myanmar",
+      "myanmar_connection_basis": "UTYCC Myanmar affiliations",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://sites.google.com/site/yekyawthunlp/",
+        "https://aclanthology.org/2021.wat-1.7.pdf"
+      ],
+      "notable_work": "English-Myanmar MT, paraphrase, sign-language MT",
+      "notes": "Headed by Ye Kyaw Thu 2020-2021 per his bio; current leadership re-check"
+    },
+    {
+      "id": "O005",
+      "name": "Expa.AI (Base Technology) / Burmese.AI initiative",
+      "also_known_as": "Expa.AI; Burmese.AI",
+      "categories": "startups;NLP;LLM;OCR;dataset",
+      "organisation_type": "Startup / open-source initiative",
+      "location_or_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "Myanmar-founded, founded in Yangon 2016 per company site",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://expa.ai/company",
+      "source_urls": [
+        "https://expa.ai/company",
+        "https://www.burmese.ai/",
+        "https://arxiv.org/html/2603.21966"
+      ],
+      "notable_work": "Burmese conversational AI/NLU, open Burmese LLM/digits dataset",
+      "notes": "Burmese.AI counted as initiative of Expa.AI, not separate org"
+    },
+    {
+      "id": "O006",
+      "name": "DatarrX",
+      "also_known_as": "",
+      "categories": "dataset;NLP;OCR;cultural;community",
+      "organisation_type": "Non-profit open-source foundation/organisation",
+      "location_or_base": "Myanmar-focused (base not stated)",
+      "myanmar_connection_basis": "Mission: NLP datasets for Myanmar/ethnic languages",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://datarrx.org/",
+      "source_urls": [
+        "https://datarrx.org/",
+        "https://blog.datarrx.org/about/"
+      ],
+      "notable_work": "Open Burmese/ethnic text, speech and OCR datasets; MyanmarXiv/Dhalay",
+      "notes": "Founded 12 Dec 2025 per Data Lam Hnyin profile"
+    },
+    {
+      "id": "O007",
+      "name": "Data Lam Hnyin",
+      "also_known_as": "",
+      "categories": "dataset;NLP;community;cultural",
+      "organisation_type": "Open corpus / dataset directory and review platform",
+      "location_or_base": "Myanmar-focused",
+      "myanmar_connection_basis": "Open Burmese NLP corpus and Myanmar dataset catalog",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://datalamhnyin.site/corpus/",
+      "source_urls": [
+        "https://datalamhnyin.site/corpus/",
+        "https://datalamhnyin.site/datasets/"
+      ],
+      "notable_work": "Burmese sentence corpus (CC-BY-4.0 per site), 76-dataset directory",
+      "notes": "Independence/ownership structure not fully documented"
+    },
+    {
+      "id": "O008",
+      "name": "Koe Koe Tech",
+      "also_known_as": "",
+      "categories": "NLP;startups;dataset;community",
+      "organisation_type": "IT social enterprise",
+      "location_or_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "Founded 2013 by Myanmar national and Myanmar-American cousins per Miller Center",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://millercenterglobal.org/entrepreneur/koe-koe-tech/",
+        "https://www.gcsp.ch/news/these-are-3-winners-2020-gcsp-prize-innovation-global-security"
+      ],
+      "notable_work": "Burmese hate-speech NLP/Meekin, health and civic tech",
+      "notes": "Current operating scale post-2021 needs re-check"
+    },
+    {
+      "id": "O009",
+      "name": "Women in AI Myanmar",
+      "also_known_as": "WAI Myanmar",
+      "categories": "community;educators",
+      "organisation_type": "Community chapter (Women in AI)",
+      "location_or_base": "Myanmar / diaspora",
+      "myanmar_connection_basis": "Launched 23 Jan 2021; ambassador/founder Khine Zar Thwe",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://www.womeninai.co/post/wai-myanmar-region-of-the-month",
+      "source_urls": [
+        "https://www.womeninai.co/post/wai-myanmar-region-of-the-month",
+        "https://khinezarthwe.github.io/"
+      ],
+      "notable_work": "Gender inclusivity, AI education, mentorship, Burmese webinars",
+      "notes": ""
+    },
+    {
+      "id": "O010",
+      "name": "Myanmar Data Tech (incl. MMDT-RISE)",
+      "also_known_as": "MMDT",
+      "categories": "community;dataset;educators;NLP",
+      "organisation_type": "Nonprofit data/AI community and research branch",
+      "location_or_base": "Yangon / remote diaspora",
+      "myanmar_connection_basis": "Established 2022 for Myanmar education/data; RISE branch 2025",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://github.com/Myanmar-Data-Tech",
+      "source_urls": [
+        "https://github.com/Myanmar-Data-Tech",
+        "https://mmdt.istarvz.com/about/",
+        "https://mmdt-rise.istarvz.com/en/about/"
+      ],
+      "notable_work": "Data/AI learning, Myanmar tokenizer/geo-coder, women-led AI research",
+      "notes": ""
+    },
+    {
+      "id": "O011",
+      "name": "GDG Yangon",
+      "also_known_as": "Google Developer Group Yangon",
+      "categories": "community;educators",
+      "organisation_type": "Developer community",
+      "location_or_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "Local GDG; events mainly in Burmese",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://gdg.community.dev/gdg-yangon/",
+      "source_urls": [
+        "https://gdg.community.dev/gdg-yangon/"
+      ],
+      "notable_work": "DevFest/I/O Extended, AI/Gemini and developer events",
+      "notes": "Independent group, not Google"
+    },
+    {
+      "id": "O012",
+      "name": "Myanmar Computer Federation",
+      "also_known_as": "MCF",
+      "categories": "community;NLP;cultural;educators",
+      "organisation_type": "ICT federation / standards body",
+      "location_or_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "Established 1998 under Computer Science Development Law",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://mcf.org.mm/about-us",
+      "source_urls": [
+        "https://mcf.org.mm/about-us"
+      ],
+      "notable_work": "ICT policy, Myanmar Unicode standardisation, professional associations",
+      "notes": "Not AI-specific; language-computing relevance"
+    },
+    {
+      "id": "O013",
+      "name": "Myanmar Institute of Information Technology",
+      "also_known_as": "MIIT",
+      "categories": "educators;CV;NLP",
+      "organisation_type": "Technological university / National Centre of Excellence",
+      "location_or_base": "Mandalay, Myanmar",
+      "myanmar_connection_basis": "Myanmar-India initiative, established 2015",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://www.embassyofindiayangon.gov.in/pages/MTYw"
+      ],
+      "notable_work": "CSE/ECE degrees, AI/ML in curriculum (per secondary programme summaries)",
+      "notes": "AI research output not assessed in this pass"
+    },
+    {
+      "id": "O014",
+      "name": "Artificial Intelligence Laboratory, Yangon Technological University",
+      "also_known_as": "YTU AI Lab",
+      "categories": "educators;CV;community",
+      "organisation_type": "University AI laboratory",
+      "location_or_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "YTU Myanmar; India-funded Quick Impact Project, handed over Jan 2026 per embassy speech",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://www.embassyofindiayangon.gov.in/listview/NTYz"
+      ],
+      "notable_work": "AI/robotics lab, faculty training",
+      "notes": "Described in source as first dedicated AI laboratory in Myanmar; treat as source claim"
+    },
+    {
+      "id": "O015",
+      "name": "Arckara",
+      "also_known_as": "",
+      "categories": "LLM;startups;dataset",
+      "organisation_type": "Independent AI research company/startup",
+      "location_or_base": "Myanmar-focused",
+      "myanmar_connection_basis": "Building Burmese language models",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://arckara.com/",
+      "source_urls": [
+        "https://arckara.com/",
+        "https://arckara.com/models",
+        "https://zenodo.org/records/22781767"
+      ],
+      "notable_work": "Arc 1.0 Burmese LLM (announced Dec 2026), Myanmar AI Gap research",
+      "notes": "Pre-release at research date; verify model/eval on release"
+    },
+    {
+      "id": "O016",
+      "name": "the13.ai",
+      "also_known_as": "The 13 AI",
+      "categories": "startups;speech;OCR;LLM;dataset",
+      "organisation_type": "AI company",
+      "location_or_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "Own site: Built in Myanmar, based Yangon",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://www.the13.ai/",
+      "source_urls": [
+        "https://www.the13.ai/"
+      ],
+      "notable_work": "Burmese agents, ASR/TTS/OCR fine-tuning, datasets/benchmarks (company claims)",
+      "notes": "Founder/team and benchmark claims need primary papers/repos to upgrade"
+    },
+    {
+      "id": "O017",
+      "name": "Kawi",
+      "also_known_as": "",
+      "categories": "startups;community;educators",
+      "organisation_type": "AI/data-science youth startup/organisation",
+      "location_or_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "Established 19 June 2020 per own/LinkedIn pages",
+      "verification_status": "UNVERIFIED",
+      "public_contact": "",
+      "profile_url": "https://kawi-articlebook.vercel.app/",
+      "source_urls": [
+        "https://kawi-articlebook.vercel.app/Articles",
+        "https://www.linkedin.com/company/kawi"
+      ],
+      "notable_work": "AI solutions and youth AI education (self-described)",
+      "notes": "UNVERIFIED current activity: sources are old/thin"
+    },
+    {
+      "id": "O018",
+      "name": "Frontier Tech Leaders Programme, Myanmar (UNDP)",
+      "also_known_as": "",
+      "categories": "educators;community;dataset",
+      "organisation_type": "International development programme",
+      "location_or_base": "Myanmar (Yangon/Mandalay)",
+      "myanmar_connection_basis": "UNDP Myanmar ML bootcamp/hackathon",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://www.Undp.Org/policy-centre/istanbul/press-releases/frontier-tech-leaders-programme-celebrates-first-machine-learning-bootcamp-graduation-and-climate-resilient"
+      ],
+      "notable_work": "ML bootcamp (60 graduates), GenAI/LLM community training",
+      "notes": "External programme, not a Myanmar-owned org"
+    },
+    {
+      "id": "O019",
+      "name": "BurmeseLLM / BurmeseLLM Foundation",
+      "also_known_as": "",
+      "categories": "LLM;dataset;startups",
+      "organisation_type": "LLM initiative/foundation (self-reported)",
+      "location_or_base": "Myanmar / remote",
+      "myanmar_connection_basis": "Named in project manager CV",
+      "verification_status": "UNVERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://thinzar-portfolio.vercel.app/cv.pdf"
+      ],
+      "notable_work": "Burmese foundation model initiative 2024-2025 (self-reported)",
+      "notes": "UNVERIFIED: no independent primary org site/paper found in this pass"
+    },
+    {
+      "id": "O020",
+      "name": "Mozilla Data Collective - Burmese Speech Collection",
+      "also_known_as": "",
+      "categories": "speech;dataset",
+      "organisation_type": "External dataset platform/collection",
+      "location_or_base": "Global / Burmese speakers",
+      "myanmar_connection_basis": "41h Burmese TTS/ASR collection, native speakers",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://mozilladatacollective.com/datasets/cmrp30fdp0120o007a69s3nfc",
+      "source_urls": [
+        "https://mozilladatacollective.com/datasets/cmrp30fdp0120o007a69s3nfc"
+      ],
+      "notable_work": "Burmese speech data for TTS/ASR under MDC licence",
+      "notes": "External partner/resource; note Common Voice Burmese validated hours reported as 0 in secondary stats - gap"
+    }
+  ]
+}

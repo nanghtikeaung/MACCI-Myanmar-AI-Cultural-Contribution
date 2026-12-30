@@ -1,0 +1,648 @@
+{
+  "metadata": {
+    "title": "Myanmar AI Ecosystem - researchers",
+    "prepared_for": "Myanmar AI Cultural Contribution Initiative (MACCI)",
+    "founder_credit": "Nang Htike Aung, ORCID 0009-0006-4711-4533",
+    "date": "2026-12-30",
+    "method": "Web search of primary sources (own sites/CVs, papers, ORCID, official org pages, model/dataset cards). Nationality was not inferred from names. Public contact only; no one was contacted.",
+    "verification": "VERIFIED = primary source confirms identity/role and Myanmar/Burmese connection basis stated. UNVERIFIED = insufficient/conflicting primary evidence; do not cite as confirmed."
+  },
+  "records": [
+    {
+      "id": "R001",
+      "name": "Ye Kyaw Thu",
+      "also_known_as": "Ye-san",
+      "categories": "NLP;LLM;speech;OCR;dataset;cultural;educators",
+      "primary_affiliation_or_role": "Visiting Professor, Core AI Research Team/AINRU, NECTEC (Thailand); Founder, Language Understanding Lab, Myanmar",
+      "location_or_diaspora_base": "Thailand / Myanmar (diaspora-linked)",
+      "myanmar_connection_basis": "Self-described native Myanmar language; B.Sc. Dagon University; founder of Myanmar lab",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://sites.google.com/site/yekyawthunlp/",
+      "source_urls": [
+        "https://sites.google.com/site/yekyawthunlp/",
+        "https://orcid.org/0000-0003-3115-6166",
+        "https://www.nectec.or.th/en/research/ainrg/lst.html"
+      ],
+      "notable_work": "Myanmar NLP corpora, MT, ASR/TTS, myWord/myOCR, sign language and Braille; ORCID 0000-0003-3115-6166",
+      "notes": "Anchor researcher for Burmese/ethnic-language NLP"
+    },
+    {
+      "id": "R002",
+      "name": "Win Pa Pa",
+      "also_known_as": "",
+      "categories": "NLP;speech;dataset;educators",
+      "primary_affiliation_or_role": "Dean, Faculty of Computing, Naypyitaw State Polytechnic University (from 2024-11 per ORCID); formerly Professor, NLP Lab, UCSY",
+      "location_or_diaspora_base": "Myanmar",
+      "myanmar_connection_basis": "Myanmar university affiliations in ORCID/papers",
+      "verification_status": "VERIFIED",
+      "public_contact": " (as published; may be former)",
+      "profile_url": "https://orcid.org/0000-0003-4656-5712",
+      "source_urls": [
+        "https://orcid.org/0000-0003-4656-5712",
+        "https://aclanthology.org/L16-1249.pdf"
+      ],
+      "notable_work": "Asian Language Treebank (Myanmar), MT, speech synthesis/ASR supervision; ORCID 0000-0003-4656-5712",
+      "notes": ""
+    },
+    {
+      "id": "R003",
+      "name": "Khin Mar Soe",
+      "also_known_as": "",
+      "categories": "NLP;dataset;educators",
+      "primary_affiliation_or_role": "Professor / Head, NLP Lab, University of Computer Studies, Yangon (UCSY)",
+      "location_or_diaspora_base": "Myanmar",
+      "myanmar_connection_basis": "UCSY Myanmar affiliation in NICT/project records",
+      "verification_status": "VERIFIED",
+      "public_contact": " (as published)",
+      "profile_url": "",
+      "source_urls": [
+        "https://www.nict.go.jp/en/asean_ivo/ASEAN_IVO_2016_Projects01.html",
+        "https://www.nict.go.jp/en/asean_ivo/lde9n2000000alzt-att/Khin_Mar_Soe.pdf"
+      ],
+      "notable_work": "Myanmar-English MT, NER, ALT treebank, ASEAN MT",
+      "notes": "Current title/date should be re-checked before outreach"
+    },
+    {
+      "id": "R004",
+      "name": "Thura Aung",
+      "also_known_as": "",
+      "categories": "NLP;LLM;speech;OCR;dataset",
+      "primary_affiliation_or_role": "AI Research Intern, AI Singapore & VISTEC; Lab Member, Language Understanding Lab, Myanmar",
+      "location_or_diaspora_base": "Singapore/Thailand / Myanmar (diaspora-linked)",
+      "myanmar_connection_basis": "CV states Burmese native; LU Lab Myanmar membership",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://thuraaungjune.github.io/cv/",
+      "source_urls": [
+        "https://thuraaungjune.github.io/cv/",
+        "https://aclanthology.org/2026.lrec-1.16.pdf"
+      ],
+      "notable_work": "BURMESE-SAN LLM benchmark, myOCR, Burmese medical speech corpus",
+      "notes": "Early-career; strong benchmark/OCR link"
+    },
+    {
+      "id": "R005",
+      "name": "Aye Hninn Khine",
+      "also_known_as": "",
+      "categories": "NLP;LLM;OCR;dataset;educators;community",
+      "primary_affiliation_or_role": "Lecturer/Research Scientist, Computer Engineering & Advanced Analytics Lab, KMUTT (Thailand); Board Member, Women in AI Myanmar",
+      "location_or_diaspora_base": "Thailand (diaspora)",
+      "myanmar_connection_basis": "CV states Myanmar national; UCSY degrees; Burmese NLP work",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://sites.google.com/view/ayehninnkhine/",
+      "source_urls": [
+        "https://sites.google.com/view/ayehninnkhine/",
+        "https://ayehninnkhine.github.io/cv/"
+      ],
+      "notable_work": "Burmese text classification, hate-speech detection, medical NLP, Burmese OCR benchmark collaboration",
+      "notes": "Google Developer Expert (ML) per own CV"
+    },
+    {
+      "id": "R006",
+      "name": "Hay Man Htun",
+      "also_known_as": "",
+      "categories": "speech;NLP;dataset",
+      "primary_affiliation_or_role": "Department of Electrical Engineering, Kasetsart University (Thailand); NLP Research Lab UTYCC member (per paper bio)",
+      "location_or_diaspora_base": "Thailand / Myanmar (diaspora-linked)",
+      "myanmar_connection_basis": "Paper affiliations in Thailand and Myanmar; Burmese ASR authorship",
+      "verification_status": "VERIFIED",
+      "public_contact": " (as published)",
+      "profile_url": "",
+      "source_urls": [
+        "https://aclanthology.org/2024.lrec-main.1051.pdf",
+        "https://ph05.tci-thaijo.org/index.php/JIIST/article/view/260"
+      ],
+      "notable_work": "myMediCon Burmese medical ASR corpus; Myanmar-ethnic lexicon",
+      "notes": ""
+    },
+    {
+      "id": "R007",
+      "name": "Thazin Myint Oo",
+      "also_known_as": "",
+      "categories": "NLP;dataset",
+      "primary_affiliation_or_role": "Language Understanding Lab, Myanmar; PhD candidate, Assumption University (Thailand) per paper bio",
+      "location_or_diaspora_base": "Myanmar / Thailand",
+      "myanmar_connection_basis": "UCSY degrees and LU Lab Myanmar membership in paper bio",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://orcid.org/0000-0002-0544-4941",
+      "source_urls": [
+        "https://ph05.tci-thaijo.org/index.php/JIIST/article/view/260",
+        "https://aclanthology.org/W19-1408/"
+      ],
+      "notable_work": "Myanmar-Rakhine NMT, Myanmar-ethnic word translation; ORCID 0000-0002-0544-4941",
+      "notes": ""
+    },
+    {
+      "id": "R008",
+      "name": "Hnin Aye Thant",
+      "also_known_as": "",
+      "categories": "NLP;educators",
+      "primary_affiliation_or_role": "Professor & Head, Information Science, University of Technology (Yatanarpon Cyber City), Pyin Oo Lwin",
+      "location_or_diaspora_base": "Myanmar",
+      "myanmar_connection_basis": "UTYCC Myanmar affiliation in papers",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://ph05.tci-thaijo.org/index.php/JIIST/article/view/98",
+        "https://ph05.tci-thaijo.org/index.php/JIIST/article/view/260"
+      ],
+      "notable_work": "Myanmar paraphrase, MT, sign-language-to-text research group",
+      "notes": ""
+    },
+    {
+      "id": "R009",
+      "name": "Myint Myint Htay",
+      "also_known_as": "",
+      "categories": "NLP;dataset",
+      "primary_affiliation_or_role": "Faculty of Information Science, UTYCC; PhD candidate (per 2022 paper bio)",
+      "location_or_diaspora_base": "Myanmar",
+      "myanmar_connection_basis": "UTYCC/UCS(Monywa) Myanmar affiliations",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://ph05.tci-thaijo.org/index.php/JIIST/article/view/98"
+      ],
+      "notable_work": "Burmese paraphrase corpus (40,461 pairs) and classification",
+      "notes": "Status as of paper; re-check current role"
+    },
+    {
+      "id": "R010",
+      "name": "Aye Myat Mon",
+      "also_known_as": "",
+      "categories": "NLP;dataset",
+      "primary_affiliation_or_role": "NICT Advanced Translation Technology Lab (Japan) and NLP Lab, UCSY (per 2020 paper)",
+      "location_or_diaspora_base": "Japan / Myanmar (diaspora-linked)",
+      "myanmar_connection_basis": "UCSY Myanmar affiliation in paper",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://aclanthology.org/2020.lrec-1.364.pdf"
+      ],
+      "notable_work": "Myanmar-English named-entity transliteration dictionary (>80k instances, CC BY-NC-SA)",
+      "notes": "Current affiliation not confirmed"
+    },
+    {
+      "id": "R011",
+      "name": "Aye Nyein Mon",
+      "also_known_as": "",
+      "categories": "speech;dataset",
+      "primary_affiliation_or_role": "NLP Lab, UCSY (per 2019 paper)",
+      "location_or_diaspora_base": "Myanmar",
+      "myanmar_connection_basis": "UCSY Myanmar affiliation",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://openurl.ebsco.com/contentitem/doi:10.11591%2Fijece.v9i4.pp3194-3202?sid=ebsco:plink:crawler&id=ebsco:doi:10.11591%2Fijece.v9i4.pp3194-3202"
+      ],
+      "notable_work": "UCSY-SC1 Myanmar speech corpus (>42h) for ASR",
+      "notes": ""
+    },
+    {
+      "id": "R012",
+      "name": "Aye Mya Hlaing",
+      "also_known_as": "",
+      "categories": "speech;NLP",
+      "primary_affiliation_or_role": "NLP Lab, UCSY (per papers)",
+      "location_or_diaspora_base": "Myanmar",
+      "myanmar_connection_basis": "UCSY Myanmar affiliation",
+      "verification_status": "VERIFIED",
+      "public_contact": " (as published)",
+      "profile_url": "",
+      "source_urls": [
+        "https://att-astrec.nict.go.jp/member/mutiyama/ALT/myanmar_TN.pdf",
+        "http://www.inass.org/2020/2020043023.pdf"
+      ],
+      "notable_work": "Myanmar number normalization and neural TTS",
+      "notes": ""
+    },
+    {
+      "id": "R013",
+      "name": "Win Lai Lai Phyu",
+      "also_known_as": "",
+      "categories": "speech;dataset",
+      "primary_affiliation_or_role": "Natural Language and Speech Processing Lab, UCSY",
+      "location_or_diaspora_base": "Myanmar",
+      "myanmar_connection_basis": "UCSY Myanmar affiliation",
+      "verification_status": "VERIFIED",
+      "public_contact": " (as published)",
+      "profile_url": "",
+      "source_urls": [
+        "https://journal-itb.org/jictra/volumes/2023/17/issues/3/improving-the-performance-of-low-resourced-speaker-identification-with-data-preprocessing.html/pdf",
+        "https://doaj.org/article/9561764cec6e43779a1d8ed87ea2a026"
+      ],
+      "notable_work": "Low-resource speaker identification; speaker dataset",
+      "notes": "ORCID in OpenAlex record: 0000-0002-7743-1031 (not independently opened)"
+    },
+    {
+      "id": "R014",
+      "name": "Hsu Myat Mo",
+      "also_known_as": "",
+      "categories": "NLP;dataset",
+      "primary_affiliation_or_role": "NLP Lab, UCSY",
+      "location_or_diaspora_base": "Myanmar",
+      "myanmar_connection_basis": "UCSY Myanmar affiliation",
+      "verification_status": "VERIFIED",
+      "public_contact": " (as published)",
+      "profile_url": "",
+      "source_urls": [
+        "https://arxiv.org/abs/1903.04739"
+      ],
+      "notable_work": "First manually annotated Myanmar NER corpus; syllable-based neural NER",
+      "notes": ""
+    },
+    {
+      "id": "R015",
+      "name": "Ni Htwe Aung",
+      "also_known_as": "",
+      "categories": "CV;cultural;educators",
+      "primary_affiliation_or_role": "Assistant Lecturer / PhD candidate, CEIT, Yangon Technological University (per 2020 paper)",
+      "location_or_diaspora_base": "Myanmar",
+      "myanmar_connection_basis": "YTU Myanmar affiliation; Myanmar sign-language research",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://www.researchgate.net/publication/341671828_Transfer_Learning_Based_Myanmar_Sign_Language_Recognition_for_Myanmar_Consonants"
+      ],
+      "notable_work": "Transfer learning for Myanmar fingerspelling/sign-language recognition",
+      "notes": "Accessibility-relevant CV"
+    },
+    {
+      "id": "R016",
+      "name": "Khaing Hsu Wai",
+      "also_known_as": "",
+      "categories": "educators;NLP;community",
+      "primary_affiliation_or_role": "Assistant Professor, Graduate School of Engineering Science, Akita University (Japan); LU Lab Myanmar member",
+      "location_or_diaspora_base": "Japan (diaspora)",
+      "myanmar_connection_basis": "UTYCC Myanmar degrees; LU Lab Myanmar membership",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://ph05.tci-thaijo.org/index.php/JIIST/article/view/176"
+      ],
+      "notable_work": "AI-driven question generation for Python education; educational technology",
+      "notes": ""
+    },
+    {
+      "id": "R017",
+      "name": "Wai Yan Nyein Naing",
+      "also_known_as": "",
+      "categories": "LLM;CV;dataset;startups",
+      "primary_affiliation_or_role": "Applied AI scientist/engineer, Bosch, United States (per own site)",
+      "location_or_diaspora_base": "United States (diaspora)",
+      "myanmar_connection_basis": "Own site: Myanmar-born; mechanical engineering in Myanmar",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://www.waiyannyeinnaing.com/about",
+      "source_urls": [
+        "https://www.waiyannyeinnaing.com/about",
+        "https://huggingface.co/WYNN747/Burmese-GPT",
+        "https://huggingface.co/WYNN747/burmese-coder-4b"
+      ],
+      "notable_work": "Burmese-GPT, Burmese-Coder-4B, CV/medical imaging",
+      "notes": ""
+    },
+    {
+      "id": "R018",
+      "name": "Min Si Thu",
+      "also_known_as": "",
+      "categories": "LLM;dataset;community",
+      "primary_affiliation_or_role": "Creator, MyanmarGPT (independent, per GitHub)",
+      "location_or_diaspora_base": "Location not stated in source",
+      "myanmar_connection_basis": "Work explicitly Burmese/Myanmar GPT; no nationality claim made",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://github.com/MinSiThu/MyanmarGPT",
+      "source_urls": [
+        "https://github.com/MinSiThu/MyanmarGPT"
+      ],
+      "notable_work": "MyanmarGPT / MyanmarGPT-Big / MyanmarGPT-Chat",
+      "notes": "Identity beyond GitHub authorship not verified; training data private per README"
+    },
+    {
+      "id": "R019",
+      "name": "Thinzar Aung Win",
+      "also_known_as": "",
+      "categories": "LLM;NLP;OCR;educators",
+      "primary_affiliation_or_role": "Lecturer in Computer Science, Stamford International University, Thailand; former LLM Project Manager, BurmeseLLM",
+      "location_or_diaspora_base": "Thailand (diaspora)",
+      "myanmar_connection_basis": "CV: Burmese native; degree in Mandalay, Myanmar; lecturer in Myanmar",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://thinzar-portfolio.vercel.app/",
+      "source_urls": [
+        "https://thinzar-portfolio.vercel.app/",
+        "https://thinzar-portfolio.vercel.app/cv.pdf"
+      ],
+      "notable_work": "BurmeseLLM foundation-model initiative, Myanmar LLM evaluation, newspaper OCR pipeline",
+      "notes": "First-model claim is self-reported in CV; treat as claim, not independently verified"
+    },
+    {
+      "id": "R020",
+      "name": "Swan Htet Aung",
+      "also_known_as": "",
+      "categories": "startups;NLP;LLM;OCR;dataset",
+      "primary_affiliation_or_role": "Founder, Expa.AI; CEO, Base Technology",
+      "location_or_diaspora_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "Company founded in Yangon; Burmese NLU work; KrASIA describes him as Burmese developer",
+      "verification_status": "VERIFIED",
+      "public_contact": " (corresponding author)",
+      "profile_url": "",
+      "source_urls": [
+        "https://expa.ai/company",
+        "https://arxiv.org/html/2603.21966",
+        "https://kr-asia.com/this-conversational-ai-startup-helps-firms-in-myanmar-drive-sales-startup-stories"
+      ],
+      "notable_work": "Commercial Burmese NLU/chatbots, Burmese.AI open initiative, BHDD handwritten-digit dataset",
+      "notes": ""
+    },
+    {
+      "id": "R021",
+      "name": "Khant Sint Heinn",
+      "also_known_as": "Kalix Louis",
+      "categories": "dataset;NLP;OCR;cultural;community",
+      "primary_affiliation_or_role": "Founder & AI Research Lead, DatarrX; Lead Developer (per dataset cards)",
+      "location_or_diaspora_base": "Location not stated in sources used",
+      "myanmar_connection_basis": "DatarrX Myanmar-language mission; Burmese dataset authorship",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://huggingface.co/datasets/DatarrX/Myanmar-Written-Spoken-Parallel-Corpus",
+      "source_urls": [
+        "https://huggingface.co/datasets/DatarrX/Myanmar-Written-Spoken-Parallel-Corpus",
+        "https://datalamhnyin.site/post/defining-the-unknown-datarrx-founders-design-philosophy/",
+        "https://huggingface.co/datasets/DatarrX/pyu-handwritten-consonant-dataset"
+      ],
+      "notable_work": "Written-spoken parallel corpus, OCR image-text data, Pyu consonant dataset, MyanmarXiv/Dhalay ecosystem",
+      "notes": ""
+    },
+    {
+      "id": "R022",
+      "name": "Ah Maung Oo",
+      "also_known_as": "Andrew Maung",
+      "categories": "OCR;CV;dataset;educators",
+      "primary_affiliation_or_role": "AI/ML researcher & Data Science postgraduate / Teaching Assistant, Marwadi University; Co-founder, DatarrX",
+      "location_or_diaspora_base": "India (study/work base per own site)",
+      "myanmar_connection_basis": "Own site centres Burmese handwriting/OCR and DatarrX Myanmar work; no nationality claim made",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://ahmaungoo.vercel.app/",
+      "source_urls": [
+        "https://ahmaungoo.vercel.app/"
+      ],
+      "notable_work": "Burmese handwritten sentence/character recognition, MyanNet, DatarrX datasets",
+      "notes": ""
+    },
+    {
+      "id": "R023",
+      "name": "Myat Htet Hlaing",
+      "also_known_as": "Edo",
+      "categories": "LLM;startups;dataset",
+      "primary_affiliation_or_role": "Founder, Arckara",
+      "location_or_diaspora_base": "Location not stated in sources used",
+      "myanmar_connection_basis": "Arckara Burmese LLM mission; Zenodo paper on Myanmar AI gap",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://github.com/edotheDev",
+      "source_urls": [
+        "https://arckara.com/models",
+        "https://github.com/edotheDev",
+        "https://zenodo.org/records/22781767"
+      ],
+      "notable_work": "Arc 1.0 Burmese LLM (announced), The Myanmar AI Gap paper",
+      "notes": "Model release/evaluation to verify at publication"
+    },
+    {
+      "id": "R024",
+      "name": "Ko Yin Maung",
+      "also_known_as": "",
+      "categories": "LLM;cultural",
+      "primary_affiliation_or_role": "Myanmar Innovative Group (MIG), per model card",
+      "location_or_diaspora_base": "Location not stated in source",
+      "myanmar_connection_basis": "Burmese LLM authorship and MIG affiliation on model card",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://huggingface.co/Ko-Yin-Maung/mig-burmese-llm",
+      "source_urls": [
+        "https://huggingface.co/Ko-Yin-Maung/mig-burmese-llm"
+      ],
+      "notable_work": "MIG Burmese LLM for Myanmar-English translation and Buddhist QA",
+      "notes": "Thin public bio; verify organisation before partnership claims"
+    },
+    {
+      "id": "R025",
+      "name": "Nang Htike Aung",
+      "also_known_as": "",
+      "categories": "cultural;dataset;educators;community",
+      "primary_affiliation_or_role": "Founder, Myanmar AI Cultural Contribution Initiative (MACCI); Independent Researcher",
+      "location_or_diaspora_base": "Myanmar (Asia/Yangon per task context)",
+      "myanmar_connection_basis": "Founder credit supplied in task; MACCI CITATION.cff author record",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://orcid.org/0009-0006-4711-4533",
+      "source_urls": [
+        "https://orcid.org/0009-0006-4711-4533",
+        "https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset"
+      ],
+      "notable_work": "MACCI legally reusable Myanmar cultural dataset; AI/business education. ORCID 0009-0006-4711-4533",
+      "notes": "This ecosystem map is a MACCI work; MACCI v1.1 Zenodo DOI 10.5281/zenodo.25788222 (historical v1.0 10.5281/zenodo.25744373)"
+    },
+    {
+      "id": "R026",
+      "name": "Maung Maung Saw",
+      "also_known_as": "",
+      "categories": "cultural;educators;community",
+      "primary_affiliation_or_role": "Independent AI alignment researcher/philosopher; creator, Moral AI Protocol",
+      "location_or_diaspora_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "Own bio: based in Yangon; MBBS Yangon; Myanmar Theravada framing",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://www.moralai.blog/about.php",
+      "source_urls": [
+        "https://www.moralai.blog/about.php"
+      ],
+      "notable_work": "AI alignment through Abhidhamma; open papers/ontology/PyTorch suite (self-described)",
+      "notes": "Independent/self-published; peer-review status not verified"
+    },
+    {
+      "id": "R027",
+      "name": "Khine Zar Thwe",
+      "also_known_as": "",
+      "categories": "community;educators;dataset",
+      "primary_affiliation_or_role": "Security Engineer, Mercari (Japan); Founder, Women in AI Myanmar; Co-founder, Myanmar Data Tech",
+      "location_or_diaspora_base": "Japan / Myanmar (diaspora-linked)",
+      "myanmar_connection_basis": "Own site: founded Women in AI Myanmar and MMDT for Myanmar education",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://khinezarthwe.github.io/",
+      "source_urls": [
+        "https://khinezarthwe.github.io/",
+        "https://www.womeninai.co/post/wai-myanmar-region-of-the-month"
+      ],
+      "notable_work": "Women in AI Myanmar, MMDT, Thingaha education, data/AI community",
+      "notes": ""
+    },
+    {
+      "id": "R028",
+      "name": "Pyae Pyae Phyo",
+      "also_known_as": "",
+      "categories": "dataset;educators",
+      "primary_affiliation_or_role": "Humboldt Fellow, RWTH Aachen (Germany), Institute for Automation of Complex Power Systems",
+      "location_or_diaspora_base": "Germany (diaspora)",
+      "myanmar_connection_basis": "RWTH profile: academic career began in Myanmar, bachelor's at Mandalay Technological University",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://www.rwth-aachen.de/cms/root/wir/Aktuell/Pressemitteilungen/Oktober-2025/~bqcsjc/Sie-glaubte-schon-vor-dem-Hype-an-KI/?lidx=1"
+      ],
+      "notable_work": "ML for renewable-energy prediction / power grids",
+      "notes": "Adjacent ML, not Burmese-language AI"
+    },
+    {
+      "id": "R029",
+      "name": "Phone Thiha Kyaw",
+      "also_known_as": "",
+      "categories": "CV;educators;community",
+      "primary_affiliation_or_role": "PhD researcher in Robotics, University of Toronto (Canada)",
+      "location_or_diaspora_base": "Canada (diaspora)",
+      "myanmar_connection_basis": "CV: YTU Myanmar degrees/teaching; AI & CV lab at YTU",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://www.phonethk.com/assets/docs/cv/cv.pdf"
+      ],
+      "notable_work": "Robotics, path planning, computer vision; taught AI/CV at YTU",
+      "notes": ""
+    },
+    {
+      "id": "R030",
+      "name": "Arkar Yan",
+      "also_known_as": "",
+      "categories": "educators;startups;speech",
+      "primary_affiliation_or_role": "Founder/Creator, AtuThin; Full-Stack & AI Product Engineer; programming instructor, YHA",
+      "location_or_diaspora_base": "Yangon, Myanmar",
+      "myanmar_connection_basis": "Own GitHub profile: based in Yangon, Myanmar; Burmese free courses",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "https://github.com/hidecard/hidecard",
+      "source_urls": [
+        "https://github.com/hidecard/hidecard"
+      ],
+      "notable_work": "AtuThin Burmese self-study platform, Mm Speech, YBS AI, AI products",
+      "notes": "Self-reported scale figures not independently verified"
+    },
+    {
+      "id": "R031",
+      "name": "Zar Zar Hlaing",
+      "also_known_as": "",
+      "categories": "NLP;dataset",
+      "primary_affiliation_or_role": "Machine Learning and NLP Engineer; LU Lab Myanmar member (per paper bio)",
+      "location_or_diaspora_base": "Myanmar / Thailand (KMITL affiliation in paper)",
+      "myanmar_connection_basis": "LU Lab Myanmar membership",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://ph05.tci-thaijo.org/index.php/JIIST/article/view/87"
+      ],
+      "notable_work": "mySentence Myanmar sentence segmentation",
+      "notes": "Current role as of paper"
+    },
+    {
+      "id": "R032",
+      "name": "May Myat Myat Khaing",
+      "also_known_as": "",
+      "categories": "NLP;speech;dataset",
+      "primary_affiliation_or_role": "Lab member, Language Understanding Lab, Myanmar",
+      "location_or_diaspora_base": "Myanmar",
+      "myanmar_connection_basis": "LU Lab Myanmar affiliation",
+      "verification_status": "VERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://ph05.tci-thaijo.org/index.php/JIIST/article/view/260"
+      ],
+      "notable_work": "Myanmar-ethnic word-to-word translation; MT/speech/data-science interests",
+      "notes": ""
+    },
+    {
+      "id": "R033",
+      "name": "Aung Myo Kyaw",
+      "also_known_as": "amkyawdev",
+      "categories": "LLM;dataset",
+      "primary_affiliation_or_role": "Hugging Face model author (no affiliation found)",
+      "location_or_diaspora_base": "Unknown",
+      "myanmar_connection_basis": "Burmese LLM authorship only; nationality/identity NOT inferred from name",
+      "verification_status": "UNVERIFIED",
+      "public_contact": "",
+      "profile_url": "https://huggingface.co/amkyawdev/myanmar-ghost",
+      "source_urls": [
+        "https://huggingface.co/amkyawdev/myanmar-ghost"
+      ],
+      "notable_work": "Myanmar Ghost LLM model card",
+      "notes": "UNVERIFIED: no primary bio/affiliation found in this pass"
+    },
+    {
+      "id": "R034",
+      "name": "freococo",
+      "also_known_as": "",
+      "categories": "speech;dataset",
+      "primary_affiliation_or_role": "Independent Hugging Face dataset curator (pseudonym)",
+      "location_or_diaspora_base": "Unknown",
+      "myanmar_connection_basis": "Burmese ASR dataset curation only; real identity not verified",
+      "verification_status": "UNVERIFIED",
+      "public_contact": "",
+      "profile_url": "https://huggingface.co/datasets/freococo/nug_myanmar_asr_v2",
+      "source_urls": [
+        "https://huggingface.co/datasets/freococo/nug_myanmar_asr_v2",
+        "https://huggingface.co/datasets/freococo/8000hours_voa_myanmar_voices"
+      ],
+      "notable_work": "Large open Burmese ASR collections (rights/transcript quality vary by source)",
+      "notes": "UNVERIFIED identity; audit licences/provenance before any MACCI reuse"
+    },
+    {
+      "id": "R035",
+      "name": "Si Thu Aung",
+      "also_known_as": "",
+      "categories": "startups;speech;OCR;LLM",
+      "primary_affiliation_or_role": "Associated with the13.ai in LinkedIn snippets",
+      "location_or_diaspora_base": "Yangon (company site)",
+      "myanmar_connection_basis": "Company is Yangon/Burmese-focused; person's exact role not primary-confirmed",
+      "verification_status": "UNVERIFIED",
+      "public_contact": "",
+      "profile_url": "https://www.the13.ai/",
+      "source_urls": [
+        "https://www.the13.ai/"
+      ],
+      "notable_work": "the13.ai Burmese agents/speech/OCR (company-level)",
+      "notes": "UNVERIFIED person-role link; do not cite as founder without primary confirmation"
+    },
+    {
+      "id": "R036",
+      "name": "Win Min Htike",
+      "also_known_as": "",
+      "categories": "startups;LLM",
+      "primary_affiliation_or_role": "Claimed Founder of Burmese.Ai in a Facebook promotional post",
+      "location_or_diaspora_base": "Unknown",
+      "myanmar_connection_basis": "Social post only; naming may conflict with Expa.AI's Burmese.AI initiative",
+      "verification_status": "UNVERIFIED",
+      "public_contact": "",
+      "profile_url": "",
+      "source_urls": [
+        "https://www.facebook.com/MHtike91/posts/pfbid0vLp2TS4tAqJuuBKuPzcwU3yF1p7Tb7HCALjAodsa4wNwS3MoWyv3nPVgFrKfYeuCl",
+        "https://www.burmese.ai/"
+      ],
+      "notable_work": "Unknown",
+      "notes": "UNVERIFIED: resolve Burmese.AI identity/ownership before listing as separate org/person"
+    }
+  ]
+}

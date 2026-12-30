@@ -1,11 +1,29 @@
 # MACCI Changelog
 
 Creator/curator: **Nang Htike Aung** · ORCID: [0009-0006-4711-4533](https://orcid.org/0009-0006-4711-4533)
-DOI (reserved, publication pending at time of writing): [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373)
+Current DOI (v1.1): [10.5281/zenodo.25788222](https://doi.org/10.5281/zenodo.25788222) · Historical v1.0 DOI: [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373)
 
 All notable changes to the dataset, documentation, and benchmark are
 recorded here. Record IDs are stable and never reused; withdrawn records
 are listed, not silently deleted. Dates are Asia/Yangon.
+
+## 2026-12-30 — v1.1 Zenodo release and documentation update
+
+- Zenodo v1.1 published for the 10,455-image set: DOI
+  [10.5281/zenodo.25788222](https://doi.org/10.5281/zenodo.25788222)
+  (https://zenodo.org/records/25788222), creator Nang Htike Aung,
+  ORCID 0009-0006-4711-4533. The v1.0 DOI 10.5281/zenodo.25744373
+  is historical/superseded and retained for citation history.
+- Published Hugging Face subsets cross-linked with verified counts:
+  clothing 508, thanaka 25, acheik 10, Thingyan 67 (subset counts overlap
+  the main dataset; do not sum them).
+- Repository documentation extended/linked: `infrastructure/` (stages
+  1–10, including static API), `recognition/` (profile, citation policy,
+  roadmaps; no partnership claimed) and `ecosystem/` (Myanmar AI
+  ecosystem map; listing is not endorsement).
+- Landing page updated: https://nanghtikeaung.github.io/ ,
+  https://nanghtikeaung.github.io/macci.html and
+  https://nanghtikeaung.github.io/api/v1/datasets.json .
 
 ## Unreleased
 

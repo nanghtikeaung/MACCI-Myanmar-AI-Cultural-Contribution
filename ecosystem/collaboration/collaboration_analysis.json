@@ -1,0 +1,119 @@
+{
+  "title": "MACCI International Collaboration Analysis (draft, no contact made)",
+  "date": "2026-12-30",
+  "founder": {
+    "name": "Nang Htike Aung",
+    "orcid": "0009-0006-4711-4533",
+    "initiative": "MACCI - Myanmar AI Cultural Contribution Initiative"
+  },
+  "scope_regions_requested": [
+    "India",
+    "Japan",
+    "Korea",
+    "China",
+    "Thailand",
+    "Vietnam",
+    "Indonesia",
+    "Malaysia",
+    "Cambodia",
+    "Laos",
+    "Nepal",
+    "Bhutan",
+    "Taiwan",
+    "Australia",
+    "New Zealand",
+    "US",
+    "UK",
+    "Europe"
+  ],
+  "counts": {
+    "researchers": 56,
+    "organizations": 40,
+    "collaboration_candidates": 20,
+    "researchers_by_region": {
+      "India": 4,
+      "Japan": 4,
+      "Korea": 3,
+      "China": 4,
+      "Thailand": 3,
+      "Vietnam": 2,
+      "Indonesia": 4,
+      "Malaysia": 3,
+      "Cambodia": 3,
+      "Laos (focus; affiliation China)": 2,
+      "Nepal": 3,
+      "Bhutan": 2,
+      "Taiwan": 2,
+      "Taiwan (focus; affiliation USA)": 1,
+      "Australia": 2,
+      "New Zealand": 4,
+      "US": 3,
+      "UK": 3,
+      "Europe (Finland)": 2,
+      "Europe (Norway)": 2
+    },
+    "organizations_by_region": {
+      "India": 1,
+      "Japan": 2,
+      "Korea": 2,
+      "China": 2,
+      "Thailand": 2,
+      "Vietnam": 1,
+      "Indonesia": 1,
+      "Malaysia": 2,
+      "Cambodia": 2,
+      "Laos focus / China": 1,
+      "Nepal": 1,
+      "Bhutan": 2,
+      "Taiwan": 2,
+      "Australia": 1,
+      "New Zealand": 2,
+      "International": 6,
+      "US/Canada": 1,
+      "UK": 3,
+      "Europe (Norway)": 2,
+      "Europe (Finland)": 1,
+      "Southeast Asia": 1,
+      "Southeast Asia (Singapore)": 1,
+      "Africa / International": 1
+    },
+    "candidates_by_tier": {
+      "tier_1_first_wave_draft_only": 5,
+      "tier_2": 11,
+      "tier_3_monitor": 4
+    }
+  },
+  "verification_method": "Every row carries a source_url returned by web search on 2026-12-30 naming the person/organization and focus. Affiliations are 'as sourced' and may have changed; re-verify before any outreach. No contact details collected; nobody contacted.",
+  "gaps_and_cautions": [
+    "Laos: no Laos-based researcher/organization verified in this pass; LaoBench authors are China-affiliated with Lao focus - flagged in CSV, do not present as Laos-based.",
+    "Indigenous governance bodies (GIDA, Te Mana Raraunga, Maiam nayri Wingara, Te Hiku) are governance teachers, not dataset suppliers; approach only to learn/adopt principles, never to request their data or imply endorsement.",
+    "CC0 routes (Common Voice) conflict with sovereignty-preserving licensing; founder decision required before contributing Burmese voice under CC0.",
+    "Scores are analyst judgement for sequencing drafts, not measures of quality or willingness to collaborate.",
+    "China minority-language work: methods value is high; any collaboration needs founder review of political/ethical sensitivity and data provenance."
+  ],
+  "scoring_rubric": {
+    "thematic_fit_0_5": "cultural/indigenous/low-resource AI overlap with MACCI",
+    "dataset_complementarity_0_5": "methods/data/benchmark MACCI lacks",
+    "governance_alignment_0_5": "rights/consent/sovereignty practice",
+    "regional_proximity_0_5": "SEA/Asia closeness",
+    "openness_signal_0_5": "open datasets/code/community entry",
+    "risk_or_sensitivity_0_5": "subtracted: sovereignty, political, licensing, endorsement risk"
+  },
+  "recommended_sequence_draft_only": [
+    "Wave 0 (internal): adopt CARE self-assessment + Local Contexts Notice feasibility; fix MACCI governance page before outreach.",
+    "Wave 1: SEACrowd catalogue + SEA-NLI/SEA-LION benchmark conversation (Myanmar already in scope).",
+    "Wave 2: peer-method exchanges - Sami AI Lab, Craftdash, HAN/Dnotitia, MyCulture, AI4Bharat/IndoNLP.",
+    "Wave 3: governance learning - GIDA/Local Contexts/Te Hiku licence study; funder monitoring (Lacuna/UNESCO) only when a verified eligible call exists."
+  ],
+  "outreach_templates_8": [
+    "01_researcher_introduction",
+    "02_university_lab",
+    "03_indigenous_data_governance",
+    "04_dataset_hub_benchmark",
+    "05_cultural_heritage_glam",
+    "06_funder_programme",
+    "07_conference_workshop",
+    "08_model_company_dataset"
+  ],
+  "status": "DRAFTS ONLY - no outreach sent, no partnership claimed"
+}
