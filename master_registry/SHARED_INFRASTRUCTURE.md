@@ -5,9 +5,9 @@ Creator (ORCID: https://orcid.org/0009-0006-4711-4533)
 
 This document defines the common infrastructure shared by the MACCI main
 dataset and every thematic subset listed in [`REGISTRY.md`](REGISTRY.md):
-Clothing, Thanaka, Acheik, Thingyan, and the pending Lacquerware, Performing
-Arts, Food, Crafts, Ethnic Cultures, Festivals, Traditional Knowledge,
-Architecture and Oral Traditions subsets. A subset is not ready to publish
+Clothing, Thanaka, Acheik, Thingyan, Traditional Knowledge and Oral
+Traditions (text), and the pending Lacquerware, Performing Arts, Food,
+Crafts, Ethnic Cultures, Festivals and Architecture subsets. A subset is not ready to publish
 until it satisfies everything below. Pending subsets are planned names only —
 they are not live and must not be cited as published.
 
@@ -76,7 +76,12 @@ authentic historical references.
   dataset is authoritative. MACCI's own contribution — curation, bilingual
   annotation, documentation, quality assurance by Nang Htike Aung — does not
   relicense any image.
-- **Download allowlist only:** public domain (basis verified on the source
+- **Original-text subsets are the exception:** Traditional Knowledge
+  (670-term glossary, `cc-by-4.0`) and Oral Traditions (534-sentence bank,
+  `cc0-1.0`, text only — no audio yet) are original text authored for MACCI
+  and carry their stated text licenses. That exception never extends to
+  third-party images, which always follow the per-record policy below.
+- **Download allowlist only (images):** public domain (basis verified on the source
   file page), CC0, CC BY (any version/port), CC BY-SA (any version/port).
   Everything else is withheld: NC, ND, NC-ND, "No restrictions", unclear or
   missing labels, GFDL/FAL/GODL/OGL and other non-allowlist terms, and any

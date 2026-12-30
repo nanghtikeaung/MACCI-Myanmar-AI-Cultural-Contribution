@@ -23,22 +23,22 @@ MACCI is organised as one master collection with thematic subsets. Full registry
 
 Statuses verified against the Hugging Face API on 2026-12-30. **Pending subsets are planned names only — not live, not linked, and not to be cited as published.** Subset counts overlap the main dataset and each other; do not sum them. Acheik, Thanaka and Thingyan records stay in MACCI main and are also published as separate dedicated datasets.
 
-| Subset | Hugging Face dataset | Images | Status |
+| Subset | Hugging Face dataset | Count | Status |
 |---|---|---:|---|
 | MACCI Master (main dataset) | [nanghtikeaung/myanmar-ai-cultural-dataset](https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset) | 10,455 | **Published** |
 | Clothing | [nanghtikeaung/myanmar-traditional-clothing](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing) | 508 | **Published** |
 | Thanaka | [nanghtikeaung/myanmar-thanaka](https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka) | 25 | **Published** |
 | Acheik | [nanghtikeaung/myanmar-acheik](https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik) | 10 | **Published** |
 | Thingyan | [nanghtikeaung/myanmar-thingyan-water-festival](https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival) | 67 | **Published** |
-| Lacquerware | `nanghtikeaung/myanmar-lacquerware` (planned) | — | Pending — not live |
-| Performing Arts | `nanghtikeaung/myanmar-performing-arts` (planned) | — | Pending — not live |
+| Lacquerware | `nanghtikeaung/myanmar-lacquerware` (repo created, empty) | 0 | Pending — dataset not yet published |
+| Performing Arts | `nanghtikeaung/myanmar-performing-arts` (repo created, empty) | 0 | Pending — dataset not yet published |
 | Food | `nanghtikeaung/myanmar-food` (planned) | — | Pending — not live |
 | Crafts | `nanghtikeaung/myanmar-crafts` (planned) | — | Pending — not live |
 | Ethnic Cultures | `nanghtikeaung/myanmar-ethnic-cultures` (planned) | — | Pending — not live |
 | Festivals | `nanghtikeaung/myanmar-festivals` (planned) | — | Pending — not live |
-| Traditional Knowledge | `nanghtikeaung/myanmar-traditional-knowledge` (repo created, empty) | 0 | Pending — dataset not yet published |
+| Traditional Knowledge | [nanghtikeaung/myanmar-traditional-knowledge](https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-knowledge) | 670 terms (text) | **Published** |
 | Architecture | `nanghtikeaung/myanmar-architecture` (planned) | — | Pending — not live |
-| Oral Traditions | `nanghtikeaung/myanmar-oral-traditions` (planned) | — | Pending — not live |
+| Oral Traditions | [nanghtikeaung/myanmar-oral-traditions](https://huggingface.co/datasets/nanghtikeaung/myanmar-oral-traditions) | 534 sentences (text only, no audio yet) | **Published** |
 
 ## Filtering acheik (အချိတ် / luntaya)
 
