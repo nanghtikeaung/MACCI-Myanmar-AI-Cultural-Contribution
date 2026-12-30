@@ -3,7 +3,7 @@
 From: Nang Htike Aung, individual researcher, creator and curator, MACCI
 Project: Myanmar AI Cultural Contribution Initiative (MACCI)
 Creator profiles: ORCID https://orcid.org/0009-0006-4711-4533 · Hugging Face https://huggingface.co/nanghtikeaung · GitHub https://github.com/nanghtikeaung
-Dataset URL: https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset · DOI: 10.5281/zenodo.25744373 (reserved in Zenodo draft, not yet published)
+Dataset URL: https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset · DOI: 10.5281/zenodo.25744373 (https://doi.org/10.5281/zenodo.25744373)
 
 ## Channel and requirements
 

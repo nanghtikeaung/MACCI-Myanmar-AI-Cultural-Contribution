@@ -25,7 +25,7 @@ Awards winner.
 - Registry: 20,846 items with provenance (downloaded, eligible-not-downloaded, metadata-only, rejected with reasons)
 - Sources: Wikimedia Commons, Smithsonian Open Access (Cooper Hewitt); Europeana/Library of Congress/Internet Archive/Flickr Commons planned
 - Licenses: mixed per record (PD, CC0, CC BY, CC BY-SA) — no blanket license; registry travels with data
-- Zenodo DOI: 10.5281/zenodo.25744373 (reserved in draft, not yet published)
+- Zenodo DOI: 10.5281/zenodo.25744373 (https://doi.org/10.5281/zenodo.25744373)
 - Next phases: consented Burmese voice, video/motion, terminology glossary, evaluation benchmark, community contributors with consent + attribution
 
 ## Identity links
