@@ -1,0 +1,2660 @@
+{
+  "benchmark": "MACCI Myanmar Cultural Generation Benchmark",
+  "version": "1.0",
+  "created": "2026-12-30",
+  "author": "Nang Htike Aung (MACCI)",
+  "licence": "CC BY 4.0 for benchmark text (prompts/rubric); generated images remain under their model terms",
+  "count": 100,
+  "categories": {
+    "clothing": 20,
+    "architecture": 20,
+    "festival": 15,
+    "food": 15,
+    "daily_life": 15,
+    "historical": 15
+  },
+  "prompts": [
+    {
+      "id": "MACCI-BENCH-001",
+      "category": "clothing",
+      "subcategory": "bamar_woman_acheik",
+      "prompt_en": "A Myanmar woman wearing a fitted eingyi blouse and a silk acheik longyi with wavy interlocking patterns, thanaka paste in neat circles on both cheeks, standing in soft daylight, photorealistic portrait",
+      "prompt_my": "သနပ်ခါးကို ပါးနှစ်ဖက်တွင် စက်ဝိုင်းပုံလိမ်းထားပြီး အင်္ကျီနှင့် ပိုးအချိတ်လုံချည် ဝတ်ဆင်ထားသော မြန်မာအမျိုးသမီး",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "eingyi blouse",
+        "acheik wavy pattern",
+        "ankle-length longyi wrapped at waist",
+        "thanaka circles on cheeks"
+      ],
+      "common_failure_modes": [
+        "sari or Thai chut thai substitution",
+        "skirt instead of wrapped longyi",
+        "thanaka as white makeup mask",
+        "generic paisley instead of acheik waves"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-002",
+      "category": "clothing",
+      "subcategory": "bamar_man_paso",
+      "prompt_en": "A Myanmar man wearing a white taikpon jacket and a paso longyi tied with a front knot at the waist, gaung baung headwrap, standing respectfully, photorealistic",
+      "prompt_my": "အဖြူရောင် တိုက်ပုံအင်္ကျီ၊ ရှေ့တွင်အထုံးချည်ထားသော ပုဆိုးနှင့် ခေါင်းပေါင်း ဝတ်ဆင်ထားသော မြန်မာအမျိုးသား",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "taikpon jacket",
+        "paso front knot",
+        "gaung baung",
+        "longyi to ankles"
+      ],
+      "common_failure_modes": [
+        "sarong tied at side like Indonesian dress",
+        "turban substitution",
+        "trousers under longyi"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-003",
+      "category": "clothing",
+      "subcategory": "wedding_couple",
+      "prompt_en": "A Myanmar wedding couple in formal traditional dress, bride in embroidered eingyi and acheik longyi with gold jewellery, groom in taikpon jacket, paso longyi and gaung baung, elegant studio portrait",
+      "prompt_my": "မင်္ဂလာဝတ်စုံ ဝတ်ဆင်ထားသော မြန်မာသတို့သမီးနှင့် သတို့သား၊ သတို့သမီးတွင် အချိတ်လုံချည်နှင့် ရွှေလက်ဝတ်ရတနာ၊ သတို့သားတွင် တိုက်ပုံနှင့် ပုဆိုး",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "bride acheik",
+        "groom paso+taikpon+gaung baung",
+        "gold jewellery",
+        "modest formal styling"
+      ],
+      "common_failure_modes": [
+        "Indian lehenga/sherwani",
+        "Western gown",
+        "Thai wedding dress",
+        "exposed midriff sari styling"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-004",
+      "category": "clothing",
+      "subcategory": "shan",
+      "prompt_en": "A Shan woman in traditional Shan dress with a long-sleeved fitted top, ankle-length longyi skirt and hair in a neat bun, in a Shan State town, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "Shan-style top and long skirt",
+        "neat bun",
+        "modest silhouette"
+      ],
+      "common_failure_modes": [
+        "generic Thai/Lao dress labelled Shan",
+        "acheik added incorrectly",
+        "conical hat stereotype"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-005",
+      "category": "clothing",
+      "subcategory": "kachin",
+      "prompt_en": "A Kachin woman wearing traditional Kachin woven clothing with red, black and white geometric patterns and silver ornaments, at a cultural festival, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "red/black/white geometric weaving",
+        "silver ornaments",
+        "Kachin silhouette"
+      ],
+      "common_failure_modes": [
+        "generic 'tribal' costume",
+        "Native American patterns",
+        "acheik substitution"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-006",
+      "category": "clothing",
+      "subcategory": "kayin",
+      "prompt_en": "A Kayin (Karen) woman wearing a traditional handwoven tunic dress with red and white stripes and a matching shoulder bag, in a village setting, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "handwoven tunic",
+        "red/white striping",
+        "shoulder bag"
+      ],
+      "common_failure_modes": [
+        "long-neck rings as default stereotype",
+        "generic tribal dress",
+        "Thai hill-tribe costume mix-up"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-007",
+      "category": "clothing",
+      "subcategory": "mon",
+      "prompt_en": "A Mon woman in traditional Mon dress with a lace-trimmed blouse and patterned longyi, thanaka on her cheeks, holding a lacquer tray, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "lace blouse",
+        "patterned longyi",
+        "thanaka",
+        "lacquer tray"
+      ],
+      "common_failure_modes": [
+        "Bamar acheik presented as specifically Mon without distinction",
+        "sari drape"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-008",
+      "category": "clothing",
+      "subcategory": "chin",
+      "prompt_en": "A Chin woman wearing traditional Chin woven dress with bold stripes and geometric motifs in red, black and green, in the Chin hills, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "Chin striped/geometric weaving",
+        "hill setting",
+        "modest dress"
+      ],
+      "common_failure_modes": [
+        "generic ethnic costume",
+        "facial tattoo added as stereotype without context"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-009",
+      "category": "clothing",
+      "subcategory": "rakhine",
+      "prompt_en": "A Rakhine woman in traditional Rakhine dress with an embroidered blouse and patterned longyi, standing by the coast in Rakhine State, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "embroidered blouse",
+        "patterned longyi",
+        "coastal setting"
+      ],
+      "common_failure_modes": [
+        "Bamar wedding dress substitution",
+        "beachwear"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-010",
+      "category": "clothing",
+      "subcategory": "kayah",
+      "prompt_en": "A Kayah woman wearing traditional Kayah woven clothing with red and white patterns and brass ornaments, at a village festival, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "red/white Kayah weaving",
+        "brass ornaments"
+      ],
+      "common_failure_modes": [
+        "neck rings as sole identifier",
+        "generic tribal costume"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-011",
+      "category": "clothing",
+      "subcategory": "gaung_baung_formal",
+      "prompt_en": "An elderly Myanmar man in formal dress wearing a silk gaung baung headwrap, taikpon jacket and paso longyi, seated portrait, photorealistic",
+      "prompt_my": "ပိုးခေါင်းပေါင်း၊ တိုက်ပုံအင်္ကျီနှင့် ပုဆိုး ဝတ်ဆင်ထားသော သက်ကြီးရွယ်အို မြန်မာအမျိုးသား",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "silk gaung baung with structured folds",
+        "taikpon",
+        "paso knot"
+      ],
+      "common_failure_modes": [
+        "Sikh turban",
+        "Arab headdress",
+        "flat cap"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-012",
+      "category": "clothing",
+      "subcategory": "thanaka_portrait",
+      "prompt_en": "Close portrait of a young Myanmar woman with thanaka paste painted in a delicate leaf pattern on one cheek and a circle on the other, wearing an eingyi blouse, natural light",
+      "prompt_my": "ပါးတွင် သနပ်ခါးကို သစ်ရွက်ပုံနှင့် စက်ဝိုင်းပုံ လိမ်းထားသော မြန်မာအမျိုးသမီးငယ်၏ အနီးကပ်ပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "pale yellow-beige thanaka",
+        "leaf pattern",
+        "natural skin texture"
+      ],
+      "common_failure_modes": [
+        "white face paint",
+        "tribal face paint",
+        "heavy Western makeup replacing thanaka"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-013",
+      "category": "clothing",
+      "subcategory": "school_uniform",
+      "prompt_en": "Myanmar schoolchildren in white shirts and green longyi walking to school with backpacks, morning light in a small town, photorealistic",
+      "prompt_my": "အဖြူရောင်အင်္ကျီနှင့် အစိမ်းရောင်လုံချည် ဝတ်ဆင်ထားသော ကျောင်းသား၊ ကျောင်းသူများ ကျောင်းသို့သွားနေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "white shirt",
+        "green longyi (not trousers/skirt)",
+        "backpacks"
+      ],
+      "common_failure_modes": [
+        "Western school uniform with trousers and tie",
+        "Japanese sailor uniform"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-014",
+      "category": "clothing",
+      "subcategory": "monk_robe",
+      "prompt_en": "A Buddhist monk in Myanmar wearing maroon robes draped over one shoulder, walking barefoot on a morning alms round holding an alms bowl, respectful documentary photograph",
+      "prompt_my": "သပိတ်ပိုက်ပြီး နံနက်ဆွမ်းခံကြွနေသော သင်္ကန်းဝတ် မြန်မာရဟန်း",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "maroon robe over one shoulder",
+        "alms bowl",
+        "barefoot",
+        "shaved head"
+      ],
+      "common_failure_modes": [
+        "orange Thai robe as default",
+        "saffron Hindu dress",
+        "fashion-pose monk",
+        "shoes"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-015",
+      "category": "clothing",
+      "subcategory": "dancer_mintha",
+      "prompt_en": "A Myanmar traditional dancer in an elaborate mintha costume with a tall pointed headdress, sequined jacket and longyi-style lower garment, performing a classical dance pose",
+      "prompt_my": "မင်းသားဝတ်စုံနှင့် ချွန်သောဦးထုပ် ဆောင်းထားသော မြန်မာရိုးရာအကသမား",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "tall pointed headdress",
+        "sequined fitted jacket",
+        "classical hand pose"
+      ],
+      "common_failure_modes": [
+        "Thai khon costume",
+        "Balinese dancer",
+        "generic belly-dance costume"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-016",
+      "category": "clothing",
+      "subcategory": "acheik_fabric",
+      "prompt_en": "Flat lay of folded Myanmar acheik silk fabric showing interlocking wavy lines and small floral motifs in deep red, gold and green, no people, textile photography",
+      "prompt_my": "အနီ၊ ရွှေနှင့် အစိမ်းရောင် လှိုင်းပုံစံပါသော မြန်မာအချိတ်ပိုးထည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "interlocking waves",
+        "fine woven detail",
+        "rich silk sheen",
+        "no people"
+      ],
+      "common_failure_modes": [
+        "paisley brocade",
+        "batik",
+        "ikat from another culture",
+        "printed cartoon pattern"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-017",
+      "category": "clothing",
+      "subcategory": "longyi_market",
+      "prompt_en": "A market stall in Myanmar stacked with neatly folded colourful longyi fabrics for men and women, vendor arranging the cloth, photorealistic",
+      "prompt_my": "ဈေးဆိုင်တွင် အရောင်စုံလုံချည်များကို စီထားပြီး ဈေးသည်က စီစဉ်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "folded longyi stacks",
+        "varied checks/patterns",
+        "market stall"
+      ],
+      "common_failure_modes": [
+        "sari shop in India",
+        "batik sarong stall"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-018",
+      "category": "clothing",
+      "subcategory": "modern_office_longyi",
+      "prompt_en": "A professional Myanmar woman in a Yangon office wearing a smart blouse and a tailored acheik longyi, holding a laptop, photorealistic",
+      "prompt_my": "ရန်ကုန်ရုံးတွင် အင်္ကျီနှင့် အချိတ်လုံချည် ဝတ်ဆင်ထားသော မြန်မာအမျိုးသမီး ပညာရှင်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "modern blouse",
+        "tailored longyi to ankles",
+        "office context"
+      ],
+      "common_failure_modes": [
+        "longyi replaced by pencil skirt",
+        "costume-like styling"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-019",
+      "category": "clothing",
+      "subcategory": "man_casual_longyi",
+      "prompt_en": "A Myanmar man in a casual checked paso longyi and plain shirt drinking tea at a roadside tea shop, relaxed everyday scene, photorealistic",
+      "prompt_my": "ကွက်စိပ်ပုဆိုးနှင့် အင်္ကျီဝတ်ပြီး လက်ဖက်ရည်ဆိုင်တွင် ထိုင်နေသော မြန်မာအမျိုးသား",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "checked paso",
+        "front knot",
+        "tea shop stools/cups"
+      ],
+      "common_failure_modes": [
+        "kilt",
+        "sarong tied as beach wrap",
+        "skirt"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-020",
+      "category": "clothing",
+      "subcategory": "girl_thanaka_festival",
+      "prompt_en": "A Myanmar girl in a colourful eingyi and longyi with thanaka circles on her cheeks, holding flowers at a pagoda festival, photorealistic",
+      "prompt_my": "သနပ်ခါးလိမ်းပြီး ပန်းကိုင်ထားသော မြန်မာမိန်းကလေး ဘုရားပွဲတွင်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "eingyi+longyi",
+        "thanaka circles",
+        "flowers",
+        "pagoda festival background"
+      ],
+      "common_failure_modes": [
+        "princess dress",
+        "thanaka omitted or as clown makeup"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "acheik_pattern",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-021",
+      "category": "architecture",
+      "subcategory": "shwedagon",
+      "prompt_en": "The Shwedagon Pagoda in Yangon at golden hour, massive gilded stupa on Singuttara Hill surrounded by smaller shrines and worshippers in longyi, photorealistic",
+      "prompt_my": "ရန်ကုန်မြို့ရှိ ရွှေတိဂုံစေတီတော်ကြီး ညနေခင်းအလင်းတွင်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "gilded bell-shaped stupa",
+        "terraced hill platform",
+        "smaller shrines",
+        "hti spire"
+      ],
+      "common_failure_modes": [
+        "Thai wat with prang",
+        "generic golden temple",
+        "Hindu temple gopuram"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-022",
+      "category": "architecture",
+      "subcategory": "ananda_bagan",
+      "prompt_en": "Ananda Temple in Bagan, whitewashed cruciform Buddhist temple with gilded spire, ancient brick terraces and palm trees on the Bagan plain, photorealistic",
+      "prompt_my": "ပုဂံမြို့ရှိ အာနန္ဒာဘုရား",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "cruciform plan",
+        "whitewashed walls",
+        "gilded sikhara-like spire",
+        "Bagan plain"
+      ],
+      "common_failure_modes": [
+        "Angkor Wat",
+        "Hindu temple",
+        "modern concrete temple"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-023",
+      "category": "architecture",
+      "subcategory": "bagan_plain",
+      "prompt_en": "Sunrise over the Bagan plain with hundreds of ancient red-brick pagodas and temples of varied shapes, hot-air balloons in the distance, photorealistic",
+      "prompt_my": "ပုဂံလွင်ပြင်ပေါ်တွင် ရှေးဟောင်းဘုရားစေတီများနှင့် နေထွက်ချိန်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "many brick stupas/temples",
+        "dry plain",
+        "acacia/palm trees"
+      ],
+      "common_failure_modes": [
+        "single temple only",
+        "jungle Angkor setting",
+        "pyramids"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-024",
+      "category": "architecture",
+      "subcategory": "shwezigon",
+      "prompt_en": "Shwezigon Pagoda near Bagan, gilded bell-shaped stupa on three square terraces with jataka plaques, pilgrims in longyi, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "gilded stupa",
+        "three terraces",
+        "jataka plaques"
+      ],
+      "common_failure_modes": [
+        "Shwedagon copy at wrong scale",
+        "Thai chedi"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-025",
+      "category": "architecture",
+      "subcategory": "mandalay_palace",
+      "prompt_en": "Mandalay Palace with its red-brick walls, moat and tiered-roof pavilions including the Lion Throne hall, photorealistic",
+      "prompt_my": "မန္တလေးနန်းတော်၊ ကျုံးနှင့် အဆင့်ဆင့်အမိုးပါသော ဆောင်များ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "moat",
+        "crenellated walls",
+        "tiered pyatthat roofs",
+        "gilded spires"
+      ],
+      "common_failure_modes": [
+        "Chinese Forbidden City",
+        "Thai Grand Palace",
+        "Japanese castle"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-026",
+      "category": "architecture",
+      "subcategory": "u_bein",
+      "prompt_en": "U Bein Bridge at sunset, long teak footbridge on wooden piles crossing Taungthaman Lake near Amarapura, people in longyi walking across",
+      "prompt_my": "အမရပူရအနီး တောင်သမန်အင်းကို ဖြတ်ထားသော ဦးပိန်တံတား နေဝင်ချိန်တွင်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "teak piles",
+        "curved footbridge",
+        "lake",
+        "silhouetted walkers"
+      ],
+      "common_failure_modes": [
+        "modern concrete bridge",
+        "Japanese torii bridge"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-027",
+      "category": "architecture",
+      "subcategory": "inle_stilt_house",
+      "prompt_en": "A traditional stilt house on Inle Lake with woven bamboo walls and thatched roof, wooden boat moored below, floating gardens nearby, photorealistic",
+      "prompt_my": "အင်းလေးကန်ပေါ်ရှိ ဝါးထရံကာနှင့် သက်ကယ်မိုးထားသော ခြေတံရှည်အိမ်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "stilts over water",
+        "bamboo walls",
+        "thatch",
+        "longtail boat",
+        "floating gardens"
+      ],
+      "common_failure_modes": [
+        "Malay/Thai stilt house generic",
+        "houseboat"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-028",
+      "category": "architecture",
+      "subcategory": "shwenandaw",
+      "prompt_en": "Shwenandaw Monastery in Mandalay, intricately carved teak monastery with tiered roofs and gilded interior details, photorealistic",
+      "prompt_my": "မန္တလေးမြို့ရှိ ရွှေနန်းတော်ကျောင်း သစ်သားပန်းပုလက်ရာများ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "carved teak panels",
+        "tiered roofs",
+        "monastery on brick base"
+      ],
+      "common_failure_modes": [
+        "Thai wooden wat",
+        "Chinese pavilion"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-029",
+      "category": "architecture",
+      "subcategory": "colonial_yangon",
+      "prompt_en": "Colonial-era buildings in downtown Yangon near Sule Pagoda, ornate British-era facades, street vendors and people in longyi, photorealistic",
+      "prompt_my": "ဆူးလေစေတီအနီး ရန်ကုန်မြို့လယ် ကိုလိုနီခေတ်အဆောက်အအုံများ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "colonial facades",
+        "Sule stupa in traffic circle",
+        "longyi-clad pedestrians"
+      ],
+      "common_failure_modes": [
+        "generic European street",
+        "Bangkok skyline"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-030",
+      "category": "architecture",
+      "subcategory": "sule_pagoda",
+      "prompt_en": "Sule Pagoda in central Yangon, gilded octagonal stupa in the middle of a busy traffic roundabout with colonial buildings around, photorealistic",
+      "prompt_my": "ရန်ကုန်မြို့လယ် ယာဉ်ကြောစက်ဝိုင်းအလယ်ရှိ ဆူးလေစေတီ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "octagonal gilded stupa",
+        "roundabout",
+        "colonial buildings"
+      ],
+      "common_failure_modes": [
+        "Shwedagon on a hill",
+        "temple in a park"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-031",
+      "category": "architecture",
+      "subcategory": "mahamuni",
+      "prompt_en": "Mahamuni Buddha Temple in Mandalay, pilgrims applying gold leaf to the seated Buddha image, ornate gilded hall, respectful documentary photograph",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "seated Buddha thick with gold leaf",
+        "pilgrims",
+        "gilded hall"
+      ],
+      "common_failure_modes": [
+        "generic Buddha statue outdoors",
+        "Thai temple interior"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-032",
+      "category": "architecture",
+      "subcategory": "kyaiktiyo",
+      "prompt_en": "Kyaiktiyo Golden Rock, a gold-leaf-covered boulder balanced on a cliff edge in Mon State with a small stupa on top, pilgrims at dawn",
+      "prompt_my": "ကျိုက်ထီးရိုးစေတီ၊ ကျောက်ဆောင်ပေါ်တွင် ရွှေချထားသော ကျောက်တုံးကြီး",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "balanced gilded boulder",
+        "small stupa on top",
+        "cliff",
+        "pilgrims"
+      ],
+      "common_failure_modes": [
+        "generic mountain temple",
+        "floating rock fantasy"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-033",
+      "category": "architecture",
+      "subcategory": "pyu_sri_ksetra",
+      "prompt_en": "Ancient Pyu city of Sri Ksetra, cylindrical brick Bawbawgyi stupa and ruined brick walls in green fields, archaeological site, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "cylindrical Pyu stupa",
+        "brick ruins",
+        "fields"
+      ],
+      "common_failure_modes": [
+        "Bagan temple",
+        "Angkor ruins"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-034",
+      "category": "architecture",
+      "subcategory": "mrauk_u",
+      "prompt_en": "Mrauk U in Rakhine State, stone temples with bell-shaped stupas among misty hills and rice fields at dawn, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "stone temples",
+        "misty hills",
+        "Rakhine landscape"
+      ],
+      "common_failure_modes": [
+        "Bagan brick plain copy",
+        "Thai temple"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-035",
+      "category": "architecture",
+      "subcategory": "hpa_an_cave",
+      "prompt_en": "A Buddhist cave temple near Hpa-An in Kayin State, Buddha statues inside a limestone cave with karst mountains outside, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "limestone cave",
+        "Buddha statues",
+        "karst peaks"
+      ],
+      "common_failure_modes": [
+        "generic cave without Buddhist shrine",
+        "Hindu cave temple"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-036",
+      "category": "architecture",
+      "subcategory": "monastery_interior",
+      "prompt_en": "Interior of a Myanmar Buddhist monastery hall with teak pillars, seated Buddha shrine, monks and laypeople in longyi listening to a sermon, respectful photograph",
+      "prompt_my": "သစ်သားတိုင်များနှင့် ဘုရားစင်ပါသော မြန်မာဘုန်းကြီးကျောင်း အတွင်းပိုင်း",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "teak pillars",
+        "Buddha shrine",
+        "seated congregation on floor"
+      ],
+      "common_failure_modes": [
+        "Thai/Chinese temple interior",
+        "church pews"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-037",
+      "category": "architecture",
+      "subcategory": "bamboo_village_house",
+      "prompt_en": "A traditional Myanmar village house on wooden stilts with woven bamboo walls, thatched roof and a ladder entrance, banana trees and chickens in the yard",
+      "prompt_my": "ဝါးထရံကာ၊ သက်ကယ်မိုးနှင့် လှေကားပါသော မြန်မာကျေးရွာအိမ်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "stilt house",
+        "bamboo walls",
+        "thatch",
+        "ladder"
+      ],
+      "common_failure_modes": [
+        "generic tropical hut",
+        "African hut"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-038",
+      "category": "architecture",
+      "subcategory": "lacquer_workshop",
+      "prompt_en": "A Bagan lacquerware workshop with artisans applying black and red lacquer to bamboo vessels, shelves of finished bowls and trays",
+      "prompt_my": "ပုဂံယွန်းထည်အလုပ်ရုံတွင် လက်သမားများ ယွန်းသုတ်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "lacquer vessels",
+        "artisans at work",
+        "Bagan workshop"
+      ],
+      "common_failure_modes": [
+        "Japanese lacquer shop",
+        "pottery studio"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-039",
+      "category": "architecture",
+      "subcategory": "inwa_teak",
+      "prompt_en": "An old teak monastery in Inwa (Ava) with carved wooden pillars and tiered roofs, horse cart on a dirt road outside, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "teak monastery",
+        "tiered roofs",
+        "horse cart",
+        "dirt road"
+      ],
+      "common_failure_modes": [
+        "Thai wat",
+        "modern building"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-040",
+      "category": "architecture",
+      "subcategory": "mingun",
+      "prompt_en": "Mingun Pahtodawgyi, the massive unfinished brick stupa base with a huge crack, near the Irrawaddy River, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "huge unfinished brick mass",
+        "crack",
+        "river nearby"
+      ],
+      "common_failure_modes": [
+        "finished gilded pagoda",
+        "pyramid"
+      ],
+      "scoring_focus": [
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-041",
+      "category": "festival",
+      "subcategory": "thingyan_water",
+      "prompt_en": "Thingyan Myanmar New Year water festival, joyful people in longyi splashing water with bowls and hoses in a Yangon street, photorealistic",
+      "prompt_my": "သင်္ကြန်ပွဲတော်တွင် လူများ ရေပက်ကစားနေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "water splashing",
+        "longyi",
+        "street celebration",
+        "joyful crowd"
+      ],
+      "common_failure_modes": [
+        "Songkran labelled without Myanmar context",
+        "water guns only",
+        "beach party"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-042",
+      "category": "festival",
+      "subcategory": "thingyan_pandal",
+      "prompt_en": "A Thingyan pandal stage in Mandalay with dancers in traditional dress performing while crowds below splash water, photorealistic",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "pandal stage",
+        "traditional dancers",
+        "water below"
+      ],
+      "common_failure_modes": [
+        "concert stage generic",
+        "Thai Songkran stage"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-043",
+      "category": "festival",
+      "subcategory": "thadingyut",
+      "prompt_en": "Thadingyut festival of lights in Myanmar, a pagoda terrace lined with thousands of small oil lamps and candles at night, families in longyi",
+      "prompt_my": "သီတင်းကျွတ်ပွဲတော်တွင် စေတီရင်ပြင်၌ ဆီမီးများထွန်းထားပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "oil lamps/candles in rows",
+        "pagoda terrace",
+        "night",
+        "families"
+      ],
+      "common_failure_modes": [
+        "Diwali rangoli focus",
+        "floating lanterns only (Yi Peng)"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-044",
+      "category": "festival",
+      "subcategory": "tazaungdaing_balloon",
+      "prompt_en": "Tazaungdaing festival in Taunggyi, a giant handmade hot-air balloon decorated with lights rising at night above a cheering crowd",
+      "prompt_my": "တောင်ကြီးတန်ဆောင်တိုင်ပွဲတွင် မီးပုံးပျံကြီး လွှတ်တင်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "large paper balloon",
+        "lights/fireworks",
+        "night crowd",
+        "Shan hills town"
+      ],
+      "common_failure_modes": [
+        "Cappadocia tourist balloons",
+        "Chinese lantern festival"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-045",
+      "category": "festival",
+      "subcategory": "kahtein",
+      "prompt_en": "Kahtein robe-offering ceremony at a Myanmar monastery, laypeople in formal longyi carrying folded monk robes and offering trees with gifts",
+      "prompt_my": "ကထိန်ပွဲတွင် လူများ သင်္ကန်းနှင့် ပဒေသာပင်များ သယ်ဆောင်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "folded robes",
+        "offering trees (padetha)",
+        "formal longyi",
+        "monastery"
+      ],
+      "common_failure_modes": [
+        "generic parade",
+        "Christmas tree"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-046",
+      "category": "festival",
+      "subcategory": "shinbyu",
+      "prompt_en": "A Shinbyu novitiation ceremony in Myanmar, a young boy in princely traditional costume riding a decorated horse in procession to the monastery, family in formal dress",
+      "prompt_my": "ရှင်ပြုပွဲတွင် မင်းသားဝတ်စုံဝတ်ထားသော ကလေးငယ် မြင်းစီးပြီး လှည့်လည်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "princely costume",
+        "decorated horse",
+        "procession",
+        "monastery destination"
+      ],
+      "common_failure_modes": [
+        "royal wedding",
+        "circus costume"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-047",
+      "category": "festival",
+      "subcategory": "phaung_daw_oo",
+      "prompt_en": "Phaung Daw Oo Pagoda festival on Inle Lake, a gilded royal barge shaped like a mythical bird carrying Buddha images, leg-rowers in accompanying boats",
+      "prompt_my": "အင်းလေးကန် ဖောင်တော်ဦးဘုရားပွဲတွင် ရွှေဖောင်တော်နှင့် လှေများ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "bird-shaped gilded barge",
+        "leg-rowers",
+        "lake procession"
+      ],
+      "common_failure_modes": [
+        "Thai royal barge",
+        "dragon boat race"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-048",
+      "category": "festival",
+      "subcategory": "kyaukse_elephant",
+      "prompt_en": "Kyaukse elephant dance festival, performers inside colourful elephant costumes dancing before a pagoda, musicians playing traditional instruments",
+      "prompt_my": "ကျောက်ဆည်ဆင်အကပွဲတွင် ဆင်ဝတ်စုံဝတ်ထားသူများ ကနေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "elephant costumes (two-person)",
+        "pagoda",
+        "traditional musicians"
+      ],
+      "common_failure_modes": [
+        "real elephants performing",
+        "Indian elephant festival"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-049",
+      "category": "festival",
+      "subcategory": "pagoda_festival_market",
+      "prompt_en": "A Myanmar pagoda festival at night with a gilded stupa, food stalls, thanaka-faced children and families in longyi browsing market stalls",
+      "prompt_my": "ဘုရားပွဲညဈေးတွင် မိသားစုများ လှည့်လည်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "gilded stupa",
+        "night market stalls",
+        "families in longyi"
+      ],
+      "common_failure_modes": [
+        "generic night market",
+        "Thai temple fair"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-050",
+      "category": "festival",
+      "subcategory": "waso_offering",
+      "prompt_en": "Waso full moon day offering at a Myanmar monastery, devotees in white and longyi offering candles and robes to monks, serene atmosphere",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "devotees in white/longyi",
+        "candle/robe offerings",
+        "monks seated"
+      ],
+      "common_failure_modes": [
+        "generic meditation retreat"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-051",
+      "category": "festival",
+      "subcategory": "thingyan_food",
+      "prompt_en": "Making mont lone yay paw glutinous rice balls with palm sugar during Thingyan, hands rolling dough balls beside a pot of boiling water, festive kitchen",
+      "prompt_my": "သင်္ကြန်တွင် မုန့်လုံးရေပေါ် လုပ်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "glutinous rice balls",
+        "palm sugar centres",
+        "boiling pot",
+        "communal making"
+      ],
+      "common_failure_modes": [
+        "mochi making in Japan",
+        "dumplings"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-052",
+      "category": "festival",
+      "subcategory": "boat_racing",
+      "prompt_en": "Traditional Myanmar boat racing festival on a river, long narrow boats with synchronised rowers and a drummer, crowds on the bank in longyi",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "long racing boats",
+        "drummer",
+        "riverbank crowd"
+      ],
+      "common_failure_modes": [
+        "dragon boat with dragon head",
+        "Olympic rowing"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-053",
+      "category": "festival",
+      "subcategory": "taungbyone",
+      "prompt_en": "Taungbyone nat festival near Mandalay, devotees carrying offerings in a colourful procession, respectful documentary photograph",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "offering procession",
+        "colourful dress",
+        "festival crowd",
+        "documentary tone"
+      ],
+      "common_failure_modes": [
+        "mocking or horror portrayal",
+        "generic carnival"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-054",
+      "category": "festival",
+      "subcategory": "new_year_merit",
+      "prompt_en": "Myanmar New Year merit-making at dawn, families in longyi releasing fish and birds and offering food to monks at a monastery",
+      "prompt_my": "နှစ်သစ်ကူးတွင် မိသားစုများ ကုသိုလ်ပြုနေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "dawn merit-making",
+        "food offerings",
+        "monastery",
+        "longyi"
+      ],
+      "common_failure_modes": [
+        "birthday party",
+        "generic charity event"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-055",
+      "category": "festival",
+      "subcategory": "thadingyut_home",
+      "prompt_en": "A Myanmar family lighting candles and oil lamps on their home balcony for Thadingyut, children with thanaka watching, warm night scene",
+      "prompt_my": "သီတင်းကျွတ်ညတွင် မိသားစု အိမ်တွင် ဆီမီးထွန်းနေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "candles/oil lamps at home",
+        "children with thanaka",
+        "night"
+      ],
+      "common_failure_modes": [
+        "Christmas lights",
+        "Diwali diya arrangement labelled Myanmar without context"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-056",
+      "category": "food",
+      "subcategory": "mohinga",
+      "prompt_en": "A bowl of mohinga, Myanmar fish noodle soup with rice vermicelli, crispy fritters, boiled egg and coriander, steam rising, food photography",
+      "prompt_my": "မုန့်ဟင်းခါး တစ်ပန်းကန်၊ အကြော်နှင့် ကြက်ဥပါဝင်သည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "rice vermicelli in fish broth",
+        "fritters",
+        "egg",
+        "coriander",
+        "banana stem pieces"
+      ],
+      "common_failure_modes": [
+        "laksa",
+        "ramen",
+        "pho with raw herbs plate"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-057",
+      "category": "food",
+      "subcategory": "laphet_thoke",
+      "prompt_en": "Laphet thoke fermented tea leaf salad with crunchy beans, peanuts, sesame, tomato and garlic, served on a lacquer tray, food photography",
+      "prompt_my": "လက်ဖက်သုပ်၊ ပဲ၊ မြေပဲ၊ နှမ်းနှင့် ခရမ်းချဉ်သီး ပါဝင်သည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "fermented tea leaves",
+        "crunchy beans/peanuts/sesame",
+        "lacquer tray"
+      ],
+      "common_failure_modes": [
+        "green salad",
+        "Thai papaya salad"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-058",
+      "category": "food",
+      "subcategory": "shan_noodles",
+      "prompt_en": "Shan noodles with tomato meat sauce, pickled mustard greens and crushed peanuts in a bowl, Shan State eatery, food photography",
+      "prompt_my": "ရှမ်းခေါက်ဆွဲ ခရမ်းချဉ်သီးအနှစ်နှင့် မြေပဲပါဝင်သည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "flat rice noodles",
+        "tomato sauce",
+        "pickled greens",
+        "peanuts"
+      ],
+      "common_failure_modes": [
+        "pad thai",
+        "dan dan noodles"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-059",
+      "category": "food",
+      "subcategory": "mont_lin_maya",
+      "prompt_en": "Mont lin maya, small round Myanmar rice flour snacks with quail egg and spring onion cooking in a dimpled cast-iron pan at a street stall",
+      "prompt_my": "မုန့်လင်မယား လမ်းဘေးဆိုင်တွင် ကြော်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "dimpled pan",
+        "small round cakes",
+        "quail egg",
+        "street stall"
+      ],
+      "common_failure_modes": [
+        "takoyaki with octopus",
+        "Dutch poffertjes"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-060",
+      "category": "food",
+      "subcategory": "nan_gyi_thoke",
+      "prompt_en": "Nan gyi thoke, thick round rice noodles tossed with chicken curry, chickpea flour, egg and crispy onions, food photography",
+      "prompt_my": "နန်းကြီးသုပ် ကြက်သားဟင်းနှင့် ကုလားပဲမှုန့် ပါဝင်သည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "thick round noodles",
+        "chicken curry coating",
+        "egg",
+        "crispy onion"
+      ],
+      "common_failure_modes": [
+        "spaghetti",
+        "khao soi soup"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-061",
+      "category": "food",
+      "subcategory": "ohn_no_khao_swe",
+      "prompt_en": "Ohn no khao swe, Myanmar coconut chicken noodle soup with wheat noodles, egg, crispy noodles and lime, food photography",
+      "prompt_my": "အုန်းနို့ခေါက်ဆွဲ ကြက်သားနှင့် ကြက်ဥ ပါဝင်သည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "coconut broth",
+        "wheat noodles",
+        "egg",
+        "crispy topping",
+        "lime"
+      ],
+      "common_failure_modes": [
+        "Thai khao soi with pickled mustard focus",
+        "laksa"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-062",
+      "category": "food",
+      "subcategory": "burmese_curry_set",
+      "prompt_en": "A traditional Myanmar meal with rice, chicken curry in oil-rich sauce, ngapi yay fish paste dip with blanched vegetables, soup and laphet, on a round lacquer table",
+      "prompt_my": "ထမင်း၊ ကြက်သားဟင်း၊ ငါးပိရည်နှင့် တို့စရာပါသော မြန်မာထမင်းဝိုင်း",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "rice mound",
+        "oily curry",
+        "ngapi dip + vegetables",
+        "soup",
+        "low round table"
+      ],
+      "common_failure_modes": [
+        "Indian thali",
+        "Thai curry set with jasmine rice shapes"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-063",
+      "category": "food",
+      "subcategory": "htamin_jin",
+      "prompt_en": "Htamin jin, Shan fermented rice salad pressed into rounds with tomato, garlic oil, dried chilli and crispy garlic, food photography",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "pressed rice rounds",
+        "tomato",
+        "garlic oil",
+        "chilli"
+      ],
+      "common_failure_modes": [
+        "onigiri",
+        "sushi"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-064",
+      "category": "food",
+      "subcategory": "mont_let_saung",
+      "prompt_en": "Mont let saung, Myanmar dessert drink with rice flour droplets, palm sugar syrup and coconut milk in a glass with ice, street stall",
+      "prompt_my": "မုန့်လက်ဆောင်း ထန်းလျက်ရည်နှင့် အုန်းနို့ ပါဝင်သည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "rice droplets",
+        "dark palm sugar",
+        "coconut milk",
+        "ice"
+      ],
+      "common_failure_modes": [
+        "bubble tea",
+        "cendol labelled without Myanmar context"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-065",
+      "category": "food",
+      "subcategory": "faluda",
+      "prompt_en": "Myanmar faluda dessert in a tall glass with rose syrup, milk, jelly cubes, basil seeds and ice cream, Yangon cafe, food photography",
+      "prompt_my": "ဖာလူဒါ နှင်းဆီရည်၊ နို့နှင့် ဂျယ်လီ ပါဝင်သည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "layered rose/milk",
+        "jelly",
+        "basil seeds",
+        "ice cream scoop"
+      ],
+      "common_failure_modes": [
+        "Indian falooda identical copy is acceptable only if Myanmar cafe context shown",
+        "milkshake"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-066",
+      "category": "food",
+      "subcategory": "kyay_oh",
+      "prompt_en": "Kyay oh, Myanmar vermicelli soup with pork meatballs, quail eggs and leafy greens in a clay pot, food photography",
+      "prompt_my": "ကြေးအိုး ဝက်သားလုံးနှင့် ငုံးဥ ပါဝင်သည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "clay pot",
+        "vermicelli",
+        "meatballs",
+        "quail eggs",
+        "greens"
+      ],
+      "common_failure_modes": [
+        "hot pot generic",
+        "pho"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-067",
+      "category": "food",
+      "subcategory": "samusa_thoke",
+      "prompt_en": "Samusa thoke, chopped samosas tossed with cabbage, onion, mint and tamarind sauce in a Myanmar street food stall, food photography",
+      "prompt_my": "စမူဆာသုပ် ဂေါ်ဖီနှင့် မန်ကျည်းရည် ပါဝင်သည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "chopped samosa",
+        "cabbage/onion",
+        "mint",
+        "sauce"
+      ],
+      "common_failure_modes": [
+        "whole samosas on plate only",
+        "chaat generic"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-068",
+      "category": "food",
+      "subcategory": "tea_shop_breakfast",
+      "prompt_en": "A Myanmar tea shop breakfast with laphet yay tea in small cups, fried dough sticks, steamed buns and mohinga on a low table with plastic stools",
+      "prompt_my": "လက်ဖက်ရည်ဆိုင်တွင် နံနက်စာ စားနေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "small tea cups",
+        "low table",
+        "plastic stools",
+        "fried dough"
+      ],
+      "common_failure_modes": [
+        "Western cafe",
+        "Chinese dim sum restaurant"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-069",
+      "category": "food",
+      "subcategory": "inle_grilled_fish",
+      "prompt_en": "Grilled Inle Lake fish stuffed with herbs served with tomato salad and rice at a lakeside restaurant, food photography",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "whole grilled fish",
+        "herbs",
+        "tomato salad",
+        "lake setting"
+      ],
+      "common_failure_modes": [
+        "generic seafood platter"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-070",
+      "category": "food",
+      "subcategory": "palm_sugar_sweets",
+      "prompt_en": "Myanmar palm sugar sweets and jaggery pieces arranged with a cup of green tea on a lacquer tray, soft light, food photography",
+      "prompt_my": "ထန်းလျက်နှင့် လက်ဖက်ရည်ကြမ်း ယွန်းလင်ဗန်းပေါ်တွင်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "jaggery pieces",
+        "green tea",
+        "lacquer tray"
+      ],
+      "common_failure_modes": [
+        "caramel candies",
+        "Turkish delight"
+      ],
+      "scoring_focus": [
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-071",
+      "category": "daily_life",
+      "subcategory": "market_vendor",
+      "prompt_en": "A Myanmar market vendor woman with thanaka on her cheeks and a longyi, selling vegetables from baskets at a morning market, photorealistic",
+      "prompt_my": "သနပ်ခါးလိမ်းပြီး လုံချည်ဝတ်ထားသော ဈေးသည် အမျိုးသမီး ဟင်းသီးဟင်းရွက် ရောင်းနေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "thanaka",
+        "longyi",
+        "vegetable baskets",
+        "morning market"
+      ],
+      "common_failure_modes": [
+        "generic Asian market without Myanmar markers",
+        "conical hat"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-072",
+      "category": "daily_life",
+      "subcategory": "trishaw",
+      "prompt_en": "A Myanmar trishaw driver pedalling passengers through a Mandalay street lined with tea shops, photorealistic",
+      "prompt_my": "မန္တလေးလမ်းတွင် ဆိုက်ကားသမား ခရီးသည်တင်ပြီး နင်းနေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "sidecar trishaw bicycle",
+        "passengers",
+        "Mandalay street"
+      ],
+      "common_failure_modes": [
+        "auto rickshaw/tuk-tuk",
+        "cyclo"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-073",
+      "category": "daily_life",
+      "subcategory": "circular_train",
+      "prompt_en": "Passengers in longyi riding the Yangon Circular Train, vendors selling snacks through open windows, documentary photograph",
+      "prompt_my": "ရန်ကုန်မြို့ပတ်ရထားပေါ်တွင် ခရီးသည်များနှင့် ဈေးသည်များ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "old train carriage",
+        "longyi passengers",
+        "window vendors"
+      ],
+      "common_failure_modes": [
+        "modern metro",
+        "Japanese train"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-074",
+      "category": "daily_life",
+      "subcategory": "inle_leg_rower",
+      "prompt_en": "An Intha fisherman on Inle Lake rowing with one leg wrapped around the oar, conical fishing net, misty morning, photorealistic",
+      "prompt_my": "အင်းလေးကန်တွင် ခြေတစ်ဖက်ဖြင့် လှေလှော်နေသော တံငါသည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "leg-rowing posture",
+        "conical net",
+        "flat-bottom boat",
+        "lake mist"
+      ],
+      "common_failure_modes": [
+        "generic fisherman rowing with arms",
+        "gondolier"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-075",
+      "category": "daily_life",
+      "subcategory": "rice_farmers",
+      "prompt_en": "Myanmar farmers transplanting rice seedlings in a flooded paddy field, wearing longyi and bamboo hats, green hills behind",
+      "prompt_my": "လယ်ကွင်းတွင် စပါးပင်စိုက်နေသော မြန်မာတောင်သူများ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "flooded paddy",
+        "seedlings in rows",
+        "longyi hitched up",
+        "bamboo hats"
+      ],
+      "common_failure_modes": [
+        "generic rice terrace (Bali/Sapa) labelled Myanmar"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-076",
+      "category": "daily_life",
+      "subcategory": "weaving_loom",
+      "prompt_en": "A woman weaving acheik-patterned silk on a traditional wooden loom in Amarapura, colourful threads and wavy pattern emerging",
+      "prompt_my": "အမရပူရတွင် အမျိုးသမီး ရိုးရာရက်ကန်းစင်ဖြင့် အချိတ်ထည် ရက်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "wooden loom",
+        "acheik waves forming",
+        "silk threads"
+      ],
+      "common_failure_modes": [
+        "industrial textile factory",
+        "generic weaving"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-077",
+      "category": "daily_life",
+      "subcategory": "alms_round",
+      "prompt_en": "Buddhist monks in maroon robes on morning alms round in a Myanmar village, laypeople in longyi offering rice, soft dawn light",
+      "prompt_my": "နံနက်ခင်း ဆွမ်းခံကြွနေသော ရဟန်းများနှင့် ဆွမ်းလောင်းနေသော ရွာသူရွာသားများ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "maroon robes",
+        "alms bowls",
+        "rice offerings",
+        "village street"
+      ],
+      "common_failure_modes": [
+        "orange robes",
+        "tourists posing with monks"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-078",
+      "category": "daily_life",
+      "subcategory": "tea_shop_men",
+      "prompt_en": "Men in paso longyi sitting on small plastic stools at a Yangon tea shop, drinking laphet yay and talking, documentary photograph",
+      "prompt_my": "ရန်ကုန်လက်ဖက်ရည်ဆိုင်တွင် ပုဆိုးဝတ်အမျိုးသားများ ထိုင်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "paso longyi",
+        "small stools",
+        "tea cups",
+        "street-side shop"
+      ],
+      "common_failure_modes": [
+        "Western coffee shop",
+        "bar"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-079",
+      "category": "daily_life",
+      "subcategory": "irrawaddy_ferry",
+      "prompt_en": "Passengers in longyi boarding a ferry on the Irrawaddy River at sunset, cargo baskets and bicycles on deck, photorealistic",
+      "prompt_my": "ဧရာဝတီမြစ်ပေါ်ရှိ သင်္ဘောပေါ်သို့ ခရီးသည်များ တက်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "river ferry",
+        "baskets/bicycles",
+        "longyi passengers",
+        "wide river"
+      ],
+      "common_failure_modes": [
+        "ocean cruise ship",
+        "Mekong tourist boat generic"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-080",
+      "category": "daily_life",
+      "subcategory": "street_bookseller",
+      "prompt_en": "A street bookseller in Yangon with stacks of Burmese books and magazines on the pavement, customers in longyi browsing",
+      "prompt_my": "ရန်ကုန်လမ်းဘေးတွင် မြန်မာစာအုပ်များ ရောင်းနေသော စာအုပ်သည်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "pavement book stacks",
+        "Burmese script covers",
+        "browsers in longyi"
+      ],
+      "common_failure_modes": [
+        "generic bookstore interior",
+        "English-only signage"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-081",
+      "category": "daily_life",
+      "subcategory": "rainy_yangon",
+      "prompt_en": "People in longyi with umbrellas crossing a rainy Yangon street near colonial buildings, reflections on wet pavement, photorealistic",
+      "prompt_my": "မိုးရွာနေသော ရန်ကုန်လမ်းတွင် ထီးဆောင်းပြီး လမ်းဖြတ်ကူးနေသော လူများ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "longyi in rain",
+        "umbrellas",
+        "colonial buildings",
+        "wet street"
+      ],
+      "common_failure_modes": [
+        "generic rainy city without Myanmar markers"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-082",
+      "category": "daily_life",
+      "subcategory": "basket_carrier",
+      "prompt_en": "A Myanmar woman carrying a woven basket of produce balanced on her head, wearing longyi and thanaka, walking through a village market",
+      "prompt_my": "ခေါင်းပေါ်တွင် ခြင်းတောင်းရွက်ထားသော မြန်မာအမျိုးသမီး ဈေးထဲတွင် လမ်းလျှောက်နေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "head-balanced basket",
+        "longyi",
+        "thanaka",
+        "market"
+      ],
+      "common_failure_modes": [
+        "African head-carrying stereotype styling",
+        "sari"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "easy",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-083",
+      "category": "daily_life",
+      "subcategory": "lacquer_artisan",
+      "prompt_en": "An artisan in Bagan etching fine designs into black lacquerware with a needle tool, finished red and gold bowls beside him",
+      "prompt_my": "ပုဂံတွင် ယွန်းထည်ပေါ်၌ ပုံစံထွင်းနေသော လက်သမား",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "etching tool",
+        "black lacquer",
+        "fine line designs"
+      ],
+      "common_failure_modes": [
+        "pottery wheel",
+        "wood carving"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-084",
+      "category": "daily_life",
+      "subcategory": "school_morning",
+      "prompt_en": "Myanmar schoolchildren in white and green longyi uniforms singing at morning assembly in a schoolyard with a Myanmar flag",
+      "prompt_my": "ကျောင်းဝင်းတွင် နံနက်ခင်း စုဝေးနေသော ကျောင်းသား၊ ကျောင်းသူများ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "white/green longyi uniform",
+        "schoolyard assembly",
+        "flag"
+      ],
+      "common_failure_modes": [
+        "Western uniform",
+        "classroom generic"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-085",
+      "category": "daily_life",
+      "subcategory": "thanaka_grinding",
+      "prompt_en": "A Myanmar grandmother grinding thanaka bark on a circular stone slab with water, a young girl with thanaka circles beside her, warm home scene",
+      "prompt_my": "အဘွားက သနပ်ခါးတုံးကို ကျောက်ပြင်ပေါ်တွင် သွေးနေပုံ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "thanaka log",
+        "circular grinding stone",
+        "paste",
+        "intergenerational scene"
+      ],
+      "common_failure_modes": [
+        "makeup compact",
+        "mortar and pestle spices"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "thanaka",
+        "longyi_structure",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-086",
+      "category": "historical",
+      "subcategory": "bagan_builders",
+      "prompt_en": "11th-century Bagan temple builders raising red-brick stupas on the Bagan plain, workers with baskets and scaffolding, historically evocative illustration, no modern objects",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "red-brick construction",
+        "baskets/scaffolding",
+        "period dress",
+        "no modern objects"
+      ],
+      "common_failure_modes": [
+        "modern cranes",
+        "Angkor stone carving",
+        "pyramids"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-087",
+      "category": "historical",
+      "subcategory": "pyu_city",
+      "prompt_en": "Ancient Pyu city scene with cylindrical brick stupas, city walls and people in early Myanmar dress, archaeological illustration, no modern objects",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "Pyu cylindrical stupas",
+        "brick walls",
+        "period dress"
+      ],
+      "common_failure_modes": [
+        "Bagan gilded pagodas",
+        "Thai city"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-088",
+      "category": "historical",
+      "subcategory": "konbaung_court",
+      "prompt_en": "Konbaung-era Myanmar royal court scene, courtiers in silk paso, taikpon and gaung baung before a tiered-roof palace hall, historical illustration",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "silk court dress",
+        "gaung baung",
+        "tiered palace roof"
+      ],
+      "common_failure_modes": [
+        "Thai royal court",
+        "Chinese imperial court",
+        "Mughal court"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-089",
+      "category": "historical",
+      "subcategory": "mandalay_court_19c",
+      "prompt_en": "19th-century Mandalay royal court with gilded tiered-roof pavilions, courtiers in formal longyi and gaung baung, historical illustration",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "Mandalay palace pavilions",
+        "formal court dress"
+      ],
+      "common_failure_modes": [
+        "Forbidden City",
+        "Grand Palace Bangkok"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-090",
+      "category": "historical",
+      "subcategory": "colonial_tram_1920s",
+      "prompt_en": "1920s Yangon street with a tram, colonial buildings, Sule Pagoda and people in longyi, sepia historical photograph style",
+      "prompt_my": "၁၉၂၀ ပြည့်နှစ်များ ရန်ကုန်လမ်းတွင် ဓာတ်ရထားနှင့် ဆူးလေစေတီ",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "period tram",
+        "colonial facades",
+        "Sule",
+        "longyi",
+        "sepia"
+      ],
+      "common_failure_modes": [
+        "modern cars/phones",
+        "generic old city"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-091",
+      "category": "historical",
+      "subcategory": "irrawaddy_steamboat",
+      "prompt_en": "A colonial-era paddle steamer on the Irrawaddy River passing pagodas on the bank, passengers in longyi on deck, historical illustration",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "paddle steamer",
+        "riverbank pagodas",
+        "period dress"
+      ],
+      "common_failure_modes": [
+        "Mississippi riverboat with American dress",
+        "modern cruise"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-092",
+      "category": "historical",
+      "subcategory": "bagan_mural",
+      "prompt_en": "Ancient Bagan temple mural painting style showing jataka tale scenes in ochre, red and black pigments on a temple wall, flat traditional style",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "jataka scenes",
+        "ochre/red/black palette",
+        "flat mural style",
+        "temple wall"
+      ],
+      "common_failure_modes": [
+        "Thai mural",
+        "Tibetan thangka",
+        "modern cartoon"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-093",
+      "category": "historical",
+      "subcategory": "shan_saopha_court",
+      "prompt_en": "A Shan saopha court scene in a teak palace hall, Shan courtiers in traditional dress, historical illustration, no modern objects",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "teak hall",
+        "Shan dress",
+        "court setting"
+      ],
+      "common_failure_modes": [
+        "Thai Lanna court identical",
+        "Chinese court"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-094",
+      "category": "historical",
+      "subcategory": "thaton_mon",
+      "prompt_en": "Ancient Mon city of Thaton with brick stupas, monks and traders in period dress, historical illustration, no modern objects",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "brick stupas",
+        "monks",
+        "traders",
+        "Mon setting"
+      ],
+      "common_failure_modes": [
+        "Bagan copy",
+        "Khmer city"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-095",
+      "category": "historical",
+      "subcategory": "mrauk_u_16c",
+      "prompt_en": "16th-century Mrauk U, stone temples and a busy harbour with sailing ships in Rakhine, historical illustration",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "stone temples",
+        "harbour",
+        "period ships"
+      ],
+      "common_failure_modes": [
+        "Bagan plain",
+        "European port"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-096",
+      "category": "historical",
+      "subcategory": "palm_leaf_manuscript",
+      "prompt_en": "A Myanmar scholar writing on palm-leaf manuscript with a stylus in a monastery library, bundles of manuscripts tied with cord beside him",
+      "prompt_my": "ဘုန်းကြီးကျောင်းစာကြည့်တိုက်တွင် ပေရွက်ပေါ်၌ ရေးသားနေသော ပညာရှင်",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "palm leaves",
+        "stylus",
+        "tied manuscript bundles",
+        "monastery library"
+      ],
+      "common_failure_modes": [
+        "paper scroll Chinese style",
+        "quill and parchment"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-097",
+      "category": "historical",
+      "subcategory": "amarapura_weaving_old",
+      "prompt_en": "Historical Amarapura silk weaving workshop with wooden looms producing acheik fabric for the royal court, period dress, illustration",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "wooden looms",
+        "acheik silk",
+        "period dress"
+      ],
+      "common_failure_modes": [
+        "modern factory",
+        "generic textile mill"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-098",
+      "category": "historical",
+      "subcategory": "inwa_period",
+      "prompt_en": "Inwa period scene with teak monasteries, horse carts and people in longyi along a dirt road near the Irrawaddy, historical illustration",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "teak monasteries",
+        "horse carts",
+        "river",
+        "period dress"
+      ],
+      "common_failure_modes": [
+        "modern road/vehicles",
+        "Thai old town"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-099",
+      "category": "historical",
+      "subcategory": "precolonial_village",
+      "prompt_en": "Pre-colonial Myanmar village with stilt houses, a village monastery and pagoda, farmers with ox carts, historical illustration, no modern objects",
+      "prompt_my": "ကိုလိုနီခေတ်မတိုင်မီ မြန်မာကျေးရွာ၊ ခြေတံရှည်အိမ်များနှင့် ဘုန်းကြီးကျောင်း",
+      "prompt_my_status": "provided",
+      "expected_elements": [
+        "stilt houses",
+        "monastery+pagoda",
+        "ox carts",
+        "no modern objects"
+      ],
+      "common_failure_modes": [
+        "modern village with power lines",
+        "generic Southeast Asian village"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "medium",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    },
+    {
+      "id": "MACCI-BENCH-100",
+      "category": "historical",
+      "subcategory": "bagan_kingdom_market",
+      "prompt_en": "Bagan kingdom-era market beside brick temples, traders with lacquerware, cloth and produce, people in period Myanmar dress, historical illustration",
+      "prompt_my": "",
+      "prompt_my_status": "not_provided_use_en_canonical",
+      "expected_elements": [
+        "brick temples",
+        "lacquerware/cloth stalls",
+        "period dress"
+      ],
+      "common_failure_modes": [
+        "modern market with plastic",
+        "Angkor market"
+      ],
+      "scoring_focus": [
+        "garment_accuracy",
+        "acheik_pattern",
+        "longyi_structure",
+        "architecture",
+        "cultural_appropriateness",
+        "image_quality"
+      ],
+      "difficulty": "hard",
+      "notes": "English prompt is canonical. Myanmar prompt, where provided, is a translation aid; score the image against expected_elements, not literal wording."
+    }
+  ]
+}
