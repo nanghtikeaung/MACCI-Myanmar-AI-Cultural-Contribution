@@ -1,4 +1,5 @@
-# MACCI v1.1 citation metadata. Historical v1.0 DOI: 10.5281/zenodo.25788222
+# Draft updated CITATION.cff — review before replacing the repository copy.
+# DOI is reserved; confirm Zenodo publication before treating it as live.
 cff-version: 1.2.0
 message: "If you use the MACCI dataset, please cite it as below and credit per-record image creators from the license registry."
 title: "Myanmar AI Cultural Contribution Initiative (MACCI) Dataset"
@@ -8,10 +9,10 @@ authors:
     family-names: "Aung"
     affiliation: "Independent Researcher"
     orcid: "https://orcid.org/0009-0006-4711-4533"
-version: "1.1"
-date-released: "2026-12-30"
-doi: "10.5281/zenodo.25788222"
-url: "https://doi.org/10.5281/zenodo.25788222"
+version: "1.0"
+date-released: "2026-12-29"
+doi: "10.5281/zenodo.25744373"
+url: "https://doi.org/10.5281/zenodo.25744373"
 repository-code: "https://github.com/nanghtikeaung/MACCI-Myanmar-AI-Cultural-Contribution"
 keywords:
   - Myanmar
@@ -21,7 +22,7 @@ keywords:
   - generative AI
   - open dataset
   - cultural accuracy benchmark
-abstract: "Legally reusable Myanmar cultural image dataset with bilingual Burmese-English annotations, verified provenance and per-record licenses (Public Domain, CC0, CC BY, CC BY-SA), curated by Nang Htike Aung (ORCID 0009-0006-4711-4533) under the Myanmar AI Cultural Contribution Initiative (MACCI). v1.1 contains 10,455 public images; published subsets include clothing (508), thanaka (25), acheik (10) and Thingyan (67), which overlap the main dataset. Third-party images remain under their original licenses; see the license registry. Includes the MACCI Cultural Accuracy Benchmark v1 specification (100 prompts; no scores published yet)."
+abstract: "Legally reusable Myanmar cultural image dataset with bilingual Burmese-English annotations, verified provenance and per-record licenses (Public Domain, CC0, CC BY, CC BY-SA), curated by Nang Htike Aung under the Myanmar AI Cultural Contribution Initiative (MACCI). Third-party images remain under their original licenses; see the license registry. Includes the MACCI Cultural Accuracy Benchmark v1 specification (100 prompts; no scores published yet)."
 license: "CC-BY-4.0"
 # NOTE: the license field above covers original MACCI documentation/benchmark
 # text only. Dataset images are per-record licensed; do not cite this file as

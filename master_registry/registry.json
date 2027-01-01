@@ -12,14 +12,14 @@
       "hf_repo": "nanghtikeaung/myanmar-ai-cultural-dataset",
       "hf_url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset",
       "planned_hf_url": "",
-      "count": 10617,
+      "count": 10455,
       "count_unit": "images",
       "status": "published",
       "license_policy": "license: other (mixed per-record: public domain / CC0 / CC BY / CC BY-SA allowlist only; no blanket license; ShareAlike honoured)",
       "source": "Wikimedia Commons, Smithsonian Open Access (Cooper Hewitt) and other allowlist sources; per-record source_url in metadata",
       "relation_to_main": "Master collection; subsets overlap it — counts are not additive",
       "verified_on": "2026-12-30",
-      "verification": "HF API 200 public; image count from siblings = 10617"
+      "verification": "HF API 200 public; image count from siblings = 10455"
     },
     {
       "subset": "Clothing",
